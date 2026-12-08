@@ -165,7 +165,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.655341+00:00"
+      "scraped_at": "2026-12-08T13:31:56.275276+00:00"
     },
     {
       "id": 2,
@@ -211,7 +211,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.658129+00:00"
+      "scraped_at": "2026-12-08T13:31:56.278189+00:00"
     },
     {
       "id": 3,
@@ -257,7 +257,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.662185+00:00"
+      "scraped_at": "2026-12-08T13:31:56.283026+00:00"
     },
     {
       "id": 4,
@@ -305,7 +305,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.666183+00:00"
+      "scraped_at": "2026-12-08T13:31:56.287420+00:00"
     },
     {
       "id": 5,
@@ -351,7 +351,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.667964+00:00"
+      "scraped_at": "2026-12-08T13:31:56.288957+00:00"
     },
     {
       "id": 6,
@@ -397,7 +397,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.672187+00:00"
+      "scraped_at": "2026-12-08T13:31:56.293410+00:00"
     },
     {
       "id": 7,
@@ -443,7 +443,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.675257+00:00"
+      "scraped_at": "2026-12-08T13:31:56.296598+00:00"
     },
     {
       "id": 8,
@@ -491,7 +491,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.679269+00:00"
+      "scraped_at": "2026-12-08T13:31:56.302300+00:00"
     },
     {
       "id": 9,
@@ -537,7 +537,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.683316+00:00"
+      "scraped_at": "2026-12-08T13:31:56.306935+00:00"
     },
     {
       "id": 10,
@@ -583,7 +583,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.685969+00:00"
+      "scraped_at": "2026-12-08T13:31:56.309585+00:00"
     },
     {
       "id": 11,
@@ -629,7 +629,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.690557+00:00"
+      "scraped_at": "2026-12-08T13:31:56.315380+00:00"
     },
     {
       "id": 12,
@@ -675,7 +675,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.694702+00:00"
+      "scraped_at": "2026-12-08T13:31:56.319721+00:00"
     },
     {
       "id": 13,
@@ -721,7 +721,7 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.699358+00:00"
+      "scraped_at": "2026-12-08T13:31:56.325090+00:00"
     },
     {
       "id": 14,
@@ -767,10 +767,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.701312+00:00"
+      "scraped_at": "2026-12-08T13:31:56.326483+00:00"
     },
     {
-      "id": 398,
+      "id": 15,
       "partner_id": "yt__natebowerfitness",
       "name": "NateBowerFitness",
       "handle": "@natebowerfitness",
@@ -815,10 +815,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.705482+00:00"
+      "scraped_at": "2026-12-08T13:31:56.331517+00:00"
     },
     {
-      "id": 15,
+      "id": 16,
       "partner_id": "yt__JordanTeachesJiujitsu",
       "name": "Jordan Teaches Jiujitsu",
       "handle": "@JordanTeachesJiujitsu",
@@ -861,10 +861,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.710227+00:00"
+      "scraped_at": "2026-12-08T13:31:56.336998+00:00"
     },
     {
-      "id": 16,
+      "id": 17,
       "partner_id": "yt__ultiworld",
       "name": "Ultiworld - Ultimate Frisbee",
       "handle": "@ultiworld",
@@ -909,10 +909,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.713257+00:00"
+      "scraped_at": "2026-12-08T13:31:56.339991+00:00"
     },
     {
-      "id": 17,
+      "id": 18,
       "partner_id": "yt__EssentialTennis",
       "name": "Essential Tennis - Lessons and Instruction for Passionate Players",
       "handle": "@EssentialTennis",
@@ -955,10 +955,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.717510+00:00"
+      "scraped_at": "2026-12-08T13:31:56.344658+00:00"
     },
     {
-      "id": 18,
+      "id": 19,
       "partner_id": "yt__WorldClassBoxingChannel",
       "name": "World Class Boxing Channel",
       "handle": "@WorldClassBoxingChannel",
@@ -1001,10 +1001,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.721634+00:00"
+      "scraped_at": "2026-12-08T13:31:56.349431+00:00"
     },
     {
-      "id": 19,
+      "id": 20,
       "partner_id": "yt__BaseballLifestyle101",
       "name": "Baseball Lifestyle 101",
       "handle": "@BaseballLifestyle101",
@@ -1047,10 +1047,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.724284+00:00"
+      "scraped_at": "2026-12-08T13:31:56.351945+00:00"
     },
     {
-      "id": 20,
+      "id": 21,
       "partner_id": "yt__YouGoPro",
       "name": "YouGoProBaseball",
       "handle": "@YouGoPro",
@@ -1093,10 +1093,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.728366+00:00"
+      "scraped_at": "2026-12-08T13:31:56.356564+00:00"
     },
     {
-      "id": 21,
+      "id": 22,
       "partner_id": "yt__micawoodruns",
       "name": "Mica Rivera Wood",
       "handle": "@micawoodruns",
@@ -1139,10 +1139,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.731423+00:00"
+      "scraped_at": "2026-12-08T13:31:56.359503+00:00"
     },
     {
-      "id": 22,
+      "id": 23,
       "partner_id": "yt__Kazxi_",
       "name": "Kazxi",
       "handle": "@Kazxi.",
@@ -1185,10 +1185,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.752760+00:00"
+      "scraped_at": "2026-12-08T13:31:56.362997+00:00"
     },
     {
-      "id": 23,
+      "id": 24,
       "partner_id": "yt__arod_0313",
       "name": "Alex Rodriguez",
       "handle": "@arod_0313",
@@ -1231,10 +1231,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.754732+00:00"
+      "scraped_at": "2026-12-08T13:31:56.364536+00:00"
     },
     {
-      "id": 24,
+      "id": 25,
       "partner_id": "yt__CoachD",
       "name": "Flag Football with Coach D",
       "handle": "@CoachD",
@@ -1277,10 +1277,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.757116+00:00"
+      "scraped_at": "2026-12-08T13:31:56.366715+00:00"
     },
     {
-      "id": 25,
+      "id": 26,
       "partner_id": "yt__expertboxing",
       "name": "expertboxing",
       "handle": "@expertboxing",
@@ -1323,10 +1323,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.760875+00:00"
+      "scraped_at": "2026-12-08T13:31:56.370951+00:00"
     },
     {
-      "id": 26,
+      "id": 27,
       "partner_id": "yt__2MinuteTennis",
       "name": "2MinuteTennis",
       "handle": "@2MinuteTennis",
@@ -1369,10 +1369,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.763605+00:00"
+      "scraped_at": "2026-12-08T13:31:56.373918+00:00"
     },
     {
-      "id": 27,
+      "id": 28,
       "partner_id": "yt__hockeytraining",
       "name": "Hockey Training",
       "handle": "@hockeytraining",
@@ -1415,10 +1415,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.765869+00:00"
+      "scraped_at": "2026-12-08T13:31:56.376210+00:00"
     },
     {
-      "id": 28,
+      "id": 29,
       "partner_id": "yt__TreyDrechsel5",
       "name": "Trey Drechsel",
       "handle": "@TreyDrechsel5",
@@ -1461,10 +1461,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.768855+00:00"
+      "scraped_at": "2026-12-08T13:31:56.379243+00:00"
     },
     {
-      "id": 29,
+      "id": 30,
       "partner_id": "yt__Karue-Sell",
       "name": "Karue Sell",
       "handle": "@Karue-Sell",
@@ -1507,10 +1507,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.771925+00:00"
+      "scraped_at": "2026-12-08T13:31:56.382415+00:00"
     },
     {
-      "id": 30,
+      "id": 31,
       "partner_id": "yt__betteratbeachvolleyball",
       "name": "Better at Beach Volleyball",
       "handle": "@betteratbeachvolleyball",
@@ -1553,10 +1553,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.774191+00:00"
+      "scraped_at": "2026-12-08T13:31:56.384316+00:00"
     },
     {
-      "id": 31,
+      "id": 32,
       "partner_id": "yt__alra7",
       "name": "Alra7",
       "handle": "@alra7",
@@ -1601,10 +1601,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.776858+00:00"
+      "scraped_at": "2026-12-08T13:31:56.387319+00:00"
     },
     {
-      "id": 32,
+      "id": 33,
       "partner_id": "yt__1stSeedVolleyball",
       "name": "1st Seed Volleyball",
       "handle": "@1stSeedVolleyball",
@@ -1647,10 +1647,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.779621+00:00"
+      "scraped_at": "2026-12-08T13:31:56.390016+00:00"
     },
     {
-      "id": 33,
+      "id": 34,
       "partner_id": "yt__BrionesPickleball",
       "name": "Briones Pickleball Academy",
       "handle": "@BrionesPickleball",
@@ -1693,10 +1693,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.783776+00:00"
+      "scraped_at": "2026-12-08T13:31:56.394735+00:00"
     },
     {
-      "id": 34,
+      "id": 35,
       "partner_id": "yt__swingcartel_softball",
       "name": "SwingCartel",
       "handle": "@swingcartel_softball",
@@ -1739,10 +1739,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.787589+00:00"
+      "scraped_at": "2026-12-08T13:31:56.399629+00:00"
     },
     {
-      "id": 35,
+      "id": 36,
       "partner_id": "yt__TennisEvolution",
       "name": "Tennis Evolution",
       "handle": "@TennisEvolution",
@@ -1785,10 +1785,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.791656+00:00"
+      "scraped_at": "2026-12-08T13:31:56.404262+00:00"
     },
     {
-      "id": 36,
+      "id": 37,
       "partner_id": "yt__CUTTERNATIONBSB",
       "name": "CUTTERNATION",
       "handle": "@CUTTERNATIONBSB",
@@ -1834,10 +1834,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.795264+00:00"
+      "scraped_at": "2026-12-08T13:31:56.408576+00:00"
     },
     {
-      "id": 37,
+      "id": 38,
       "partner_id": "yt__ISTSoccer",
       "name": "IST",
       "handle": "@ISTSoccer",
@@ -1880,10 +1880,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.797301+00:00"
+      "scraped_at": "2026-12-08T13:31:56.410468+00:00"
     },
     {
-      "id": 38,
+      "id": 39,
       "partner_id": "yt__WorldDodgeball",
       "name": "World Dodgeball Federation",
       "handle": "@WorldDodgeball",
@@ -1926,10 +1926,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.799266+00:00"
+      "scraped_at": "2026-12-08T13:31:56.412033+00:00"
     },
     {
-      "id": 39,
+      "id": 40,
       "partner_id": "yt__JoshRichBJJ",
       "name": "JoshRichBJJ",
       "handle": "@JoshRichBJJ",
@@ -1972,10 +1972,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.801421+00:00"
+      "scraped_at": "2026-12-08T13:31:56.413970+00:00"
     },
     {
-      "id": 40,
+      "id": 41,
       "partner_id": "yt__AoCVB",
       "name": "The Art of Coaching Volleyball",
       "handle": "@AoCVB",
@@ -2018,10 +2018,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.805964+00:00"
+      "scraped_at": "2026-12-08T13:31:56.419102+00:00"
     },
     {
-      "id": 41,
+      "id": 42,
       "partner_id": "yt__roadtotheshow",
       "name": "My Road to the Show",
       "handle": "@roadtotheshow",
@@ -2064,10 +2064,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.808170+00:00"
+      "scraped_at": "2026-12-08T13:31:56.421319+00:00"
     },
     {
-      "id": 42,
+      "id": 43,
       "partner_id": "org_torontomu_ca",
       "name": "TMU Recreation (Toronto Metropolitan University)",
       "handle": "torontomu.ca",
@@ -2110,10 +2110,104 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.565281+00:00"
+      "scraped_at": "2026-12-08T13:31:56.188836+00:00"
     },
     {
-      "id": 43,
+      "id": 176,
+      "partner_id": "org_ontariovolleyball_org",
+      "name": "Ontario Volleyball Association",
+      "handle": "ontariovolleyball.org",
+      "partner_type": "sports_org",
+      "partner_role": "Tournament Operator",
+      "primary_platform": "website",
+      "profile_url": "https://www.ontariovolleyball.org",
+      "country": "Canada",
+      "province_state": "Ontario",
+      "city": "Toronto",
+      "audience_count": 68240,
+      "audience_text": "68,240 followers",
+      "audience_tier": "micro",
+      "youtube_followers": 5570,
+      "instagram_followers": 53000,
+      "tiktok_followers": 9670,
+      "bluesky_followers": 0,
+      "meetup_members": 0,
+      "primary_sport": "Volleyball",
+      "sub_niche": "Grass & Reverse Co-Ed Tournaments",
+      "secondary_sports": [],
+      "bio": "skip navigation Search Search Current Jackpot $1001 Updated just now FALL CLASSIC DRAW IS HERE!! JACKPOT TICKET SALES CLOSE NOV 22ND! EARLY BIRD WINNING TICKET #A-99761801 FALL CLASSIC DRAW IS HERE!! TICKET SALES CLOSE NOVEMBER 22ND! EARLY BIRD WINNING TICKET # A-99761801 Buy Tickets Here Must be 18+ \u2666 RAF1572151 \u2666 Play Responsibly \u2666 connexontario.ca Must be 18+ \u2666 RAF1572151 Play Responsibly \u2666 connexontario.ca News Registration Deadlines Reminder",
+      "business_email": "mwiersma@ontariovolleyball.org, hcavender@ontariovolleyball.org",
+      "website": "https://www.ontariovolleyball.org",
+      "youtube_url": "https://www.youtube.com/@OntarioVolleyballAssociation",
+      "instagram_url": "https://instagram.com/ova_updates",
+      "tiktok_url": "https://tiktok.com/@ova_updates",
+      "facebook_url": "https://facebook.com/ontariovolleyball",
+      "x_url": "",
+      "threads_url": "https://threads.net/@ova_updates",
+      "linkedin_url": "",
+      "pinterest_url": "",
+      "reddit_url": "",
+      "strava_url": "",
+      "bluesky_url": "",
+      "meetup_url": "",
+      "eventbrite_url": "",
+      "contacted": 0,
+      "contacted_at": "",
+      "outreach_status": "not_contacted",
+      "outreach_notes": "",
+      "is_dismissed": 0,
+      "scraped_at": "2026-12-08T13:31:56.240717+00:00"
+    },
+    {
+      "id": 401,
+      "partner_id": "yt__KreiderAcademy",
+      "name": "Kreider Academy",
+      "handle": "@KreiderAcademy",
+      "partner_type": "sports_org",
+      "partner_role": "Gym / Training Facility",
+      "primary_platform": "youtube",
+      "profile_url": "https://www.youtube.com/@KreiderAcademy",
+      "country": "United States",
+      "province_state": "",
+      "city": "",
+      "audience_count": 68000,
+      "audience_text": "68,000 followers",
+      "audience_tier": "micro",
+      "youtube_followers": 68000,
+      "instagram_followers": 0,
+      "tiktok_followers": 0,
+      "bluesky_followers": 0,
+      "meetup_members": 0,
+      "primary_sport": "Soccer",
+      "sub_niche": "Youth & Academy Soccer",
+      "secondary_sports": [
+        "Fitness & Cross-Training"
+      ],
+      "bio": "Hey guys welcome to the Channel! The videos I publish cover all topics that will help you improve at soccer - from dribbling and finishing drills, to improving your fitness, and more - I'll help you become a better technical, faster, more explosive athlete! Get more out of your training sessions by using the drills in these videos, and learn some tips from game-specific scenarios to improve your decision making on the field! Comment and let me know what YOU want to learn.",
+      "business_email": "kreideracademy@gmail.com",
+      "website": "",
+      "youtube_url": "https://www.youtube.com/@KreiderAcademy",
+      "instagram_url": "",
+      "tiktok_url": "",
+      "facebook_url": "",
+      "x_url": "",
+      "threads_url": "",
+      "linkedin_url": "",
+      "pinterest_url": "",
+      "reddit_url": "",
+      "strava_url": "",
+      "bluesky_url": "",
+      "meetup_url": "",
+      "eventbrite_url": "",
+      "contacted": 0,
+      "contacted_at": "",
+      "outreach_status": "not_contacted",
+      "outreach_notes": "",
+      "is_dismissed": 0,
+      "scraped_at": "2026-12-08T13:31:56.427874+00:00"
+    },
+    {
+      "id": 44,
       "partner_id": "yt__USSSALIVE",
       "name": "USSSA Slowpitch",
       "handle": "@USSSALIVE",
@@ -2156,10 +2250,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.810035+00:00"
+      "scraped_at": "2026-12-08T13:31:56.429564+00:00"
     },
     {
-      "id": 44,
+      "id": 45,
       "partner_id": "yt__usafootball",
       "name": "USA Football",
       "handle": "@usafootball",
@@ -2202,10 +2296,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.813162+00:00"
+      "scraped_at": "2026-12-08T13:31:56.432944+00:00"
     },
     {
-      "id": 45,
+      "id": 46,
       "partner_id": "yt__RichRyan",
       "name": "Rich Ryan",
       "handle": "@RichRyan",
@@ -2248,10 +2342,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.815269+00:00"
+      "scraped_at": "2026-12-08T13:31:56.434750+00:00"
     },
     {
-      "id": 46,
+      "id": 47,
       "partner_id": "yt__TomAllsopp",
       "name": "TPA tennis",
       "handle": "@TomAllsopp",
@@ -2294,10 +2388,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.817042+00:00"
+      "scraped_at": "2026-12-08T13:31:56.436408+00:00"
     },
     {
-      "id": 47,
+      "id": 48,
       "partner_id": "org_on_ca",
       "name": "Ontario Basketball",
       "handle": "on.ca",
@@ -2340,10 +2434,56 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.567508+00:00"
+      "scraped_at": "2026-12-08T13:31:56.190807+00:00"
     },
     {
-      "id": 48,
+      "id": 402,
+      "partner_id": "yt__itsmaddiegreen",
+      "name": "Maddie Green",
+      "handle": "@itsmaddiegreen",
+      "partner_type": "pro_candidate",
+      "partner_role": "Sports Creator / Athlete",
+      "primary_platform": "youtube",
+      "profile_url": "https://www.youtube.com/@itsmaddiegreen",
+      "country": "United States",
+      "province_state": "Texas",
+      "city": "Austin",
+      "audience_count": 47700,
+      "audience_text": "47,700 followers",
+      "audience_tier": "micro",
+      "youtube_followers": 33700,
+      "instagram_followers": 0,
+      "tiktok_followers": 14000,
+      "bluesky_followers": 0,
+      "meetup_members": 0,
+      "primary_sport": "Running & Run Clubs",
+      "sub_niche": "Marathon & Half-Marathon Training",
+      "secondary_sports": [],
+      "bio": "Hi!! It's Maddie Green, marathon runner, boutique founder & vinyl collector in Austin, TX. I built Shop Maddie Green from selling stickers in my parents' basement into a multimillion dollar size-inclusive brand. Running vlogs, marathon training, small business behind-the-scenes, vinyl records & Austin life. New videos every week. What you'll find on this channel: \ud83d\udc5f Running vlogs | marathon training | race recaps | half marathon tips \ud83d\udce6 MGTV (Maddie Green Television) live order packing videos | small business vlog | boutique behind-the-scenes | entrepreneur life \ud83c\udfb5 Vinyl records | record collecti",
+      "business_email": "hello@shopmaddiegreen.com",
+      "website": "https://msha.ke/itsmaddiegreen",
+      "youtube_url": "https://www.youtube.com/@itsmaddiegreen",
+      "instagram_url": "https://instagram.com/itsMaddieGreen",
+      "tiktok_url": "https://tiktok.com/@itsMaddieGreen",
+      "facebook_url": "https://www.facebook.com/maddiegreenboutique",
+      "x_url": "",
+      "threads_url": "",
+      "linkedin_url": "",
+      "pinterest_url": "",
+      "reddit_url": "",
+      "strava_url": "",
+      "bluesky_url": "",
+      "meetup_url": "",
+      "eventbrite_url": "",
+      "contacted": 0,
+      "contacted_at": "",
+      "outreach_status": "not_contacted",
+      "outreach_notes": "",
+      "is_dismissed": 0,
+      "scraped_at": "2026-12-08T13:31:56.441755+00:00"
+    },
+    {
+      "id": 49,
       "partner_id": "yt__topformfitness",
       "name": "Top Form Fitness",
       "handle": "@topformfitness",
@@ -2386,10 +2526,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.821076+00:00"
+      "scraped_at": "2026-12-08T13:31:56.446302+00:00"
     },
     {
-      "id": 49,
+      "id": 50,
       "partner_id": "yt__zander_yates",
       "name": "Zander Yates",
       "handle": "@zander_yates",
@@ -2432,10 +2572,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.824585+00:00"
+      "scraped_at": "2026-12-08T13:31:56.450059+00:00"
     },
     {
-      "id": 50,
+      "id": 51,
       "partner_id": "yt__beastmodesoccer",
       "name": "Beast Mode Soccer",
       "handle": "@beastmodesoccer",
@@ -2478,10 +2618,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.828420+00:00"
+      "scraped_at": "2026-12-08T13:31:56.454604+00:00"
     },
     {
-      "id": 51,
+      "id": 52,
       "partner_id": "yt__the_BJJproject",
       "name": "The BJJ Project",
       "handle": "@the.BJJproject",
@@ -2524,10 +2664,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.831159+00:00"
+      "scraped_at": "2026-12-08T13:31:56.457188+00:00"
     },
     {
-      "id": 52,
+      "id": 53,
       "partner_id": "yt__PickleballCentral",
       "name": "PickleballCentral",
       "handle": "@PickleballCentral",
@@ -2570,10 +2710,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.833740+00:00"
+      "scraped_at": "2026-12-08T13:31:56.460128+00:00"
     },
     {
-      "id": 53,
+      "id": 54,
       "partner_id": "yt__GetThePancake",
       "name": "Get The Pancake - Volleyball Coaching Tips",
       "handle": "@GetThePancake",
@@ -2616,10 +2756,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.837945+00:00"
+      "scraped_at": "2026-12-08T13:31:56.464691+00:00"
     },
     {
-      "id": 54,
+      "id": 55,
       "partner_id": "yt__jiujitsubreakdowns",
       "name": "Jiu-Jitsu Breakdowns",
       "handle": "@jiujitsubreakdowns",
@@ -2662,10 +2802,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.840020+00:00"
+      "scraped_at": "2026-12-08T13:31:56.466549+00:00"
     },
     {
-      "id": 55,
+      "id": 56,
       "partner_id": "yt__Adrianleemma",
       "name": "Adrian Lee",
       "handle": "@Adrianleemma",
@@ -2708,10 +2848,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.845960+00:00"
+      "scraped_at": "2026-12-08T13:31:56.468901+00:00"
     },
     {
-      "id": 56,
+      "id": 57,
       "partner_id": "yt__VNDLJiuJitsu",
       "name": "VNDL Jiu-Jitsu",
       "handle": "@VNDLJiuJitsu",
@@ -2754,10 +2894,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.850649+00:00"
+      "scraped_at": "2026-12-08T13:31:56.474092+00:00"
     },
     {
-      "id": 57,
+      "id": 58,
       "partner_id": "yt__SmashItSportsSIS",
       "name": "Smash It Sports",
       "handle": "@SmashItSportsSIS",
@@ -2800,10 +2940,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.854783+00:00"
+      "scraped_at": "2026-12-08T13:31:56.478807+00:00"
     },
     {
-      "id": 58,
+      "id": 59,
       "partner_id": "org_canadarunningseries_com",
       "name": "Canada Running Series",
       "handle": "canadarunningseries.com",
@@ -2846,10 +2986,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.569767+00:00"
+      "scraped_at": "2026-12-08T13:31:56.192741+00:00"
     },
     {
-      "id": 59,
+      "id": 60,
       "partner_id": "yt__SWINGMAKEOVER",
       "name": "SWING MAKEOVER",
       "handle": "@SWINGMAKEOVER",
@@ -2892,10 +3032,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.858632+00:00"
+      "scraped_at": "2026-12-08T13:31:56.483141+00:00"
     },
     {
-      "id": 60,
+      "id": 61,
       "partner_id": "yt__s4rthakgupta",
       "name": "Sarthak Gupta",
       "handle": "@s4rthakgupta",
@@ -2940,10 +3080,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.863303+00:00"
+      "scraped_at": "2026-12-08T13:31:56.488072+00:00"
     },
     {
-      "id": 61,
+      "id": 62,
       "partner_id": "org_torontomarathon_com",
       "name": "Toronto Marathon",
       "handle": "torontomarathon.com",
@@ -2986,10 +3126,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.573165+00:00"
+      "scraped_at": "2026-12-08T13:31:56.196150+00:00"
     },
     {
-      "id": 62,
+      "id": 63,
       "partner_id": "yt__TopicFight",
       "name": "Ognjen Topi\u0107",
       "handle": "@TopicFight",
@@ -3032,10 +3172,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.865298+00:00"
+      "scraped_at": "2026-12-08T13:31:56.489873+00:00"
     },
     {
-      "id": 63,
+      "id": 64,
       "partner_id": "yt__congarnett",
       "name": "Connor Garnett Pickleball",
       "handle": "@congarnett",
@@ -3078,10 +3218,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.868768+00:00"
+      "scraped_at": "2026-12-08T13:31:56.493467+00:00"
     },
     {
-      "id": 64,
+      "id": 65,
       "partner_id": "yt__BeattheCourseGolfChannel",
       "name": "Beat the Course Golf Channel",
       "handle": "@BeattheCourseGolfChannel",
@@ -3124,10 +3264,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.871469+00:00"
+      "scraped_at": "2026-12-08T13:31:56.495843+00:00"
     },
     {
-      "id": 65,
+      "id": 66,
       "partner_id": "org_visitfairgrounds_com",
       "name": "Fairgrounds Public Racket Club",
       "handle": "visitfairgrounds.com",
@@ -3170,10 +3310,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.575379+00:00"
+      "scraped_at": "2026-12-08T13:31:56.198120+00:00"
     },
     {
-      "id": 66,
+      "id": 67,
       "partner_id": "org_gao_ca",
       "name": "Golf Ontario",
       "handle": "gao.ca",
@@ -3216,10 +3356,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.577736+00:00"
+      "scraped_at": "2026-12-08T13:31:56.200079+00:00"
     },
     {
-      "id": 67,
+      "id": 68,
       "partner_id": "yt__hockeymanitoba",
       "name": "hockeymanitoba",
       "handle": "@hockeymanitoba",
@@ -3262,10 +3402,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.873449+00:00"
+      "scraped_at": "2026-12-08T13:31:56.497592+00:00"
     },
     {
-      "id": 68,
+      "id": 69,
       "partner_id": "yt__Itsezpickleball",
       "name": "ItsEZ Pickleball",
       "handle": "@Itsezpickleball",
@@ -3308,10 +3448,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.878039+00:00"
+      "scraped_at": "2026-12-08T13:31:56.502765+00:00"
     },
     {
-      "id": 69,
+      "id": 70,
       "partner_id": "yt__speedtraininglab",
       "name": "Speed Training - where sports meet science",
       "handle": "@speedtraininglab",
@@ -3357,10 +3497,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.882662+00:00"
+      "scraped_at": "2026-12-08T13:31:56.507562+00:00"
     },
     {
-      "id": 70,
+      "id": 71,
       "partner_id": "yt__bk_pickleball",
       "name": "BK Pickleball",
       "handle": "@bk_pickleball",
@@ -3403,10 +3543,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.884996+00:00"
+      "scraped_at": "2026-12-08T13:31:56.509835+00:00"
     },
     {
-      "id": 71,
+      "id": 72,
       "partner_id": "org_calgarysportsclub_com",
       "name": "Calgary Sport & Social Club",
       "handle": "calgarysportsclub.com",
@@ -3449,10 +3589,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.579892+00:00"
+      "scraped_at": "2026-12-08T13:31:56.202336+00:00"
     },
     {
-      "id": 72,
+      "id": 73,
       "partner_id": "org_edmontonsportsclub_com",
       "name": "Edmonton Sport & Social Club",
       "handle": "edmontonsportsclub.com",
@@ -3495,10 +3635,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.582203+00:00"
+      "scraped_at": "2026-12-08T13:31:56.204336+00:00"
     },
     {
-      "id": 73,
+      "id": 74,
       "partner_id": "org_cultureathletics_com",
       "name": "Culture Athletics",
       "handle": "cultureathletics.com",
@@ -3543,10 +3683,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.584582+00:00"
+      "scraped_at": "2026-12-08T13:31:56.206444+00:00"
     },
     {
-      "id": 74,
+      "id": 75,
       "partner_id": "yt__crashandflowbjj",
       "name": "CrashAndFlowBJJ",
       "handle": "@crashandflowbjj",
@@ -3589,10 +3729,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.889302+00:00"
+      "scraped_at": "2026-12-08T13:31:56.514433+00:00"
     },
     {
-      "id": 75,
+      "id": 76,
       "partner_id": "yt__Camluhring",
       "name": "Cam Luhring Pickleball",
       "handle": "@Camluhring",
@@ -3635,10 +3775,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.892204+00:00"
+      "scraped_at": "2026-12-08T13:31:56.517385+00:00"
     },
     {
-      "id": 76,
+      "id": 77,
       "partner_id": "yt__OPLSoccer",
       "name": "Ontario Premier League",
       "handle": "@OPLSoccer",
@@ -3681,10 +3821,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.895323+00:00"
+      "scraped_at": "2026-12-08T13:31:56.520487+00:00"
     },
     {
-      "id": 77,
+      "id": 78,
       "partner_id": "yt__baseballfactoryTV",
       "name": "Baseball Factory",
       "handle": "@baseballfactoryTV",
@@ -3727,10 +3867,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.899426+00:00"
+      "scraped_at": "2026-12-08T13:31:56.524910+00:00"
     },
     {
-      "id": 78,
+      "id": 79,
       "partner_id": "ig_proballfit",
       "name": "\ud83c\udfc0Pro Basketball Trainer",
       "handle": "@proballfit",
@@ -3775,10 +3915,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.901594+00:00"
+      "scraped_at": "2026-12-08T13:31:56.527215+00:00"
     },
     {
-      "id": 79,
+      "id": 80,
       "partner_id": "yt__GolfwithShan",
       "name": "Golf with Shan",
       "handle": "@GolfwithShan",
@@ -3821,10 +3961,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.904362+00:00"
+      "scraped_at": "2026-12-08T13:31:56.530001+00:00"
     },
     {
-      "id": 80,
+      "id": 81,
       "partner_id": "org_torontobjj_com",
       "name": "Toronto BJJ",
       "handle": "torontobjj.com",
@@ -3867,10 +4007,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.587709+00:00"
+      "scraped_at": "2026-12-08T13:31:56.209625+00:00"
     },
     {
-      "id": 81,
+      "id": 82,
       "partner_id": "org_academyoflions_com",
       "name": "Academy of Lions",
       "handle": "academyoflions.com",
@@ -3913,10 +4053,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.589986+00:00"
+      "scraped_at": "2026-12-08T13:31:56.211577+00:00"
     },
     {
-      "id": 82,
+      "id": 83,
       "partner_id": "yt__runvancanada",
       "name": "runvancanada",
       "handle": "@runvancanada",
@@ -3959,10 +4099,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.906957+00:00"
+      "scraped_at": "2026-12-08T13:31:56.532563+00:00"
     },
     {
-      "id": 83,
+      "id": 84,
       "partner_id": "org_siamno1_com",
       "name": "Siam No. 1 Muay Thai Toronto",
       "handle": "siamno1.com",
@@ -4007,10 +4147,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.592306+00:00"
+      "scraped_at": "2026-12-08T13:31:56.213766+00:00"
     },
     {
-      "id": 84,
+      "id": 85,
       "partner_id": "yt__higherexpectationsports",
       "name": "Higher Expectation Sports Talk",
       "handle": "@higherexpectationsports",
@@ -4053,10 +4193,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.910748+00:00"
+      "scraped_at": "2026-12-08T13:31:56.536663+00:00"
     },
     {
-      "id": 85,
+      "id": 86,
       "partner_id": "yt__CoachDonnyOfficial",
       "name": "Coach Donny",
       "handle": "@CoachDonnyOfficial",
@@ -4099,10 +4239,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.913239+00:00"
+      "scraped_at": "2026-12-08T13:31:56.539045+00:00"
     },
     {
-      "id": 86,
+      "id": 87,
       "partner_id": "org_utoronto_ca",
       "name": "UofT Sport & Rec",
       "handle": "utoronto.ca",
@@ -4145,10 +4285,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.595423+00:00"
+      "scraped_at": "2026-12-08T13:31:56.216989+00:00"
     },
     {
-      "id": 87,
+      "id": 88,
       "partner_id": "yt__GemmaLee11",
       "name": "\ud835\udc6e\ud835\udc6c\ud835\udc74\ud835\udc74\ud835\udc68 \ud835\udc74\ud835\udc76\ud835\udc79\ud835\udc79\ud835\udc70\ud835\udc7a",
       "handle": "@GemmaLee11",
@@ -4191,10 +4331,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.915901+00:00"
+      "scraped_at": "2026-12-08T13:31:56.541681+00:00"
     },
     {
-      "id": 88,
+      "id": 89,
       "partner_id": "org_yorkulions_ca",
       "name": "York University Lions Athletics & Rec",
       "handle": "yorkulions.ca",
@@ -4237,10 +4377,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.597603+00:00"
+      "scraped_at": "2026-12-08T13:31:56.218884+00:00"
     },
     {
-      "id": 89,
+      "id": 90,
       "partner_id": "yt__eddiewgolf",
       "name": "Eddie W Golf",
       "handle": "@eddiewgolf",
@@ -4283,10 +4423,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.917911+00:00"
+      "scraped_at": "2026-12-08T13:31:56.543504+00:00"
     },
     {
-      "id": 90,
+      "id": 91,
       "partner_id": "yt__DodgeballToronto",
       "name": "Dodgeball Toronto",
       "handle": "@DodgeballToronto",
@@ -4331,10 +4471,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.922098+00:00"
+      "scraped_at": "2026-12-08T13:31:56.548432+00:00"
     },
     {
-      "id": 91,
+      "id": 92,
       "partner_id": "yt__canadianbeerleague",
       "name": "Canadian Beer League",
       "handle": "@canadianbeerleague",
@@ -4377,10 +4517,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.924508+00:00"
+      "scraped_at": "2026-12-08T13:31:56.552935+00:00"
     },
     {
-      "id": 92,
+      "id": 93,
       "partner_id": "org_pickleballontario_org",
       "name": "Pickleball Ontario",
       "handle": "pickleballontario.org",
@@ -4423,10 +4563,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.599822+00:00"
+      "scraped_at": "2026-12-08T13:31:56.220845+00:00"
     },
     {
-      "id": 93,
+      "id": 94,
       "partner_id": "yt__Nolpuck",
       "name": "Nolpuck Hockey",
       "handle": "@Nolpuck",
@@ -4469,10 +4609,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.927069+00:00"
+      "scraped_at": "2026-12-08T13:31:56.555582+00:00"
     },
     {
-      "id": 94,
+      "id": 95,
       "partner_id": "yt__TheRajanStudios",
       "name": "Akshat Rajan",
       "handle": "@TheRajanStudios",
@@ -4515,10 +4655,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.929420+00:00"
+      "scraped_at": "2026-12-08T13:31:56.557725+00:00"
     },
     {
-      "id": 95,
+      "id": 96,
       "partner_id": "org_openmat_ca",
       "name": "OpenMat MMA Toronto",
       "handle": "openmat.ca",
@@ -4561,10 +4701,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.602184+00:00"
+      "scraped_at": "2026-12-08T13:31:56.223033+00:00"
     },
     {
-      "id": 96,
+      "id": 97,
       "partner_id": "org_tracergolf_ca",
       "name": "Tracer Golf Toronto",
       "handle": "tracergolf.ca",
@@ -4607,10 +4747,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.604272+00:00"
+      "scraped_at": "2026-12-08T13:31:56.225053+00:00"
     },
     {
-      "id": 97,
+      "id": 98,
       "partner_id": "yt__RoundballBC",
       "name": "Roundball BC",
       "handle": "@RoundballBC",
@@ -4653,10 +4793,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.932892+00:00"
+      "scraped_at": "2026-12-08T13:31:56.561407+00:00"
     },
     {
-      "id": 98,
+      "id": 99,
       "partner_id": "eb_113590640231",
       "name": "Zak Drake, Head Coach at CANXL Soccer Training",
       "handle": "eventbrite/113590640231",
@@ -4699,10 +4839,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.936330+00:00"
+      "scraped_at": "2026-12-08T13:31:56.565256+00:00"
     },
     {
-      "id": 99,
+      "id": 100,
       "partner_id": "mu_maple-leaf-pickleball",
       "name": "Maple Leaf Pickleball & Racquet Sports Club",
       "handle": "meetup/maple-leaf-pickleball",
@@ -4747,10 +4887,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.940541+00:00"
+      "scraped_at": "2026-12-08T13:31:56.569885+00:00"
     },
     {
-      "id": 100,
+      "id": 101,
       "partner_id": "yt__MadT18",
       "name": "MadT18",
       "handle": "@MadT18",
@@ -4793,10 +4933,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.942431+00:00"
+      "scraped_at": "2026-12-08T13:31:56.571212+00:00"
     },
     {
-      "id": 101,
+      "id": 102,
       "partner_id": "yt__topdawgsoccer",
       "name": "Top Dawg Soccer",
       "handle": "@topdawgsoccer",
@@ -4839,10 +4979,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.946880+00:00"
+      "scraped_at": "2026-12-08T13:31:56.576474+00:00"
     },
     {
-      "id": 102,
+      "id": 103,
       "partner_id": "org_uwaterloo_ca",
       "name": "Waterloo Warriors Athletics & Rec",
       "handle": "uwaterloo.ca",
@@ -4885,10 +5025,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.606132+00:00"
+      "scraped_at": "2026-12-08T13:31:56.226700+00:00"
     },
     {
-      "id": 103,
+      "id": 104,
       "partner_id": "eb_15101080756",
       "name": "The Bentway",
       "handle": "eventbrite/15101080756",
@@ -4931,10 +5071,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.950419+00:00"
+      "scraped_at": "2026-12-08T13:31:56.580235+00:00"
     },
     {
-      "id": 104,
+      "id": 105,
       "partner_id": "org_hoopdome_com",
       "name": "HoopDome Toronto",
       "handle": "hoopdome.com",
@@ -4977,10 +5117,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.609495+00:00"
+      "scraped_at": "2026-12-08T13:31:56.230281+00:00"
     },
     {
-      "id": 105,
+      "id": 106,
       "partner_id": "org_alteaactive_com",
       "name": "Altea Active Toronto",
       "handle": "alteaactive.com",
@@ -5023,10 +5163,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.611821+00:00"
+      "scraped_at": "2026-12-08T13:31:56.232184+00:00"
     },
     {
-      "id": 106,
+      "id": 107,
       "partner_id": "yt__hockeysaskatchewan5764",
       "name": "Hockey Saskatchewan",
       "handle": "@hockeysaskatchewan5764",
@@ -5069,10 +5209,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.952418+00:00"
+      "scraped_at": "2026-12-08T13:31:56.582401+00:00"
     },
     {
-      "id": 107,
+      "id": 108,
       "partner_id": "mu_sunday-morning-soccer-meetup",
       "name": "Sunday Morning Men's Pickup Soccer",
       "handle": "meetup/sunday-morning-soccer-meetup",
@@ -5115,10 +5255,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.956812+00:00"
+      "scraped_at": "2026-12-08T13:31:56.587383+00:00"
     },
     {
-      "id": 108,
+      "id": 109,
       "partner_id": "yt__maggi_eklein",
       "name": "Maggie Klein",
       "handle": "@maggi.eklein",
@@ -5161,10 +5301,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.978255+00:00"
+      "scraped_at": "2026-12-08T13:31:56.590607+00:00"
     },
     {
-      "id": 109,
+      "id": 110,
       "partner_id": "mu_onec-rowing",
       "name": "ONEC Rowing",
       "handle": "meetup/onec-rowing",
@@ -5207,10 +5347,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.982344+00:00"
+      "scraped_at": "2026-12-08T13:31:56.595318+00:00"
     },
     {
-      "id": 110,
+      "id": 111,
       "partner_id": "mu_vanguard-quidditch",
       "name": "Vanguard Quidditch",
       "handle": "meetup/vanguard-quidditch",
@@ -5255,10 +5395,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.985682+00:00"
+      "scraped_at": "2026-12-08T13:31:56.599249+00:00"
     },
     {
-      "id": 111,
+      "id": 112,
       "partner_id": "yt__unccampusrec",
       "name": "UNC Campus Recreation",
       "handle": "@unccampusrec",
@@ -5303,10 +5443,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.989849+00:00"
+      "scraped_at": "2026-12-08T13:31:56.603879+00:00"
     },
     {
-      "id": 112,
+      "id": 113,
       "partner_id": "org_beachblast_ca",
       "name": "Beach Blast Toronto",
       "handle": "beachblast.ca",
@@ -5349,10 +5489,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.614143+00:00"
+      "scraped_at": "2026-12-08T13:31:56.234970+00:00"
     },
     {
-      "id": 113,
+      "id": 114,
       "partner_id": "yt__FlagFootballMedia",
       "name": "Flag Football Media",
       "handle": "@FlagFootballMedia",
@@ -5395,10 +5535,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.992098+00:00"
+      "scraped_at": "2026-12-08T13:31:56.606543+00:00"
     },
     {
-      "id": 114,
+      "id": 115,
       "partner_id": "mu_founders-running-club-montreal",
       "name": "Founders Running Club :: Montreal",
       "handle": "meetup/founders-running-club-montreal",
@@ -5441,10 +5581,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.996047+00:00"
+      "scraped_at": "2026-12-08T13:31:56.611398+00:00"
     },
     {
-      "id": 115,
+      "id": 116,
       "partner_id": "yt__LaurenMantha",
       "name": "Lauren Mantha",
       "handle": "@LaurenMantha",
@@ -5487,10 +5627,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.000002+00:00"
+      "scraped_at": "2026-12-08T13:31:56.616273+00:00"
     },
     {
-      "id": 116,
+      "id": 117,
       "partner_id": "yt__CHEHockey",
       "name": "Canadian Hockey Enterprises",
       "handle": "@CHEHockey",
@@ -5533,10 +5673,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.003908+00:00"
+      "scraped_at": "2026-12-08T13:31:56.619936+00:00"
     },
     {
-      "id": 117,
+      "id": 118,
       "partner_id": "yt__BasketballWorldToronto",
       "name": "Basketball World Toronto - Adult Programs",
       "handle": "@BasketballWorldToronto",
@@ -5579,10 +5719,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.007270+00:00"
+      "scraped_at": "2026-12-08T13:31:56.623433+00:00"
     },
     {
-      "id": 118,
+      "id": 119,
       "partner_id": "ig_torontowarriorsvb",
       "name": "Toronto Warriors Volleyball Club",
       "handle": "@torontowarriorsvb",
@@ -5625,10 +5765,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.009697+00:00"
+      "scraped_at": "2026-12-08T13:31:56.625732+00:00"
     },
     {
-      "id": 119,
+      "id": 120,
       "partner_id": "mu_50-vancouver-physical-activities-social-group",
       "name": "50 & Over Vancouver Physical Activities Social Group",
       "handle": "meetup/50-vancouver-physical-activities-social-group",
@@ -5673,10 +5813,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.014121+00:00"
+      "scraped_at": "2026-12-08T13:31:56.630468+00:00"
     },
     {
-      "id": 120,
+      "id": 121,
       "partner_id": "mu_leoevents",
       "name": "Scarborough Events & Social Club at Leo Bar & Grill",
       "handle": "meetup/leoevents",
@@ -5722,10 +5862,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.018455+00:00"
+      "scraped_at": "2026-12-08T13:31:56.635545+00:00"
     },
     {
-      "id": 121,
+      "id": 122,
       "partner_id": "yt__PickleplexDownsview",
       "name": "Pickleplex Downsview",
       "handle": "@PickleplexDownsview",
@@ -5768,10 +5908,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.021032+00:00"
+      "scraped_at": "2026-12-08T13:31:56.638046+00:00"
     },
     {
-      "id": 122,
+      "id": 123,
       "partner_id": "mu_social-sidequests-game-nights",
       "name": "Social Sidequests - Casual Tabletop Games",
       "handle": "meetup/social-sidequests-game-nights",
@@ -5814,10 +5954,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.025933+00:00"
+      "scraped_at": "2026-12-08T13:31:56.643525+00:00"
     },
     {
-      "id": 123,
+      "id": 124,
       "partner_id": "mu_meetup-group-dadazujh",
       "name": "Co-ed Volleyball!",
       "handle": "meetup/meetup-group-dadazujh",
@@ -5862,10 +6002,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.029636+00:00"
+      "scraped_at": "2026-12-08T13:31:56.648270+00:00"
     },
     {
-      "id": 124,
+      "id": 125,
       "partner_id": "eb_116247770851",
       "name": "Clic Social Events",
       "handle": "eventbrite/116247770851",
@@ -5908,10 +6048,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.033125+00:00"
+      "scraped_at": "2026-12-08T13:31:56.652389+00:00"
     },
     {
-      "id": 125,
+      "id": 126,
       "partner_id": "yt__GolfSimulatorCanada",
       "name": "Golf Simulator Canada",
       "handle": "@GolfSimulatorCanada",
@@ -5954,10 +6094,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.037235+00:00"
+      "scraped_at": "2026-12-08T13:31:56.656990+00:00"
     },
     {
-      "id": 126,
+      "id": 127,
       "partner_id": "eb_111790446471",
       "name": "Matchday Social",
       "handle": "eventbrite/111790446471",
@@ -6000,10 +6140,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.040328+00:00"
+      "scraped_at": "2026-12-08T13:31:56.660220+00:00"
     },
     {
-      "id": 127,
+      "id": 128,
       "partner_id": "eb_35723968473",
       "name": "Toronto Event Hub by Andrea Lo",
       "handle": "eventbrite/35723968473",
@@ -6046,10 +6186,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.044227+00:00"
+      "scraped_at": "2026-12-08T13:31:56.664613+00:00"
     },
     {
-      "id": 128,
+      "id": 129,
       "partner_id": "eb_13714721702",
       "name": "The Runner's Academy",
       "handle": "eventbrite/13714721702",
@@ -6092,10 +6232,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.047734+00:00"
+      "scraped_at": "2026-12-08T13:31:56.668446+00:00"
     },
     {
-      "id": 129,
+      "id": 130,
       "partner_id": "eb_11104564611",
       "name": "The Silent Party Company \u00ae",
       "handle": "eventbrite/11104564611",
@@ -6138,10 +6278,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.051486+00:00"
+      "scraped_at": "2026-12-08T13:31:56.672651+00:00"
     },
     {
-      "id": 130,
+      "id": 131,
       "partner_id": "yt__CoachJeremy",
       "name": "Coach Jeremy",
       "handle": "@CoachJeremy",
@@ -6153,7 +6293,7 @@
       "province_state": "Ontario",
       "city": "",
       "audience_count": 2792000,
-      "audience_text": "2,787,200 followers",
+      "audience_text": "2,792,000 followers",
       "audience_tier": "mega",
       "youtube_followers": 1340000,
       "instagram_followers": 473000,
@@ -6184,10 +6324,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.054293+00:00"
+      "scraped_at": "2026-12-08T13:31:56.675299+00:00"
     },
     {
-      "id": 131,
+      "id": 132,
       "partner_id": "yt__ElevateYourselfOfficial",
       "name": "Elevate Yourself",
       "handle": "@ElevateYourselfOfficial",
@@ -6230,10 +6370,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.058469+00:00"
+      "scraped_at": "2026-12-08T13:31:56.681664+00:00"
     },
     {
-      "id": 132,
+      "id": 133,
       "partner_id": "yt__Next22Chapter",
       "name": "The Next Chapter",
       "handle": "@Next22Chapter",
@@ -6276,10 +6416,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.060704+00:00"
+      "scraped_at": "2026-12-08T13:31:56.683360+00:00"
     },
     {
-      "id": 133,
+      "id": 134,
       "partner_id": "yt__PrecisionBoxing",
       "name": "Precision Striking",
       "handle": "@PrecisionBoxing",
@@ -6322,10 +6462,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.064191+00:00"
+      "scraped_at": "2026-12-08T13:31:56.687262+00:00"
     },
     {
-      "id": 134,
+      "id": 135,
       "partner_id": "yt__robbyrow",
       "name": "Robby Rowland",
       "handle": "@robbyrow",
@@ -6368,10 +6508,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.071725+00:00"
+      "scraped_at": "2026-12-08T13:31:56.692146+00:00"
     },
     {
-      "id": 135,
+      "id": 136,
       "partner_id": "yt__watchUFAtv",
       "name": "UFA Ultimate Frisbee Association",
       "handle": "@watchUFAtv",
@@ -6414,10 +6554,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.075693+00:00"
+      "scraped_at": "2026-12-08T13:31:56.695699+00:00"
     },
     {
-      "id": 136,
+      "id": 137,
       "partner_id": "yt__CoachChijo",
       "name": "Coach Chijo",
       "handle": "@CoachChijo",
@@ -6460,10 +6600,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.079532+00:00"
+      "scraped_at": "2026-12-08T13:31:56.700072+00:00"
     },
     {
-      "id": 137,
+      "id": 138,
       "partner_id": "yt__DSARM",
       "name": "DSARM",
       "handle": "@DSARM",
@@ -6506,10 +6646,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.084530+00:00"
+      "scraped_at": "2026-12-08T13:31:56.705307+00:00"
     },
     {
-      "id": 138,
+      "id": 139,
       "partner_id": "yt__MMAShredded",
       "name": "Jeff Chan MMAShredded",
       "handle": "@MMAShredded",
@@ -6554,10 +6694,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.087932+00:00"
+      "scraped_at": "2026-12-08T13:31:56.709395+00:00"
     },
     {
-      "id": 139,
+      "id": 140,
       "partner_id": "yt__workoutwithgina",
       "name": "WORKOUT WITH GINA",
       "handle": "@workoutwithgina",
@@ -6600,10 +6740,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.090415+00:00"
+      "scraped_at": "2026-12-08T13:31:56.711427+00:00"
     },
     {
-      "id": 140,
+      "id": 141,
       "partner_id": "yt__ianwhietala",
       "name": "Ian Hietala",
       "handle": "@ianwhietala",
@@ -6646,10 +6786,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.092726+00:00"
+      "scraped_at": "2026-12-08T13:31:56.713292+00:00"
     },
     {
-      "id": 141,
+      "id": 142,
       "partner_id": "yt__bauerhockey",
       "name": "Bauer Hockey",
       "handle": "@bauerhockey",
@@ -6692,10 +6832,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.094299+00:00"
+      "scraped_at": "2026-12-08T13:31:56.714799+00:00"
     },
     {
-      "id": 142,
+      "id": 143,
       "partner_id": "yt__94feetofgame",
       "name": "Phil Handy",
       "handle": "@94feetofgame",
@@ -6738,10 +6878,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.098668+00:00"
+      "scraped_at": "2026-12-08T13:31:56.719163+00:00"
     },
     {
-      "id": 143,
+      "id": 144,
       "partner_id": "yt__Summerfunfitness",
       "name": "Summerfunfitness",
       "handle": "@Summerfunfitness",
@@ -6784,10 +6924,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.100992+00:00"
+      "scraped_at": "2026-12-08T13:31:56.721029+00:00"
     },
     {
-      "id": 144,
+      "id": 145,
       "partner_id": "yt__itrainhockey",
       "name": "iTrain Hockey",
       "handle": "@itrainhockey",
@@ -6832,10 +6972,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.103949+00:00"
+      "scraped_at": "2026-12-08T13:31:56.724404+00:00"
     },
     {
-      "id": 145,
+      "id": 146,
       "partner_id": "yt__IntuitiveTennis",
       "name": "Intuitive Tennis",
       "handle": "@IntuitiveTennis",
@@ -6878,10 +7018,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.108160+00:00"
+      "scraped_at": "2026-12-08T13:31:56.729013+00:00"
     },
     {
-      "id": 146,
+      "id": 147,
       "partner_id": "yt__Chewjitsu",
       "name": "Chewjitsu",
       "handle": "@Chewjitsu",
@@ -6924,10 +7064,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.110645+00:00"
+      "scraped_at": "2026-12-08T13:31:56.731184+00:00"
     },
     {
-      "id": 147,
+      "id": 148,
       "partner_id": "yt__ProgressiveSoccer",
       "name": "Progressive Soccer",
       "handle": "@ProgressiveSoccer",
@@ -6970,10 +7110,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.113093+00:00"
+      "scraped_at": "2026-12-08T13:31:56.733588+00:00"
     },
     {
-      "id": 148,
+      "id": 149,
       "partner_id": "yt__LukeKwonGolf",
       "name": "Luke Kwon Golf",
       "handle": "@LukeKwonGolf",
@@ -7016,10 +7156,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.115049+00:00"
+      "scraped_at": "2026-12-08T13:31:56.735182+00:00"
     },
     {
-      "id": 149,
+      "id": 150,
       "partner_id": "yt__BrooksHolt",
       "name": "Brooks Holt",
       "handle": "@BrooksHolt",
@@ -7062,10 +7202,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.117287+00:00"
+      "scraped_at": "2026-12-08T13:31:56.736870+00:00"
     },
     {
-      "id": 150,
+      "id": 151,
       "partner_id": "yt__UltimateBaseballTraining",
       "name": "Ultimate Baseball Training",
       "handle": "@UltimateBaseballTraining",
@@ -7108,10 +7248,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.120679+00:00"
+      "scraped_at": "2026-12-08T13:31:56.739862+00:00"
     },
     {
-      "id": 151,
+      "id": 152,
       "partner_id": "yt__keithpoitierperformance",
       "name": "Keith Poitier Performance",
       "handle": "@keithpoitierperformance",
@@ -7154,10 +7294,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.123183+00:00"
+      "scraped_at": "2026-12-08T13:31:56.742263+00:00"
     },
     {
-      "id": 152,
+      "id": 153,
       "partner_id": "yt__CoachZahabi",
       "name": "Tristar Gym",
       "handle": "@CoachZahabi",
@@ -7202,10 +7342,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.127175+00:00"
+      "scraped_at": "2026-12-08T13:31:56.747030+00:00"
     },
     {
-      "id": 153,
+      "id": 154,
       "partner_id": "yt__ZaireOdleGolf",
       "name": "Zaire Odle Golf",
       "handle": "@ZaireOdleGolf",
@@ -7248,10 +7388,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.129088+00:00"
+      "scraped_at": "2026-12-08T13:31:56.748591+00:00"
     },
     {
-      "id": 154,
+      "id": 155,
       "partner_id": "yt__thepickleballclinic",
       "name": "The Pickleball Clinic",
       "handle": "@thepickleballclinic",
@@ -7294,10 +7434,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.132494+00:00"
+      "scraped_at": "2026-12-08T13:31:56.752009+00:00"
     },
     {
-      "id": 155,
+      "id": 156,
       "partner_id": "yt__AntonelliBaseball",
       "name": "Antonelli Baseball",
       "handle": "@AntonelliBaseball",
@@ -7340,10 +7480,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.135407+00:00"
+      "scraped_at": "2026-12-08T13:31:56.755445+00:00"
     },
     {
-      "id": 156,
+      "id": 157,
       "partner_id": "yt__thatpickleballguy",
       "name": "ThatPickleballGuy - Kyle Koszuta",
       "handle": "@thatpickleballguy",
@@ -7386,10 +7526,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.138219+00:00"
+      "scraped_at": "2026-12-08T13:31:56.757829+00:00"
     },
     {
-      "id": 157,
+      "id": 158,
       "partner_id": "yt__tanner_pickleball",
       "name": "tanner.pickleball",
       "handle": "@tanner.pickleball",
@@ -7432,10 +7572,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.141266+00:00"
+      "scraped_at": "2026-12-08T13:31:56.761217+00:00"
     },
     {
-      "id": 158,
+      "id": 159,
       "partner_id": "yt__BreakthroughBBall",
       "name": "BreakthroughBBall",
       "handle": "@BreakthroughBBall",
@@ -7478,10 +7618,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.145289+00:00"
+      "scraped_at": "2026-12-08T13:31:56.765728+00:00"
     },
     {
-      "id": 159,
+      "id": 160,
       "partner_id": "yt__Isaiah_Nolan",
       "name": "Isaiah Nolan",
       "handle": "@Isaiah_Nolan",
@@ -7524,10 +7664,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.147576+00:00"
+      "scraped_at": "2026-12-08T13:31:56.767583+00:00"
     },
     {
-      "id": 160,
+      "id": 161,
       "partner_id": "yt__TotalTennisDomination",
       "name": "Total Tennis Domination",
       "handle": "@TotalTennisDomination",
@@ -7570,10 +7710,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.151539+00:00"
+      "scraped_at": "2026-12-08T13:31:56.773048+00:00"
     },
     {
-      "id": 161,
+      "id": 162,
       "partner_id": "yt__Hennen_Workouts",
       "name": "Hennen Workouts Basketball",
       "handle": "@Hennen_Workouts",
@@ -7618,10 +7758,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.153857+00:00"
+      "scraped_at": "2026-12-08T13:31:56.774761+00:00"
     },
     {
-      "id": 162,
+      "id": 163,
       "partner_id": "yt__thesoccertournament7v7",
       "name": "The Soccer Tournament (TST)",
       "handle": "@thesoccertournament7v7",
@@ -7666,10 +7806,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.156948+00:00"
+      "scraped_at": "2026-12-08T13:31:56.777997+00:00"
     },
     {
-      "id": 163,
+      "id": 164,
       "partner_id": "yt__hollyjobrooks",
       "name": "Holly Brooks",
       "handle": "@hollyjobrooks",
@@ -7714,10 +7854,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.158997+00:00"
+      "scraped_at": "2026-12-08T13:31:56.780059+00:00"
     },
     {
-      "id": 164,
+      "id": 165,
       "partner_id": "yt__OHL",
       "name": "OHL - Ontario Hockey League",
       "handle": "@OHL",
@@ -7760,10 +7900,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.162499+00:00"
+      "scraped_at": "2026-12-08T13:31:56.783718+00:00"
     },
     {
-      "id": 165,
+      "id": 166,
       "partner_id": "yt__MKVB_2",
       "name": "MaKuro",
       "handle": "@MKVB.2",
@@ -7806,10 +7946,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.167083+00:00"
+      "scraped_at": "2026-12-08T13:31:56.789168+00:00"
     },
     {
-      "id": 166,
+      "id": 167,
       "partner_id": "yt__OneUpBasketball",
       "name": "One Up Basketball Training",
       "handle": "@OneUpBasketball",
@@ -7852,10 +7992,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.171844+00:00"
+      "scraped_at": "2026-12-08T13:31:56.794479+00:00"
     },
     {
-      "id": 167,
+      "id": 168,
       "partner_id": "yt__CoachAshworth",
       "name": "Coach Ashworth",
       "handle": "@CoachAshworth",
@@ -7898,10 +8038,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.175819+00:00"
+      "scraped_at": "2026-12-08T13:31:56.799130+00:00"
     },
     {
-      "id": 168,
+      "id": 169,
       "partner_id": "yt__pickleballplaybook",
       "name": "Pickleball Playbook - Austin Hardy",
       "handle": "@pickleballplaybook",
@@ -7944,10 +8084,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.178199+00:00"
+      "scraped_at": "2026-12-08T13:31:56.803114+00:00"
     },
     {
-      "id": 169,
+      "id": 170,
       "partner_id": "yt__CanadaBasketball",
       "name": "Canada Basketball",
       "handle": "@CanadaBasketball",
@@ -7990,10 +8130,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.199172+00:00"
+      "scraped_at": "2026-12-08T13:31:56.804705+00:00"
     },
     {
-      "id": 170,
+      "id": 171,
       "partner_id": "yt__OutofSystemOfficial",
       "name": "Out of System",
       "handle": "@OutofSystemOfficial",
@@ -8036,10 +8176,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.201524+00:00"
+      "scraped_at": "2026-12-08T13:31:56.806865+00:00"
     },
     {
-      "id": 171,
+      "id": 172,
       "partner_id": "yt__BenJohns_pb",
       "name": "Ben Johns",
       "handle": "@BenJohns_pb",
@@ -8082,10 +8222,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.203739+00:00"
+      "scraped_at": "2026-12-08T13:31:56.808931+00:00"
     },
     {
-      "id": 172,
+      "id": 173,
       "partner_id": "yt__PBSportsClub",
       "name": "P.B Sports Club",
       "handle": "@PBSportsClub",
@@ -8128,10 +8268,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.208392+00:00"
+      "scraped_at": "2026-12-08T13:31:56.813935+00:00"
     },
     {
-      "id": 173,
+      "id": 174,
       "partner_id": "yt__Setup4Impact",
       "name": "Kirk Junge (Setup4impact Golf)",
       "handle": "@Setup4Impact",
@@ -8174,10 +8314,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.212792+00:00"
+      "scraped_at": "2026-12-08T13:31:56.818726+00:00"
     },
     {
-      "id": 174,
+      "id": 175,
       "partner_id": "org_sweatandtonic_com",
       "name": "Sweat and Tonic Toronto",
       "handle": "sweatandtonic.com",
@@ -8220,56 +8360,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.616447+00:00"
+      "scraped_at": "2026-12-08T13:31:56.237121+00:00"
     },
     {
-      "id": 175,
-      "partner_id": "org_ontariovolleyball_org",
-      "name": "Ontario Volleyball Association",
-      "handle": "ontariovolleyball.org",
-      "partner_type": "sports_org",
-      "partner_role": "Tournament Operator",
-      "primary_platform": "website",
-      "profile_url": "https://www.ontariovolleyball.org",
-      "country": "Canada",
-      "province_state": "Ontario",
-      "city": "Toronto",
-      "audience_count": 68240,
-      "audience_text": "68,240 followers",
-      "audience_tier": "micro",
-      "youtube_followers": 5570,
-      "instagram_followers": 53000,
-      "tiktok_followers": 9670,
-      "bluesky_followers": 0,
-      "meetup_members": 0,
-      "primary_sport": "Volleyball",
-      "sub_niche": "Grass & Reverse Co-Ed Tournaments",
-      "secondary_sports": [],
-      "bio": "skip navigation Search Search Current Jackpot $1001 Updated just now FALL CLASSIC DRAW IS HERE!! JACKPOT TICKET SALES CLOSE NOV 22ND! EARLY BIRD WINNING TICKET #A-99761801 FALL CLASSIC DRAW IS HERE!! TICKET SALES CLOSE NOVEMBER 22ND! EARLY BIRD WINNING TICKET # A-99761801 Buy Tickets Here Must be 18+ \u2666 RAF1572151 \u2666 Play Responsibly \u2666 connexontario.ca Must be 18+ \u2666 RAF1572151 Play Responsibly \u2666 connexontario.ca News Registration Deadlines Reminder",
-      "business_email": "",
-      "website": "https://www.ontariovolleyball.org",
-      "youtube_url": "https://www.youtube.com/@OntarioVolleyballAssociation",
-      "instagram_url": "https://instagram.com/ova_updates",
-      "tiktok_url": "https://tiktok.com/@ova_updates",
-      "facebook_url": "https://facebook.com/ontariovolleyball",
-      "x_url": "",
-      "threads_url": "https://threads.net/@ova_updates",
-      "linkedin_url": "",
-      "pinterest_url": "",
-      "reddit_url": "",
-      "strava_url": "",
-      "bluesky_url": "",
-      "meetup_url": "",
-      "eventbrite_url": "",
-      "contacted": 0,
-      "contacted_at": "",
-      "outreach_status": "not_contacted",
-      "outreach_notes": "",
-      "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.619393+00:00"
-    },
-    {
-      "id": 176,
+      "id": 177,
       "partner_id": "org_ontariosoccer_net",
       "name": "Ontario Soccer",
       "handle": "ontariosoccer.net",
@@ -8312,10 +8406,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.626144+00:00"
+      "scraped_at": "2026-12-08T13:31:56.244062+00:00"
     },
     {
-      "id": 177,
+      "id": 178,
       "partner_id": "yt__ProSpeedBaseball",
       "name": "Pro Speed Baseball",
       "handle": "@ProSpeedBaseball",
@@ -8358,10 +8452,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.215781+00:00"
+      "scraped_at": "2026-12-08T13:31:56.821943+00:00"
     },
     {
-      "id": 178,
+      "id": 179,
       "partner_id": "yt__realcoachl",
       "name": "Coach Lyonel Anderson, CSCS",
       "handle": "@realcoachl",
@@ -8404,10 +8498,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.220571+00:00"
+      "scraped_at": "2026-12-08T13:31:56.826438+00:00"
     },
     {
-      "id": 179,
+      "id": 180,
       "partner_id": "yt__joshrutherfordgolf",
       "name": "Josh Rutherford | Golf",
       "handle": "@joshrutherfordgolf",
@@ -8450,10 +8544,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.224459+00:00"
+      "scraped_at": "2026-12-08T13:31:56.830226+00:00"
     },
     {
-      "id": 180,
+      "id": 181,
       "partner_id": "yt__JiuJitsuFiveO",
       "name": "Jiu Jitsu Five-O // BJJ Training for the Street",
       "handle": "@JiuJitsuFiveO",
@@ -8496,10 +8590,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.227263+00:00"
+      "scraped_at": "2026-12-08T13:31:56.832732+00:00"
     },
     {
-      "id": 181,
+      "id": 182,
       "partner_id": "yt__slowpitchbros",
       "name": "The Slowpitch Bros",
       "handle": "@slowpitchbros",
@@ -8542,10 +8636,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.229513+00:00"
+      "scraped_at": "2026-12-08T13:31:56.834762+00:00"
     },
     {
-      "id": 182,
+      "id": 183,
       "partner_id": "yt__ElYuyuBoxing",
       "name": "El Yuyu",
       "handle": "@ElYuyuBoxing",
@@ -8588,10 +8682,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.231840+00:00"
+      "scraped_at": "2026-12-08T13:31:56.837092+00:00"
     },
     {
-      "id": 183,
+      "id": 184,
       "partner_id": "yt__CanadaSoccerTV",
       "name": "Canada Soccer",
       "handle": "@CanadaSoccerTV",
@@ -8634,10 +8728,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.233892+00:00"
+      "scraped_at": "2026-12-08T13:31:56.838555+00:00"
     },
     {
-      "id": 184,
+      "id": 185,
       "partner_id": "yt__BeerLeagueHockeyGuy",
       "name": "Beer League Hockey Guy",
       "handle": "@BeerLeagueHockeyGuy",
@@ -8680,10 +8774,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.236388+00:00"
+      "scraped_at": "2026-12-08T13:31:56.840808+00:00"
     },
     {
-      "id": 185,
+      "id": 186,
       "partner_id": "yt__MacBoucherGolf",
       "name": "Mac Boucher Golf",
       "handle": "@MacBoucherGolf",
@@ -8726,10 +8820,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.238739+00:00"
+      "scraped_at": "2026-12-08T13:31:56.842887+00:00"
     },
     {
-      "id": 186,
+      "id": 187,
       "partner_id": "yt__PPAxMLPasia",
       "name": "PPA x MLP Asia",
       "handle": "@PPAxMLPasia",
@@ -8772,10 +8866,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.241145+00:00"
+      "scraped_at": "2026-12-08T13:31:56.844571+00:00"
     },
     {
-      "id": 187,
+      "id": 188,
       "partner_id": "yt__tjltraining",
       "name": "TJL Training",
       "handle": "@tjltraining",
@@ -8818,10 +8912,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.244507+00:00"
+      "scraped_at": "2026-12-08T13:31:56.848262+00:00"
     },
     {
-      "id": 188,
+      "id": 189,
       "partner_id": "yt__JOLLEYBALLOFFICIAL",
       "name": "JOLLEYBALL",
       "handle": "@JOLLEYBALLOFFICIAL",
@@ -8866,10 +8960,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.246416+00:00"
+      "scraped_at": "2026-12-08T13:31:56.849736+00:00"
     },
     {
-      "id": 189,
+      "id": 190,
       "partner_id": "yt__softballpremiertv",
       "name": "SOFTBALL PREMIER TV",
       "handle": "@softballpremiertv",
@@ -8912,10 +9006,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.248335+00:00"
+      "scraped_at": "2026-12-08T13:31:56.851388+00:00"
     },
     {
-      "id": 190,
+      "id": 191,
       "partner_id": "yt__JermaineCurtis55",
       "name": "Jermaine Curtis",
       "handle": "@JermaineCurtis55",
@@ -8958,10 +9052,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.251019+00:00"
+      "scraped_at": "2026-12-08T13:31:56.854254+00:00"
     },
     {
-      "id": 191,
+      "id": 192,
       "partner_id": "yt__tjrugbymuscle",
       "name": "Rugby Muscle",
       "handle": "@tjrugbymuscle",
@@ -9006,10 +9100,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.253936+00:00"
+      "scraped_at": "2026-12-08T13:31:56.857199+00:00"
     },
     {
-      "id": 192,
+      "id": 193,
       "partner_id": "yt__athena_pickleball",
       "name": "Coach Jess | Athena Pickleball",
       "handle": "@athena.pickleball",
@@ -9052,10 +9146,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.258523+00:00"
+      "scraped_at": "2026-12-08T13:31:56.862359+00:00"
     },
     {
-      "id": 402,
+      "id": 194,
       "partner_id": "yt__VITERIBOXINGENGLISH",
       "name": "VITERI BOXING ENGLISH",
       "handle": "@VITERIBOXINGENGLISH",
@@ -9098,10 +9192,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.260702+00:00"
+      "scraped_at": "2026-12-08T13:31:56.864225+00:00"
     },
     {
-      "id": 193,
+      "id": 195,
       "partner_id": "yt__TorontoUnitedPC",
       "name": "Toronto United Pickleball Club",
       "handle": "@TorontoUnitedPC",
@@ -9144,10 +9238,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.263094+00:00"
+      "scraped_at": "2026-12-08T13:31:56.866339+00:00"
     },
     {
-      "id": 194,
+      "id": 196,
       "partner_id": "yt__fourathletes4",
       "name": "Four Athletes",
       "handle": "@fourathletes4",
@@ -9190,10 +9284,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.266070+00:00"
+      "scraped_at": "2026-12-08T13:31:56.869480+00:00"
     },
     {
-      "id": 195,
+      "id": 197,
       "partner_id": "yt__MK3Volleyball",
       "name": "MK3Volleyball",
       "handle": "@MK3Volleyball",
@@ -9236,10 +9330,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.268099+00:00"
+      "scraped_at": "2026-12-08T13:31:56.871121+00:00"
     },
     {
-      "id": 196,
+      "id": 198,
       "partner_id": "yt__pickleballpick-apart9787",
       "name": "Pickleball Pick-Apart",
       "handle": "@pickleballpick-apart9787",
@@ -9282,10 +9376,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.272283+00:00"
+      "scraped_at": "2026-12-08T13:31:56.875660+00:00"
     },
     {
-      "id": 197,
+      "id": 199,
       "partner_id": "org_blacktoerunning_com",
       "name": "BlackToe Running Toronto",
       "handle": "blacktoerunning.com",
@@ -9328,10 +9422,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.629098+00:00"
+      "scraped_at": "2026-12-08T13:31:56.247144+00:00"
     },
     {
-      "id": 198,
+      "id": 200,
       "partner_id": "yt__jawsgolf",
       "name": "JAWS GOLF",
       "handle": "@jawsgolf",
@@ -9374,10 +9468,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.274075+00:00"
+      "scraped_at": "2026-12-08T13:31:56.877189+00:00"
     },
     {
-      "id": 199,
+      "id": 201,
       "partner_id": "mu_Toronto-Soccer-Meetup",
       "name": "Toronto Soccer Meetup",
       "handle": "meetup/Toronto-Soccer-Meetup",
@@ -9420,10 +9514,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.278329+00:00"
+      "scraped_at": "2026-12-08T13:31:56.881365+00:00"
     },
     {
-      "id": 200,
+      "id": 202,
       "partner_id": "yt__thepickleballchiropractor",
       "name": "Michael Oakson",
       "handle": "@thepickleballchiropractor",
@@ -9466,10 +9560,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.282601+00:00"
+      "scraped_at": "2026-12-08T13:31:56.885655+00:00"
     },
     {
-      "id": 201,
+      "id": 203,
       "partner_id": "yt__NatkeVolleyball",
       "name": "Natke Volleyball",
       "handle": "@NatkeVolleyball",
@@ -9512,10 +9606,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.286229+00:00"
+      "scraped_at": "2026-12-08T13:31:56.890048+00:00"
     },
     {
-      "id": 202,
+      "id": 204,
       "partner_id": "yt__DavidvsGoliathBJJ",
       "name": "DVG JIU JITSU",
       "handle": "@DavidvsGoliathBJJ",
@@ -9558,10 +9652,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.292580+00:00"
+      "scraped_at": "2026-12-08T13:31:56.894422+00:00"
     },
     {
-      "id": 203,
+      "id": 205,
       "partner_id": "yt__downholers",
       "name": "The Beer League",
       "handle": "@downholers",
@@ -9604,10 +9698,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.294644+00:00"
+      "scraped_at": "2026-12-08T13:31:56.896520+00:00"
     },
     {
-      "id": 204,
+      "id": 206,
       "partner_id": "yt__ShootAWay",
       "name": "Shoot-A-Way",
       "handle": "@ShootAWay",
@@ -9650,10 +9744,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.298034+00:00"
+      "scraped_at": "2026-12-08T13:31:56.899398+00:00"
     },
     {
-      "id": 205,
+      "id": 207,
       "partner_id": "yt__soccerdots",
       "name": "Soccer Dots",
       "handle": "@soccerdots",
@@ -9696,10 +9790,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.301141+00:00"
+      "scraped_at": "2026-12-08T13:31:56.902369+00:00"
     },
     {
-      "id": 206,
+      "id": 208,
       "partner_id": "yt__standardjiujitsu",
       "name": "Standard Jiu-Jitsu",
       "handle": "@standardjiujitsu",
@@ -9742,10 +9836,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.303253+00:00"
+      "scraped_at": "2026-12-08T13:31:56.904107+00:00"
     },
     {
-      "id": 207,
+      "id": 209,
       "partner_id": "yt__TonyMillerCoach",
       "name": "Coach Tony Miller",
       "handle": "@TonyMillerCoach",
@@ -9788,10 +9882,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.305886+00:00"
+      "scraped_at": "2026-12-08T13:31:56.905949+00:00"
     },
     {
-      "id": 208,
+      "id": 210,
       "partner_id": "yt__kingsslowpitchsoftball",
       "name": "Kings Slowpitch Softball Reloaded",
       "handle": "@kingsslowpitchsoftball",
@@ -9834,10 +9928,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.307883+00:00"
+      "scraped_at": "2026-12-08T13:31:56.907390+00:00"
     },
     {
-      "id": 209,
+      "id": 211,
       "partner_id": "org_jamsports_com",
       "name": "JAM Sports Toronto",
       "handle": "jamsports.com",
@@ -9880,10 +9974,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.631514+00:00"
+      "scraped_at": "2026-12-08T13:31:56.250404+00:00"
     },
     {
-      "id": 210,
+      "id": 212,
       "partner_id": "org_parkdaleroadrunners_com",
       "name": "Parkdale Roadrunners",
       "handle": "parkdaleroadrunners.com",
@@ -9926,10 +10020,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.633554+00:00"
+      "scraped_at": "2026-12-08T13:31:56.252086+00:00"
     },
     {
-      "id": 211,
+      "id": 213,
       "partner_id": "yt__icehockeydrills",
       "name": "IceHockeySystems_com",
       "handle": "@icehockeydrills",
@@ -9972,10 +10066,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.311925+00:00"
+      "scraped_at": "2026-12-08T13:31:56.911830+00:00"
     },
     {
-      "id": 212,
+      "id": 214,
       "partner_id": "ig_soccertoronto",
       "name": "Soccer Toronto",
       "handle": "@soccertoronto",
@@ -10020,10 +10114,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.314600+00:00"
+      "scraped_at": "2026-12-08T13:31:56.913716+00:00"
     },
     {
-      "id": 213,
+      "id": 215,
       "partner_id": "yt__Pickleball-Hub",
       "name": "Pickleball Hub",
       "handle": "@Pickleball-Hub",
@@ -10066,10 +10160,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.318740+00:00"
+      "scraped_at": "2026-12-08T13:31:56.918519+00:00"
     },
     {
-      "id": 214,
+      "id": 216,
       "partner_id": "yt__TheCoachesSite",
       "name": "The Coaches Site",
       "handle": "@TheCoachesSite",
@@ -10112,10 +10206,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.321345+00:00"
+      "scraped_at": "2026-12-08T13:31:56.920499+00:00"
     },
     {
-      "id": 215,
+      "id": 217,
       "partner_id": "yt__tightknitgolfclub",
       "name": "Tight Knit Golf Club",
       "handle": "@tightknitgolfclub",
@@ -10158,10 +10252,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.326146+00:00"
+      "scraped_at": "2026-12-08T13:31:56.925741+00:00"
     },
     {
-      "id": 216,
+      "id": 218,
       "partner_id": "yt__kelly_goodnow",
       "name": "Kelly Goodnow",
       "handle": "@kelly.goodnow",
@@ -10204,10 +10298,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.328565+00:00"
+      "scraped_at": "2026-12-08T13:31:56.930579+00:00"
     },
     {
-      "id": 217,
+      "id": 219,
       "partner_id": "org_canlansports_com",
       "name": "Canlan Sports",
       "handle": "canlansports.com",
@@ -10250,10 +10344,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.635138+00:00"
+      "scraped_at": "2026-12-08T13:31:56.253513+00:00"
     },
     {
-      "id": 218,
+      "id": 220,
       "partner_id": "yt__WhoIsBritainHoops",
       "name": "WhoIsBritainHoops",
       "handle": "@WhoIsBritainHoops",
@@ -10296,10 +10390,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.331138+00:00"
+      "scraped_at": "2026-12-08T13:31:56.932832+00:00"
     },
     {
-      "id": 219,
+      "id": 221,
       "partner_id": "mu_mracx-outdoor-gym",
       "name": "MRACX Hiking",
       "handle": "meetup/mracx-outdoor-gym",
@@ -10344,10 +10438,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.335370+00:00"
+      "scraped_at": "2026-12-08T13:31:56.937479+00:00"
     },
     {
-      "id": 220,
+      "id": 222,
       "partner_id": "yt__AylexPickleball",
       "name": "Aylex Pickleball Academy",
       "handle": "@AylexPickleball",
@@ -10390,10 +10484,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.338031+00:00"
+      "scraped_at": "2026-12-08T13:31:56.940172+00:00"
     },
     {
-      "id": 221,
+      "id": 223,
       "partner_id": "yt__BeerLeagueBeauty311",
       "name": "Beer League Beauty",
       "handle": "@BeerLeagueBeauty311",
@@ -10436,10 +10530,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.340501+00:00"
+      "scraped_at": "2026-12-08T13:31:56.942261+00:00"
     },
     {
-      "id": 222,
+      "id": 224,
       "partner_id": "yt__ShouldveBeenPar",
       "name": "Should've Been Par",
       "handle": "@ShouldveBeenPar",
@@ -10482,10 +10576,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.345412+00:00"
+      "scraped_at": "2026-12-08T13:31:56.947627+00:00"
     },
     {
-      "id": 223,
+      "id": 225,
       "partner_id": "yt__PerfectlyAverageGolf",
       "name": "PerfectlyAverageGolf",
       "handle": "@PerfectlyAverageGolf",
@@ -10528,10 +10622,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.347147+00:00"
+      "scraped_at": "2026-12-08T13:31:56.949133+00:00"
     },
     {
-      "id": 224,
+      "id": 226,
       "partner_id": "yt__LeagueNightSoftball",
       "name": "League Night Softball",
       "handle": "@LeagueNightSoftball",
@@ -10574,10 +10668,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.350613+00:00"
+      "scraped_at": "2026-12-08T13:31:56.952495+00:00"
     },
     {
-      "id": 225,
+      "id": 227,
       "partner_id": "ig_futsalclubtoronto",
       "name": "Futsal Club Toronto",
       "handle": "@futsalclubtoronto",
@@ -10589,7 +10683,7 @@
       "province_state": "Ontario",
       "city": "Toronto",
       "audience_count": 7848,
-      "audience_text": "7,847 followers",
+      "audience_text": "7,848 followers",
       "audience_tier": "nano",
       "youtube_followers": 177,
       "instagram_followers": 7671,
@@ -10620,10 +10714,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.352887+00:00"
+      "scraped_at": "2026-12-08T13:31:56.954479+00:00"
     },
     {
-      "id": 226,
+      "id": 228,
       "partner_id": "mu_soccerhub",
       "name": "Soccer Hub",
       "handle": "meetup/soccerhub",
@@ -10666,10 +10760,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.357110+00:00"
+      "scraped_at": "2026-12-08T13:31:56.959120+00:00"
     },
     {
-      "id": 227,
+      "id": 229,
       "partner_id": "ig_thejarpickleball",
       "name": "The Jar Pickleball Club",
       "handle": "@thejarpickleball",
@@ -10712,10 +10806,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.359777+00:00"
+      "scraped_at": "2026-12-08T13:31:56.961325+00:00"
     },
     {
-      "id": 228,
+      "id": 230,
       "partner_id": "yt__OpenPlayPickleball",
       "name": "Open Play Pickleball",
       "handle": "@OpenPlayPickleball",
@@ -10758,10 +10852,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.362038+00:00"
+      "scraped_at": "2026-12-08T13:31:56.963547+00:00"
     },
     {
-      "id": 229,
+      "id": 231,
       "partner_id": "yt__ryan_keeping",
       "name": "Ryan Keeping",
       "handle": "@ryan.keeping",
@@ -10804,10 +10898,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.364622+00:00"
+      "scraped_at": "2026-12-08T13:31:56.965868+00:00"
     },
     {
-      "id": 230,
+      "id": 232,
       "partner_id": "yt__BeerLeagueHockey",
       "name": "Beer League Hockey",
       "handle": "@BeerLeagueHockey",
@@ -10850,10 +10944,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.366820+00:00"
+      "scraped_at": "2026-12-08T13:31:56.967737+00:00"
     },
     {
-      "id": 231,
+      "id": 233,
       "partner_id": "yt__DelaneyHockey",
       "name": "Spectate Hockey",
       "handle": "@DelaneyHockey",
@@ -10896,10 +10990,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.370771+00:00"
+      "scraped_at": "2026-12-08T13:31:56.972390+00:00"
     },
     {
-      "id": 232,
+      "id": 234,
       "partner_id": "yt__themdmedia",
       "name": "MD Media",
       "handle": "@themdmedia",
@@ -10942,10 +11036,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.372763+00:00"
+      "scraped_at": "2026-12-08T13:31:56.973854+00:00"
     },
     {
-      "id": 233,
+      "id": 235,
       "partner_id": "yt__BadPickleball",
       "name": "Bad Pickleball",
       "handle": "@BadPickleball",
@@ -10988,10 +11082,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.374792+00:00"
+      "scraped_at": "2026-12-08T13:31:56.975442+00:00"
     },
     {
-      "id": 234,
+      "id": 236,
       "partner_id": "eb_121271501514",
       "name": "King of Asia",
       "handle": "eventbrite/121271501514",
@@ -11034,10 +11128,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.377692+00:00"
+      "scraped_at": "2026-12-08T13:31:56.977847+00:00"
     },
     {
-      "id": 235,
+      "id": 237,
       "partner_id": "mu_metrovantennis",
       "name": "Metro Vancouver Tennis Group",
       "handle": "meetup/metrovantennis",
@@ -11080,10 +11174,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.381739+00:00"
+      "scraped_at": "2026-12-08T13:31:56.982505+00:00"
     },
     {
-      "id": 236,
+      "id": 238,
       "partner_id": "mu_ca-badminton-meetup-toronto-group-gta",
       "name": "CA Badminton Meetup Toronto Group GTA",
       "handle": "meetup/ca-badminton-meetup-toronto-group-gta",
@@ -11126,10 +11220,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.384083+00:00"
+      "scraped_at": "2026-12-08T13:31:56.984585+00:00"
     },
     {
-      "id": 237,
+      "id": 239,
       "partner_id": "yt__BaseballCanada1964",
       "name": "Baseball Canada",
       "handle": "@BaseballCanada1964",
@@ -11172,10 +11266,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.385907+00:00"
+      "scraped_at": "2026-12-08T13:31:56.985982+00:00"
     },
     {
-      "id": 238,
+      "id": 240,
       "partner_id": "yt__VideoLibrary",
       "name": "Video Library",
       "handle": "@VideoLibrary",
@@ -11218,10 +11312,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.389958+00:00"
+      "scraped_at": "2026-12-08T13:31:56.990195+00:00"
     },
     {
-      "id": 239,
+      "id": 241,
       "partner_id": "yt__fcmhockeyvideos",
       "name": "FCM Hockey Videos",
       "handle": "@fcmhockeyvideos",
@@ -11264,10 +11358,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.392309+00:00"
+      "scraped_at": "2026-12-08T13:31:56.992079+00:00"
     },
     {
-      "id": 240,
+      "id": 242,
       "partner_id": "yt__beginneradulthockey",
       "name": "Beginner Adult Hockey",
       "handle": "@beginneradulthockey",
@@ -11310,10 +11404,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.396531+00:00"
+      "scraped_at": "2026-12-08T13:31:56.996179+00:00"
     },
     {
-      "id": 241,
+      "id": 243,
       "partner_id": "mu_vancouvertennis",
       "name": "Vancouver Tennis Meetup Group (by VTS)",
       "handle": "meetup/vancouvertennis",
@@ -11356,10 +11450,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.400818+00:00"
+      "scraped_at": "2026-12-08T13:31:57.000890+00:00"
     },
     {
-      "id": 242,
+      "id": 244,
       "partner_id": "yt__bt_hockey",
       "name": "BT Hockey",
       "handle": "@bt.hockey",
@@ -11402,10 +11496,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.402785+00:00"
+      "scraped_at": "2026-12-08T13:31:57.002457+00:00"
     },
     {
-      "id": 243,
+      "id": 245,
       "partner_id": "yt__SineadBent",
       "name": "Sin\u00e9ad Bent",
       "handle": "@SineadBent",
@@ -11450,10 +11544,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.424731+00:00"
+      "scraped_at": "2026-12-08T13:31:57.004211+00:00"
     },
     {
-      "id": 244,
+      "id": 246,
       "partner_id": "yt__OptimalSoccerTraining",
       "name": "Optimal Soccer Training",
       "handle": "@OptimalSoccerTraining",
@@ -11496,10 +11590,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.426691+00:00"
+      "scraped_at": "2026-12-08T13:31:57.005874+00:00"
     },
     {
-      "id": 245,
+      "id": 247,
       "partner_id": "yt__Pickler-Universe",
       "name": "Pickler Universe",
       "handle": "@Pickler-Universe",
@@ -11542,10 +11636,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.430573+00:00"
+      "scraped_at": "2026-12-08T13:31:57.010428+00:00"
     },
     {
-      "id": 246,
+      "id": 248,
       "partner_id": "mu_beach-vball",
       "name": "#1 Beach Volleyball and Social Group",
       "handle": "meetup/beach-vball",
@@ -11588,10 +11682,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.434937+00:00"
+      "scraped_at": "2026-12-08T13:31:57.014997+00:00"
     },
     {
-      "id": 247,
+      "id": 249,
       "partner_id": "mu_nyo-volleyball",
       "name": "North York Outdoor Volleyball & Social Collective",
       "handle": "meetup/nyo-volleyball",
@@ -11634,10 +11728,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.439120+00:00"
+      "scraped_at": "2026-12-08T13:31:57.019541+00:00"
     },
     {
-      "id": 248,
+      "id": 250,
       "partner_id": "yt__CTHockeySchool",
       "name": "CTHockeySchool",
       "handle": "@CTHockeySchool",
@@ -11680,10 +11774,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.443221+00:00"
+      "scraped_at": "2026-12-08T13:31:57.024207+00:00"
     },
     {
-      "id": 249,
+      "id": 251,
       "partner_id": "mu_greater-toronto-ontario-area-tennis-players",
       "name": "Greater Toronto Area Racquet Players",
       "handle": "meetup/greater-toronto-ontario-area-tennis-players",
@@ -11726,10 +11820,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.447401+00:00"
+      "scraped_at": "2026-12-08T13:31:57.028971+00:00"
     },
     {
-      "id": 250,
+      "id": 252,
       "partner_id": "yt__kinetikahornets",
       "name": "Kinetika Hornets Media",
       "handle": "@kinetikahornets",
@@ -11772,10 +11866,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.449541+00:00"
+      "scraped_at": "2026-12-08T13:31:57.031041+00:00"
     },
     {
-      "id": 251,
+      "id": 253,
       "partner_id": "yt__chandlernorth",
       "name": "Chandler North",
       "handle": "@chandlernorth",
@@ -11818,10 +11912,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.451842+00:00"
+      "scraped_at": "2026-12-08T13:31:57.032955+00:00"
     },
     {
-      "id": 252,
+      "id": 254,
       "partner_id": "mu_moacmontreal",
       "name": "Montreal Outdoor Adventure Club (MOAC)",
       "handle": "meetup/moacmontreal",
@@ -11864,10 +11958,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.456078+00:00"
+      "scraped_at": "2026-12-08T13:31:57.037602+00:00"
     },
     {
-      "id": 253,
+      "id": 255,
       "partner_id": "yt__baseballpositive2476",
       "name": "Baseball Positive",
       "handle": "@baseballpositive2476",
@@ -11910,10 +12004,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.457877+00:00"
+      "scraped_at": "2026-12-08T13:31:57.038967+00:00"
     },
     {
-      "id": 254,
+      "id": 256,
       "partner_id": "mu_volleyball",
       "name": "Ontario Dynamic Volleyball & Indoor/Outdoor Club!",
       "handle": "meetup/volleyball",
@@ -11956,10 +12050,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.462080+00:00"
+      "scraped_at": "2026-12-08T13:31:57.043622+00:00"
     },
     {
-      "id": 255,
+      "id": 257,
       "partner_id": "org_xtsc_ca",
       "name": "XTSC (Toronto Sport & Social)",
       "handle": "xtsc.ca",
@@ -12002,10 +12096,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.637331+00:00"
+      "scraped_at": "2026-12-08T13:31:56.255476+00:00"
     },
     {
-      "id": 256,
+      "id": 258,
       "partner_id": "yt__openplay_sports",
       "name": "Open Play Sports",
       "handle": "@openplay.sports",
@@ -12048,10 +12142,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.464363+00:00"
+      "scraped_at": "2026-12-08T13:31:57.045823+00:00"
     },
     {
-      "id": 257,
+      "id": 259,
       "partner_id": "eb_103303682081",
       "name": "Tri-City Tide",
       "handle": "eventbrite/103303682081",
@@ -12094,10 +12188,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.468393+00:00"
+      "scraped_at": "2026-12-08T13:31:57.050110+00:00"
     },
     {
-      "id": 258,
+      "id": 260,
       "partner_id": "yt__1bcsoccer",
       "name": "BC Soccer",
       "handle": "@1bcsoccer",
@@ -12140,10 +12234,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.472049+00:00"
+      "scraped_at": "2026-12-08T13:31:57.053839+00:00"
     },
     {
-      "id": 259,
+      "id": 261,
       "partner_id": "yt__thebeerleaguer",
       "name": "The Beer Leaguer",
       "handle": "@thebeerleaguer",
@@ -12186,10 +12280,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.474186+00:00"
+      "scraped_at": "2026-12-08T13:31:57.056497+00:00"
     },
     {
-      "id": 260,
+      "id": 262,
       "partner_id": "mu_ottawa-tbsp",
       "name": "Racquet Sports-Tennis/Badminton/Squash/ Pickleball/PingPong",
       "handle": "meetup/ottawa-tbsp",
@@ -12232,10 +12326,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.478857+00:00"
+      "scraped_at": "2026-12-08T13:31:57.061276+00:00"
     },
     {
-      "id": 261,
+      "id": 263,
       "partner_id": "mu_downtown-miles-nadal-jcc-sports-and-recreation",
       "name": "Drop-in Recreation - Volleyball, Basketball & Pickleball",
       "handle": "meetup/downtown-miles-nadal-jcc-sports-and-recreation",
@@ -12281,10 +12375,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.482953+00:00"
+      "scraped_at": "2026-12-08T13:31:57.066254+00:00"
     },
     {
-      "id": 262,
+      "id": 264,
       "partner_id": "yt__BallHockeyCentral",
       "name": "Ball Hockey Central",
       "handle": "@BallHockeyCentral",
@@ -12327,10 +12421,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.484956+00:00"
+      "scraped_at": "2026-12-08T13:31:57.068361+00:00"
     },
     {
-      "id": 263,
+      "id": 265,
       "partner_id": "mu_founders-running-club-toronto",
       "name": "Founders Running Club :: Toronto",
       "handle": "meetup/founders-running-club-toronto",
@@ -12375,10 +12469,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.488920+00:00"
+      "scraped_at": "2026-12-08T13:31:57.072685+00:00"
     },
     {
-      "id": 264,
+      "id": 266,
       "partner_id": "ig_ufootball.ca",
       "name": "UFootball | Youth Soccer Club | Toronto and GTA |\ud83c\uddfa\ud83c\udde6\ud83c\udde8\ud83c\udde6",
       "handle": "@ufootball.ca",
@@ -12421,10 +12515,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.491925+00:00"
+      "scraped_at": "2026-12-08T13:31:57.075509+00:00"
     },
     {
-      "id": 265,
+      "id": 267,
       "partner_id": "yt__jiu-jitsuwithcoachgcailey2365",
       "name": "Jiu-Jitsu with Coach G & Cailey",
       "handle": "@jiu-jitsuwithcoachgcailey2365",
@@ -12467,10 +12561,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.496288+00:00"
+      "scraped_at": "2026-12-08T13:31:57.080139+00:00"
     },
     {
-      "id": 266,
+      "id": 268,
       "partner_id": "org_tuc_org",
       "name": "Toronto Ultimate Club",
       "handle": "tuc.org",
@@ -12513,10 +12607,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.640544+00:00"
+      "scraped_at": "2026-12-08T13:31:56.258682+00:00"
     },
     {
-      "id": 267,
+      "id": 269,
       "partner_id": "ig_torontounitedfutsal",
       "name": "TORONTO UNITED FUTSAL CLUB \ud83c\udde8\ud83c\udde6",
       "handle": "@torontounitedfutsal",
@@ -12559,10 +12653,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.499135+00:00"
+      "scraped_at": "2026-12-08T13:31:57.082051+00:00"
     },
     {
-      "id": 268,
+      "id": 270,
       "partner_id": "yt__officialcnpl",
       "name": "Canadian National Pickleball League",
       "handle": "@officialcnpl",
@@ -12605,10 +12699,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.501642+00:00"
+      "scraped_at": "2026-12-08T13:31:57.084567+00:00"
     },
     {
-      "id": 269,
+      "id": 271,
       "partner_id": "mu_downtown-toronto-fitness",
       "name": "Downtown Toronto Fitness & Wellness Community \ud83d\udcaa\ud83c\udffb\u2728",
       "handle": "meetup/downtown-toronto-fitness",
@@ -12651,10 +12745,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.506526+00:00"
+      "scraped_at": "2026-12-08T13:31:57.089986+00:00"
     },
     {
-      "id": 270,
+      "id": 272,
       "partner_id": "yt__OntheFringeGolf",
       "name": "On The Fringe Golf",
       "handle": "@OntheFringeGolf",
@@ -12697,10 +12791,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.511102+00:00"
+      "scraped_at": "2026-12-08T13:31:57.092941+00:00"
     },
     {
-      "id": 271,
+      "id": 273,
       "partner_id": "yt__AsanteEliteMedia",
       "name": "Asante Elite Media",
       "handle": "@AsanteEliteMedia",
@@ -12743,10 +12837,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.513982+00:00"
+      "scraped_at": "2026-12-08T13:31:57.095384+00:00"
     },
     {
-      "id": 272,
+      "id": 274,
       "partner_id": "mu_tuesdaynightpick-upsoccer-10-00pmto12-00pm",
       "name": "Tuesday Night Pick-up Soccer - 10:00pm to 12:00pm",
       "handle": "meetup/tuesdaynightpick-upsoccer-10-00pmto12-00pm",
@@ -12789,10 +12883,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.518502+00:00"
+      "scraped_at": "2026-12-08T13:31:57.100310+00:00"
     },
     {
-      "id": 273,
+      "id": 275,
       "partner_id": "yt__QueersRuntheWorld",
       "name": "QRTW Run Club",
       "handle": "@QueersRuntheWorld",
@@ -12835,10 +12929,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.522552+00:00"
+      "scraped_at": "2026-12-08T13:31:57.104519+00:00"
     },
     {
-      "id": 274,
+      "id": 276,
       "partner_id": "yt__lorenzofit_mma",
       "name": "Lorenzo",
       "handle": "@lorenzofit_mma",
@@ -12881,10 +12975,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.526124+00:00"
+      "scraped_at": "2026-12-08T13:31:57.107850+00:00"
     },
     {
-      "id": 275,
+      "id": 277,
       "partner_id": "mu_ashbridgesbaybeachvolleyball",
       "name": "Ashbridges Bay Beach Volleyball",
       "handle": "meetup/ashbridgesbaybeachvolleyball",
@@ -12927,10 +13021,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.528955+00:00"
+      "scraped_at": "2026-12-08T13:31:57.110189+00:00"
     },
     {
-      "id": 276,
+      "id": 278,
       "partner_id": "yt__RunClubTheShow",
       "name": "Run Club",
       "handle": "@RunClubTheShow",
@@ -12973,10 +13067,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.531343+00:00"
+      "scraped_at": "2026-12-08T13:31:57.112593+00:00"
     },
     {
-      "id": 277,
+      "id": 279,
       "partner_id": "yt__evolvesoccertraining",
       "name": "Evolve Soccer Training",
       "handle": "@evolvesoccertraining",
@@ -13021,10 +13115,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.535316+00:00"
+      "scraped_at": "2026-12-08T13:31:57.117171+00:00"
     },
     {
-      "id": 278,
+      "id": 280,
       "partner_id": "yt__Bodybusterfitnessbootcamp",
       "name": "BodyBusterFitness",
       "handle": "@Bodybusterfitnessbootcamp",
@@ -13067,10 +13161,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.539339+00:00"
+      "scraped_at": "2026-12-08T13:31:57.121483+00:00"
     },
     {
-      "id": 279,
+      "id": 281,
       "partner_id": "yt__latableduhockey",
       "name": "La Table du Hockey",
       "handle": "@latableduhockey",
@@ -13113,10 +13207,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.541101+00:00"
+      "scraped_at": "2026-12-08T13:31:57.122952+00:00"
     },
     {
-      "id": 280,
+      "id": 282,
       "partner_id": "mu_calgary-sportsing-meetup",
       "name": "Calgary Sportsing Meetup",
       "handle": "meetup/calgary-sportsing-meetup",
@@ -13162,10 +13256,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.545068+00:00"
+      "scraped_at": "2026-12-08T13:31:57.127323+00:00"
     },
     {
-      "id": 281,
+      "id": 283,
       "partner_id": "ig_topickleballclub",
       "name": "\ud83c\udde8\ud83c\udde6Toronto Pickleball Club",
       "handle": "@topickleballclub",
@@ -13208,10 +13302,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.547797+00:00"
+      "scraped_at": "2026-12-08T13:31:57.129113+00:00"
     },
     {
-      "id": 282,
+      "id": 284,
       "partner_id": "mu_Toronto-Volleyball-Skill-Development",
       "name": "Toronto Volleyball & Skill Development",
       "handle": "meetup/Toronto-Volleyball-Skill-Development",
@@ -13254,10 +13348,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.551879+00:00"
+      "scraped_at": "2026-12-08T13:31:57.133695+00:00"
     },
     {
-      "id": 283,
+      "id": 285,
       "partner_id": "yt__Mattcrawfordboxing",
       "name": "Matt Crawford",
       "handle": "@Mattcrawfordboxing",
@@ -13302,10 +13396,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.555414+00:00"
+      "scraped_at": "2026-12-08T13:31:57.136513+00:00"
     },
     {
-      "id": 284,
+      "id": 286,
       "partner_id": "yt__ethiolegend9109",
       "name": "Ethio Legend",
       "handle": "@ethiolegend9109",
@@ -13350,10 +13444,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.558196+00:00"
+      "scraped_at": "2026-12-08T13:31:57.139475+00:00"
     },
     {
-      "id": 285,
+      "id": 287,
       "partner_id": "ig_torontounitedvolleyball",
       "name": "Toronto United Volleyball Club",
       "handle": "@torontounitedvolleyball",
@@ -13396,10 +13490,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.560492+00:00"
+      "scraped_at": "2026-12-08T13:31:57.141598+00:00"
     },
     {
-      "id": 286,
+      "id": 288,
       "partner_id": "yt__BootCampLasVegas",
       "name": "Camp Rhino",
       "handle": "@BootCampLasVegas",
@@ -13442,10 +13536,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.564296+00:00"
+      "scraped_at": "2026-12-08T13:31:57.145697+00:00"
     },
     {
-      "id": 287,
+      "id": 289,
       "partner_id": "org_truenorthhockey_com",
       "name": "True North Hockey Canada",
       "handle": "truenorthhockey.com",
@@ -13488,10 +13582,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.643502+00:00"
+      "scraped_at": "2026-12-08T13:31:56.261990+00:00"
     },
     {
-      "id": 288,
+      "id": 290,
       "partner_id": "mu_Toronto-Womens-Basketball-Meetup-Group",
       "name": "Toronto Women's Basketball Meetup Group",
       "handle": "meetup/Toronto-Womens-Basketball-Meetup-Group",
@@ -13534,10 +13628,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.567040+00:00"
+      "scraped_at": "2026-12-08T13:31:57.148502+00:00"
     },
     {
-      "id": 289,
+      "id": 291,
       "partner_id": "ig_momentumbasketballgta",
       "name": "Momentum Basketball | Toronto",
       "handle": "@momentumbasketballgta",
@@ -13580,10 +13674,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.569428+00:00"
+      "scraped_at": "2026-12-08T13:31:57.150956+00:00"
     },
     {
-      "id": 290,
+      "id": 292,
       "partner_id": "yt__masonmcknattbasketball",
       "name": "Mason McKnatt Basketball Training",
       "handle": "@masonmcknattbasketball",
@@ -13626,10 +13720,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.571752+00:00"
+      "scraped_at": "2026-12-08T13:31:57.152794+00:00"
     },
     {
-      "id": 291,
+      "id": 293,
       "partner_id": "mu_indoor-outdoor-ottawa",
       "name": "Ontario Dynamic Volleyball - Ottawa",
       "handle": "meetup/indoor-outdoor-ottawa",
@@ -13672,10 +13766,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.575593+00:00"
+      "scraped_at": "2026-12-08T13:31:57.156908+00:00"
     },
     {
-      "id": 292,
+      "id": 294,
       "partner_id": "yt__streethockeyvideos",
       "name": "StreetHockeyVideos - Best Street Hockey & Ball Hockey Goals & Saves, Dangles, Dekes, Drills!",
       "handle": "@streethockeyvideos",
@@ -13718,10 +13812,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.580669+00:00"
+      "scraped_at": "2026-12-08T13:31:57.162063+00:00"
     },
     {
-      "id": 293,
+      "id": 295,
       "partner_id": "mu_Scarborough-Markham-Richmond-Badminton-Meetup",
       "name": "Toronto Badminton Meetup Group (TBMG)",
       "handle": "meetup/Scarborough-Markham-Richmond-Badminton-Meetup",
@@ -13764,10 +13858,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.583844+00:00"
+      "scraped_at": "2026-12-08T13:31:57.165812+00:00"
     },
     {
-      "id": 294,
+      "id": 296,
       "partner_id": "yt__AdultBeginnerHockeyClub",
       "name": "Adult Beginner Hockey Club",
       "handle": "@AdultBeginnerHockeyClub",
@@ -13810,10 +13904,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.587492+00:00"
+      "scraped_at": "2026-12-08T13:31:57.170033+00:00"
     },
     {
-      "id": 295,
+      "id": 297,
       "partner_id": "ig_ng_futsalclub",
       "name": "Nueva Generaci\u00f3n Futsal Club Toronto",
       "handle": "@ng_futsalclub",
@@ -13856,10 +13950,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.589503+00:00"
+      "scraped_at": "2026-12-08T13:31:57.171962+00:00"
     },
     {
-      "id": 296,
+      "id": 298,
       "partner_id": "yt__PickleballTodayCanada",
       "name": "Pickleball Today",
       "handle": "@PickleballTodayCanada",
@@ -13902,10 +13996,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.592579+00:00"
+      "scraped_at": "2026-12-08T13:31:57.174861+00:00"
     },
     {
-      "id": 297,
+      "id": 299,
       "partner_id": "yt__torontobigleague",
       "name": "Toronto Big League",
       "handle": "@torontobigleague",
@@ -13948,10 +14042,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.594637+00:00"
+      "scraped_at": "2026-12-08T13:31:57.176931+00:00"
     },
     {
-      "id": 298,
+      "id": 300,
       "partner_id": "ig_vballcrewto",
       "name": "VBall Crew",
       "handle": "@vballcrewto",
@@ -13994,10 +14088,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.597159+00:00"
+      "scraped_at": "2026-12-08T13:31:57.181432+00:00"
     },
     {
-      "id": 299,
+      "id": 301,
       "partner_id": "ig_malikjphillips",
       "name": "TORONTO BASKETBALL TRAINER",
       "handle": "@malikjphillips",
@@ -14040,10 +14134,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.599296+00:00"
+      "scraped_at": "2026-12-08T13:31:57.183305+00:00"
     },
     {
-      "id": 300,
+      "id": 302,
       "partner_id": "mu_badminton-enthusiast",
       "name": "Badminton Enthusiast",
       "handle": "meetup/badminton-enthusiast",
@@ -14086,10 +14180,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.602695+00:00"
+      "scraped_at": "2026-12-08T13:31:57.186483+00:00"
     },
     {
-      "id": 301,
+      "id": 303,
       "partner_id": "yt__TBV",
       "name": "Toronto Beach Volleyball",
       "handle": "@TBV",
@@ -14132,10 +14226,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.604367+00:00"
+      "scraped_at": "2026-12-08T13:31:57.188018+00:00"
     },
     {
-      "id": 302,
+      "id": 304,
       "partner_id": "yt__FlagFootballHQ",
       "name": "Flag HQ",
       "handle": "@FlagFootballHQ",
@@ -14178,10 +14272,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.608450+00:00"
+      "scraped_at": "2026-12-08T13:31:57.193017+00:00"
     },
     {
-      "id": 303,
+      "id": 305,
       "partner_id": "eb_120659812455",
       "name": "Hammer Sports",
       "handle": "eventbrite/120659812455",
@@ -14224,10 +14318,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.611683+00:00"
+      "scraped_at": "2026-12-08T13:31:57.197016+00:00"
     },
     {
-      "id": 304,
+      "id": 306,
       "partner_id": "mu_calgary-ball-hockey-meetup",
       "name": "Calgary Ball Hockey Meetup",
       "handle": "meetup/calgary-ball-hockey-meetup",
@@ -14270,10 +14364,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.614454+00:00"
+      "scraped_at": "2026-12-08T13:31:57.199876+00:00"
     },
     {
-      "id": 305,
+      "id": 307,
       "partner_id": "yt__millymartin1021",
       "name": "Milly Martin",
       "handle": "@millymartin1021",
@@ -14316,10 +14410,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.617513+00:00"
+      "scraped_at": "2026-12-08T13:31:57.203240+00:00"
     },
     {
-      "id": 306,
+      "id": 308,
       "partner_id": "yt__worldflagseriesTV",
       "name": "World Flag Series",
       "handle": "@worldflagseriesTV",
@@ -14362,10 +14456,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.620391+00:00"
+      "scraped_at": "2026-12-08T13:31:57.206176+00:00"
     },
     {
-      "id": 307,
+      "id": 309,
       "partner_id": "mu_meetup-group-xuulnjxy",
       "name": "Willowdale Badminton",
       "handle": "meetup/meetup-group-xuulnjxy",
@@ -14408,10 +14502,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.622734+00:00"
+      "scraped_at": "2026-12-08T13:31:57.208147+00:00"
     },
     {
-      "id": 308,
+      "id": 310,
       "partner_id": "ig_torontofuturephenomofficial",
       "name": "Toronto Future Phenom TFP",
       "handle": "@torontofuturephenomofficial",
@@ -14454,10 +14548,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.625784+00:00"
+      "scraped_at": "2026-12-08T13:31:57.210570+00:00"
     },
     {
-      "id": 309,
+      "id": 311,
       "partner_id": "yt__clinchculture",
       "name": "Clinch Culture",
       "handle": "@clinchculture",
@@ -14500,10 +14594,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.632407+00:00"
+      "scraped_at": "2026-12-08T13:31:57.212173+00:00"
     },
     {
-      "id": 310,
+      "id": 312,
       "partner_id": "yt__RetasToronto",
       "name": "Retas Toronto",
       "handle": "@RetasToronto",
@@ -14546,10 +14640,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.648788+00:00"
+      "scraped_at": "2026-12-08T13:31:57.214353+00:00"
     },
     {
-      "id": 311,
+      "id": 313,
       "partner_id": "yt__yoslimbo",
       "name": "yoslimbo - mediocre beer league hockey",
       "handle": "@yoslimbo",
@@ -14592,10 +14686,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.650890+00:00"
+      "scraped_at": "2026-12-08T13:31:57.216595+00:00"
     },
     {
-      "id": 312,
+      "id": 314,
       "partner_id": "yt__Soccersportbigfan",
       "name": "Toronto Soccer",
       "handle": "@Soccersportbigfan",
@@ -14638,10 +14732,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.652581+00:00"
+      "scraped_at": "2026-12-08T13:31:57.217964+00:00"
     },
     {
-      "id": 313,
+      "id": 315,
       "partner_id": "mu_playtogether",
       "name": "Play Together Pickleball GTA for all levels",
       "handle": "meetup/playtogether",
@@ -14684,10 +14778,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.656140+00:00"
+      "scraped_at": "2026-12-08T13:31:57.222037+00:00"
     },
     {
-      "id": 314,
+      "id": 316,
       "partner_id": "ig_uvctoronto",
       "name": "United Volleyball Club Toronto",
       "handle": "@uvctoronto",
@@ -14730,10 +14824,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.657993+00:00"
+      "scraped_at": "2026-12-08T13:31:57.223702+00:00"
     },
     {
-      "id": 315,
+      "id": 317,
       "partner_id": "mu_toronto-golf-for-beginners-meetup-group",
       "name": "Golf Curious Toronto Golf for Beginners Meetup Group",
       "handle": "meetup/toronto-golf-for-beginners-meetup-group",
@@ -14776,10 +14870,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.661337+00:00"
+      "scraped_at": "2026-12-08T13:31:57.227139+00:00"
     },
     {
-      "id": 316,
+      "id": 318,
       "partner_id": "yt__atlratpackruns",
       "name": "RatPackBasketBall",
       "handle": "@atlratpackruns",
@@ -14822,10 +14916,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.664142+00:00"
+      "scraped_at": "2026-12-08T13:31:57.229169+00:00"
     },
     {
-      "id": 317,
+      "id": 319,
       "partner_id": "mu_toronto-gta-badminton-meetup",
       "name": "Toronto-GTA Badminton Meetup",
       "handle": "meetup/toronto-gta-badminton-meetup",
@@ -14868,10 +14962,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.666831+00:00"
+      "scraped_at": "2026-12-08T13:31:57.232228+00:00"
     },
     {
-      "id": 318,
+      "id": 320,
       "partner_id": "yt__Savages-Softball",
       "name": "Savages Softball",
       "handle": "@Savages-Softball",
@@ -14914,10 +15008,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.668917+00:00"
+      "scraped_at": "2026-12-08T13:31:57.233642+00:00"
     },
     {
-      "id": 319,
+      "id": 321,
       "partner_id": "yt__AlexBoeira",
       "name": "Alex Boeira",
       "handle": "@AlexBoeira",
@@ -14960,10 +15054,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.670573+00:00"
+      "scraped_at": "2026-12-08T13:31:57.235187+00:00"
     },
     {
-      "id": 320,
+      "id": 322,
       "partner_id": "yt__ALSSLiveSports",
       "name": "ALSS Live Sports",
       "handle": "@ALSSLiveSports",
@@ -15006,10 +15100,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.672398+00:00"
+      "scraped_at": "2026-12-08T13:31:57.236910+00:00"
     },
     {
-      "id": 321,
+      "id": 323,
       "partner_id": "mu_richmond-hill-co-ed-soccer",
       "name": "Richmond Hill Co-Ed Soccer by Frank Endean FC",
       "handle": "meetup/richmond-hill-co-ed-soccer",
@@ -15052,10 +15146,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.675114+00:00"
+      "scraped_at": "2026-12-08T13:31:57.239957+00:00"
     },
     {
-      "id": 322,
+      "id": 324,
       "partner_id": "mu_riverdale-5k",
       "name": "Riverdale Park 5K",
       "handle": "meetup/riverdale-5k",
@@ -15098,10 +15192,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.679485+00:00"
+      "scraped_at": "2026-12-08T13:31:57.244936+00:00"
     },
     {
-      "id": 323,
+      "id": 325,
       "partner_id": "mu_toronto-underwater-rugby-clu",
       "name": "Toronto Underwater Sports (Rugby and Hockey)",
       "handle": "meetup/toronto-underwater-rugby-clu",
@@ -15146,10 +15240,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.684060+00:00"
+      "scraped_at": "2026-12-08T13:31:57.249609+00:00"
     },
     {
-      "id": 324,
+      "id": 326,
       "partner_id": "mu_ready-set-trail",
       "name": "Ready, Set, Trail",
       "handle": "meetup/ready-set-trail",
@@ -15192,10 +15286,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.689069+00:00"
+      "scraped_at": "2026-12-08T13:31:57.254145+00:00"
     },
     {
-      "id": 407,
+      "id": 327,
       "partner_id": "yt__trackstarsrunningclub",
       "name": "Trackstars Running Club Montreal",
       "handle": "@trackstarsrunningclub",
@@ -15238,10 +15332,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.693444+00:00"
+      "scraped_at": "2026-12-08T13:31:57.259546+00:00"
     },
     {
-      "id": 325,
+      "id": 328,
       "partner_id": "yt__WhosNextflagfootball",
       "name": "Who's Next Flag Football",
       "handle": "@WhosNextflagfootball",
@@ -15284,10 +15378,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.695720+00:00"
+      "scraped_at": "2026-12-08T13:31:57.261393+00:00"
     },
     {
-      "id": 326,
+      "id": 329,
       "partner_id": "yt__Elevatedsoftball",
       "name": "Elevated Softball Association",
       "handle": "@Elevatedsoftball",
@@ -15330,10 +15424,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.698092+00:00"
+      "scraped_at": "2026-12-08T13:31:57.263946+00:00"
     },
     {
-      "id": 327,
+      "id": 330,
       "partner_id": "yt__AllegedlyHockey",
       "name": "Allegedly Hockey",
       "handle": "@AllegedlyHockey",
@@ -15376,10 +15470,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.700709+00:00"
+      "scraped_at": "2026-12-08T13:31:57.266289+00:00"
     },
     {
-      "id": 328,
+      "id": 331,
       "partner_id": "yt__NBHL",
       "name": "NBHL National Ball Hockey League Canada",
       "handle": "@NBHL",
@@ -15422,10 +15516,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.703916+00:00"
+      "scraped_at": "2026-12-08T13:31:57.269850+00:00"
     },
     {
-      "id": 329,
+      "id": 332,
       "partner_id": "yt__reginarecleague1096",
       "name": "Regina Rec League",
       "handle": "@reginarecleague1096",
@@ -15468,10 +15562,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.706760+00:00"
+      "scraped_at": "2026-12-08T13:31:57.272209+00:00"
     },
     {
-      "id": 330,
+      "id": 333,
       "partner_id": "mu_ottawa-adult-playing-sports-are-fun",
       "name": "Ottawa Adults Playing Sports for Fun",
       "handle": "meetup/ottawa-adult-playing-sports-are-fun",
@@ -15516,10 +15610,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.711241+00:00"
+      "scraped_at": "2026-12-08T13:31:57.276880+00:00"
     },
     {
-      "id": 331,
+      "id": 334,
       "partner_id": "mu_north-york-co-ed-sport-group",
       "name": "North York Co-ed Sport Group - All levels welcome!",
       "handle": "meetup/north-york-co-ed-sport-group",
@@ -15565,10 +15659,56 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.715916+00:00"
+      "scraped_at": "2026-12-08T13:31:57.281252+00:00"
     },
     {
-      "id": 332,
+      "id": 408,
+      "partner_id": "yt__t8rsports",
+      "name": "T8R",
+      "handle": "@t8rsports",
+      "partner_type": "pro_candidate",
+      "partner_role": "Sports Creator / Athlete",
+      "primary_platform": "youtube",
+      "profile_url": "https://www.youtube.com/@t8rsports",
+      "country": "United States",
+      "province_state": "",
+      "city": "",
+      "audience_count": 256,
+      "audience_text": "256 followers",
+      "audience_tier": "nano",
+      "youtube_followers": 256,
+      "instagram_followers": 0,
+      "tiktok_followers": 0,
+      "bluesky_followers": 0,
+      "meetup_members": 0,
+      "primary_sport": "Hockey & Ice Sports",
+      "sub_niche": "Shinny & Beer League Hockey",
+      "secondary_sports": [],
+      "bio": "I love hockey, and now I'm learning to play at 29 years old! My channel consists of the latest NHL video games season mode, older NHL games playoff modes, and real life hockey vlogs. Excited to have you along with me on this journey.",
+      "business_email": "",
+      "website": "",
+      "youtube_url": "https://www.youtube.com/@t8rsports",
+      "instagram_url": "",
+      "tiktok_url": "",
+      "facebook_url": "",
+      "x_url": "",
+      "threads_url": "",
+      "linkedin_url": "",
+      "pinterest_url": "",
+      "reddit_url": "",
+      "strava_url": "",
+      "bluesky_url": "",
+      "meetup_url": "",
+      "eventbrite_url": "",
+      "contacted": 0,
+      "contacted_at": "",
+      "outreach_status": "not_contacted",
+      "outreach_notes": "",
+      "is_dismissed": 0,
+      "scraped_at": "2026-12-08T13:31:57.283685+00:00"
+    },
+    {
+      "id": 335,
       "partner_id": "mu_gtavbca",
       "name": "GTA Volleyball Meetup Group",
       "handle": "meetup/gtavbca",
@@ -15611,10 +15751,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.718390+00:00"
+      "scraped_at": "2026-12-08T13:31:57.286490+00:00"
     },
     {
-      "id": 333,
+      "id": 336,
       "partner_id": "yt__chicagosnipers",
       "name": "Chicago Snipers BHC",
       "handle": "@chicagosnipers",
@@ -15657,10 +15797,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.720835+00:00"
+      "scraped_at": "2026-12-08T13:31:57.288311+00:00"
     },
     {
-      "id": 334,
+      "id": 337,
       "partner_id": "yt__atxhockey",
       "name": "ATX Beer League Hockey",
       "handle": "@atxhockey",
@@ -15703,10 +15843,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.722985+00:00"
+      "scraped_at": "2026-12-08T13:31:57.290434+00:00"
     },
     {
-      "id": 335,
+      "id": 338,
       "partner_id": "yt__TorontoPremierFutsalLeague",
       "name": "Toronto Premier Futsal League",
       "handle": "@TorontoPremierFutsalLeague",
@@ -15749,10 +15889,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.724792+00:00"
+      "scraped_at": "2026-12-08T13:31:57.291922+00:00"
     },
     {
-      "id": 336,
+      "id": 339,
       "partner_id": "mu_downtown-toronto-martial-arts-archery-dance",
       "name": "Downtown Toronto Martial Arts & Dance",
       "handle": "meetup/downtown-toronto-martial-arts-archery-dance",
@@ -15795,10 +15935,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.728611+00:00"
+      "scraped_at": "2026-12-08T13:31:57.296480+00:00"
     },
     {
-      "id": 337,
+      "id": 340,
       "partner_id": "yt__TPC_Toronto",
       "name": "TPC Toronto at Osprey Valley",
       "handle": "@TPC_Toronto",
@@ -15841,10 +15981,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.732735+00:00"
+      "scraped_at": "2026-12-08T13:31:57.298487+00:00"
     },
     {
-      "id": 338,
+      "id": 341,
       "partner_id": "mu_brampton-volleyball-meetup-group",
       "name": "Brampton Volleyball and Social Group",
       "handle": "meetup/brampton-volleyball-meetup-group",
@@ -15887,10 +16027,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.737249+00:00"
+      "scraped_at": "2026-12-08T13:31:57.303088+00:00"
     },
     {
-      "id": 339,
+      "id": 342,
       "partner_id": "yt__AdultSlowPitchSoftball",
       "name": "Adult Slow Pitch Softball",
       "handle": "@AdultSlowPitchSoftball",
@@ -15935,10 +16075,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.741316+00:00"
+      "scraped_at": "2026-12-08T13:31:57.309786+00:00"
     },
     {
-      "id": 340,
+      "id": 343,
       "partner_id": "yt__PUMPbyrob",
       "name": "Fitness Tips Rob Gordy, Workout, Motivation, Music",
       "handle": "@PUMPbyrob",
@@ -15981,10 +16121,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.745289+00:00"
+      "scraped_at": "2026-12-08T13:31:57.314508+00:00"
     },
     {
-      "id": 341,
+      "id": 344,
       "partner_id": "mu_meetup-group-gjvbzkqw",
       "name": "Tennis For Beginners",
       "handle": "meetup/meetup-group-gjvbzkqw",
@@ -16027,10 +16167,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.748868+00:00"
+      "scraped_at": "2026-12-08T13:31:57.318710+00:00"
     },
     {
-      "id": 342,
+      "id": 345,
       "partner_id": "mu_meetup-group-pyrddkbc",
       "name": "Hogtown Hash House Harriers",
       "handle": "meetup/meetup-group-pyrddkbc",
@@ -16073,10 +16213,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.752809+00:00"
+      "scraped_at": "2026-12-08T13:31:57.323317+00:00"
     },
     {
-      "id": 343,
+      "id": 346,
       "partner_id": "yt__BeerLeagueLive",
       "name": "Beer League Live",
       "handle": "@BeerLeagueLive",
@@ -16121,10 +16261,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.757285+00:00"
+      "scraped_at": "2026-12-08T13:31:57.327760+00:00"
     },
     {
-      "id": 344,
+      "id": 347,
       "partner_id": "yt__CNYAdultHockey",
       "name": "CNY Adult Hockey League",
       "handle": "@CNYAdultHockey",
@@ -16167,10 +16307,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.758876+00:00"
+      "scraped_at": "2026-12-08T13:31:57.329297+00:00"
     },
     {
-      "id": 345,
+      "id": 348,
       "partner_id": "yt__OWFL",
       "name": "Ontario Womens Futsal League",
       "handle": "@OWFL",
@@ -16213,10 +16353,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.760926+00:00"
+      "scraped_at": "2026-12-08T13:31:57.331094+00:00"
     },
     {
-      "id": 346,
+      "id": 349,
       "partner_id": "mu_golf-is-life-group",
       "name": "Golf is Life Group",
       "handle": "meetup/golf-is-life-group",
@@ -16259,10 +16399,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.764765+00:00"
+      "scraped_at": "2026-12-08T13:31:57.335411+00:00"
     },
     {
-      "id": 347,
+      "id": 350,
       "partner_id": "mu_table-tennis-toronto-gta",
       "name": "Table Tennis at Toronto GTA",
       "handle": "meetup/table-tennis-toronto-gta",
@@ -16305,10 +16445,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.768716+00:00"
+      "scraped_at": "2026-12-08T13:31:57.339935+00:00"
     },
     {
-      "id": 348,
+      "id": 351,
       "partner_id": "mu_markham-weekday-badminton-meetup-group",
       "name": "GTA Weekday Badminton",
       "handle": "meetup/markham-weekday-badminton-meetup-group",
@@ -16351,10 +16491,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.771488+00:00"
+      "scraped_at": "2026-12-08T13:31:57.342711+00:00"
     },
     {
-      "id": 349,
+      "id": 352,
       "partner_id": "ig_torontowestpickleballclub",
       "name": "Toronto West Pickleball Club",
       "handle": "@torontowestpickleballclub",
@@ -16397,10 +16537,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.773373+00:00"
+      "scraped_at": "2026-12-08T13:31:57.344506+00:00"
     },
     {
-      "id": 350,
+      "id": 353,
       "partner_id": "yt__snakearmhockey",
       "name": "Snake-Arm Beer League Hockey",
       "handle": "@snakearmhockey",
@@ -16443,10 +16583,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.775916+00:00"
+      "scraped_at": "2026-12-08T13:31:57.347047+00:00"
     },
     {
-      "id": 351,
+      "id": 354,
       "partner_id": "yt__SistersInPlay",
       "name": "Coast to Court VB TV",
       "handle": "@SistersInPlay",
@@ -16489,10 +16629,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.779062+00:00"
+      "scraped_at": "2026-12-08T13:31:57.350577+00:00"
     },
     {
-      "id": 352,
+      "id": 355,
       "partner_id": "yt__RyliesReview",
       "name": "Rylie's Review",
       "handle": "@RyliesReview",
@@ -16535,10 +16675,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.781165+00:00"
+      "scraped_at": "2026-12-08T13:31:57.353053+00:00"
     },
     {
-      "id": 353,
+      "id": 356,
       "partner_id": "mu_badminton-jan-10-16-30-19-30-patro-villeray-10-per-person",
       "name": "BADMINTON 16:30 - 19:30 PATRO VILLERAY 10$ PER PERSON",
       "handle": "meetup/badminton-jan-10-16-30-19-30-patro-villeray-10-per-person",
@@ -16581,10 +16721,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.784438+00:00"
+      "scraped_at": "2026-12-08T13:31:57.356686+00:00"
     },
     {
-      "id": 354,
+      "id": 357,
       "partner_id": "mu_soccer-lovers-mississauga-outdoor",
       "name": "Mississauga Pickup Soccer | ReliPlay",
       "handle": "meetup/soccer-lovers-mississauga-outdoor",
@@ -16627,10 +16767,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.788241+00:00"
+      "scraped_at": "2026-12-08T13:31:57.361115+00:00"
     },
     {
-      "id": 355,
+      "id": 358,
       "partner_id": "yt__SchwatyHockeyFPV",
       "name": "SchwatyHockeyFPV",
       "handle": "@SchwatyHockeyFPV",
@@ -16673,10 +16813,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.790910+00:00"
+      "scraped_at": "2026-12-08T13:31:57.363889+00:00"
     },
     {
-      "id": 356,
+      "id": 359,
       "partner_id": "mu_soccer-and-shisha-meetup",
       "name": "Soccer and Shisha Meetup",
       "handle": "meetup/soccer-and-shisha-meetup",
@@ -16719,10 +16859,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.794759+00:00"
+      "scraped_at": "2026-12-08T13:31:57.368513+00:00"
     },
     {
-      "id": 357,
+      "id": 360,
       "partner_id": "yt__saskatoonrecleague1119",
       "name": "Saskatoon Rec League",
       "handle": "@saskatoonrecleague1119",
@@ -16765,10 +16905,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.796848+00:00"
+      "scraped_at": "2026-12-08T13:31:57.370536+00:00"
     },
     {
-      "id": 358,
+      "id": 361,
       "partner_id": "mu_meetup-group-jwwqskjb",
       "name": "Greater Vancouver - Racquet Sports",
       "handle": "meetup/meetup-group-jwwqskjb",
@@ -16811,10 +16951,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.800461+00:00"
+      "scraped_at": "2026-12-08T13:31:57.374306+00:00"
     },
     {
-      "id": 359,
+      "id": 362,
       "partner_id": "yt__sijilthomas",
       "name": "Sijil Thomas",
       "handle": "@sijilthomas",
@@ -16857,10 +16997,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.804111+00:00"
+      "scraped_at": "2026-12-08T13:31:57.378413+00:00"
     },
     {
-      "id": 360,
+      "id": 363,
       "partner_id": "mu_play-together-vancouver",
       "name": "Play Together Pickleball Vancouver for All Levels",
       "handle": "meetup/play-together-vancouver",
@@ -16903,10 +17043,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.807248+00:00"
+      "scraped_at": "2026-12-08T13:31:57.381949+00:00"
     },
     {
-      "id": 361,
+      "id": 364,
       "partner_id": "mu_weekend-soccer-futsal-volleyball-_",
       "name": "Weekend Soccer/futsal & Volleyball \u26bd\ufe0f\ud83c\udfd0",
       "handle": "meetup/weekend-soccer-futsal-volleyball-\ufe0f",
@@ -16951,10 +17091,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.810939+00:00"
+      "scraped_at": "2026-12-08T13:31:57.385879+00:00"
     },
     {
-      "id": 362,
+      "id": 365,
       "partner_id": "mu_vancouver-pick-up-flag-football-meetup-group",
       "name": "Vancouver Pick-up Flag Football Meetup Group",
       "handle": "meetup/vancouver-pick-up-flag-football-meetup-group",
@@ -16999,10 +17139,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.814971+00:00"
+      "scraped_at": "2026-12-08T13:31:57.390687+00:00"
     },
     {
-      "id": 363,
+      "id": 366,
       "partner_id": "mu_meetup-group-eamhcigz",
       "name": "Badminton Meetup Group",
       "handle": "meetup/meetup-group-eamhcigz",
@@ -17045,10 +17185,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.818491+00:00"
+      "scraped_at": "2026-12-08T13:31:57.394261+00:00"
     },
     {
-      "id": 364,
+      "id": 367,
       "partner_id": "mu_basketball-for-beginners",
       "name": "Basketball for Beginners",
       "handle": "meetup/basketball-for-beginners",
@@ -17091,10 +17231,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.820846+00:00"
+      "scraped_at": "2026-12-08T13:31:57.396509+00:00"
     },
     {
-      "id": 365,
+      "id": 368,
       "partner_id": "yt__PickleballPop-UpsGTA",
       "name": "Pickleball Pop-Ups GTA",
       "handle": "@PickleballPop-UpsGTA",
@@ -17137,10 +17277,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.822754+00:00"
+      "scraped_at": "2026-12-08T13:31:57.398569+00:00"
     },
     {
-      "id": 366,
+      "id": 369,
       "partner_id": "mu_free-sports-leagues-in-toronto-scarborough",
       "name": "FREE Sports Leagues in Toronto/Scarborough",
       "handle": "meetup/free-sports-leagues-in-toronto-scarborough",
@@ -17186,10 +17326,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.825412+00:00"
+      "scraped_at": "2026-12-08T13:31:57.401841+00:00"
     },
     {
-      "id": 367,
+      "id": 370,
       "partner_id": "yt__midlifehockeycrisis394",
       "name": "Midlife Hockey Crisis",
       "handle": "@midlifehockeycrisis394",
@@ -17232,10 +17372,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.827010+00:00"
+      "scraped_at": "2026-12-08T13:31:57.403132+00:00"
     },
     {
-      "id": 368,
+      "id": 371,
       "partner_id": "yt__BlueBirdBasketball",
       "name": "Blue Bird Basketball",
       "handle": "@BlueBirdBasketball",
@@ -17280,10 +17420,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.831381+00:00"
+      "scraped_at": "2026-12-08T13:31:57.408330+00:00"
     },
     {
-      "id": 369,
+      "id": 372,
       "partner_id": "mu_Toronto-NLP-Practice-Group-Meetup",
       "name": "Toronto NLP Practice Group Meetup",
       "handle": "meetup/Toronto-NLP-Practice-Group-Meetup",
@@ -17326,10 +17466,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.835717+00:00"
+      "scraped_at": "2026-12-08T13:31:57.412835+00:00"
     },
     {
-      "id": 370,
+      "id": 373,
       "partner_id": "yt__NYCHoopProgress",
       "name": "NYC Hoop Progress",
       "handle": "@NYCHoopProgress",
@@ -17374,10 +17514,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.839770+00:00"
+      "scraped_at": "2026-12-08T13:31:57.416345+00:00"
     },
     {
-      "id": 371,
+      "id": 374,
       "partner_id": "mu_scadding-court-basketball",
       "name": "Scadding Court Sunday Basketball",
       "handle": "meetup/scadding-court-basketball",
@@ -17420,10 +17560,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.841891+00:00"
+      "scraped_at": "2026-12-08T13:31:57.418535+00:00"
     },
     {
-      "id": 372,
+      "id": 375,
       "partner_id": "mu_toronto-pickleball-meetup-group",
       "name": "Toronto Pickleball Meetup Group",
       "handle": "meetup/toronto-pickleball-meetup-group",
@@ -17466,10 +17606,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.844369+00:00"
+      "scraped_at": "2026-12-08T13:31:57.420904+00:00"
     },
     {
-      "id": 373,
+      "id": 376,
       "partner_id": "mu_richmond-hill-free-running-meetup-group",
       "name": "Pink Pace Collective - Women's Evening Run Club",
       "handle": "meetup/richmond-hill-free-running-meetup-group",
@@ -17514,10 +17654,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.848394+00:00"
+      "scraped_at": "2026-12-08T13:31:57.425573+00:00"
     },
     {
-      "id": 374,
+      "id": 377,
       "partner_id": "mu_north-york-outdoor-tennis-meetup-group",
       "name": "North York Competitive Tennis",
       "handle": "meetup/north-york-outdoor-tennis-meetup-group",
@@ -17560,10 +17700,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.851910+00:00"
+      "scraped_at": "2026-12-08T13:31:57.429180+00:00"
     },
     {
-      "id": 375,
+      "id": 378,
       "partner_id": "mu_north-york-nyc-soccer-meetup-group",
       "name": "North York NYC Soccer Meetup Group",
       "handle": "meetup/north-york-nyc-soccer-meetup-group",
@@ -17606,10 +17746,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.873166+00:00"
+      "scraped_at": "2026-12-08T13:31:57.433373+00:00"
     },
     {
-      "id": 376,
+      "id": 379,
       "partner_id": "mu_sub-club-calgary",
       "name": "Sub Run Club, Calgary",
       "handle": "meetup/sub-club-calgary",
@@ -17652,10 +17792,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.877233+00:00"
+      "scraped_at": "2026-12-08T13:31:57.438312+00:00"
     },
     {
-      "id": 377,
+      "id": 380,
       "partner_id": "mu_paddle-hour-table-tennis-workshop-crew",
       "name": "Paddle Hour Table Tennis Workshop Crew",
       "handle": "meetup/paddle-hour-table-tennis-workshop-crew",
@@ -17698,10 +17838,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.881147+00:00"
+      "scraped_at": "2026-12-08T13:31:57.442867+00:00"
     },
     {
-      "id": 378,
+      "id": 381,
       "partner_id": "mu_durham-womens-golf",
       "name": "Durham Women's Golf",
       "handle": "meetup/durham-womens-golf",
@@ -17744,10 +17884,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.884559+00:00"
+      "scraped_at": "2026-12-08T13:31:57.446181+00:00"
     },
     {
-      "id": 379,
+      "id": 382,
       "partner_id": "mu_mississauga-sports",
       "name": "Mississauga sports",
       "handle": "meetup/mississauga-sports",
@@ -17793,10 +17933,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.886261+00:00"
+      "scraped_at": "2026-12-08T13:31:57.447867+00:00"
     },
     {
-      "id": 380,
+      "id": 383,
       "partner_id": "mu_montreal-techno-run-meetup-group",
       "name": "Montr\u00e9al Techno Run Meetup Group",
       "handle": "meetup/montreal-techno-run-meetup-group",
@@ -17839,10 +17979,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.889727+00:00"
+      "scraped_at": "2026-12-08T13:31:57.451738+00:00"
     },
     {
-      "id": 381,
+      "id": 384,
       "partner_id": "mu_richmond-hill-run-club",
       "name": "Richmond Hill Run Club",
       "handle": "meetup/richmond-hill-run-club",
@@ -17887,10 +18027,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.893772+00:00"
+      "scraped_at": "2026-12-08T13:31:57.456205+00:00"
     },
     {
-      "id": 382,
+      "id": 385,
       "partner_id": "mu_sports-folks-vancouver",
       "name": "Sports and ballgame Vancouver",
       "handle": "meetup/sports-folks-vancouver",
@@ -17936,10 +18076,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.897521+00:00"
+      "scraped_at": "2026-12-08T13:31:57.460369+00:00"
     },
     {
-      "id": 383,
+      "id": 386,
       "partner_id": "mu_futsal-entre-francophones",
       "name": "Futsal Francophone Ottawa",
       "handle": "meetup/futsal-entre-francophones",
@@ -17982,10 +18122,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.901462+00:00"
+      "scraped_at": "2026-12-08T13:31:57.464895+00:00"
     },
     {
-      "id": 384,
+      "id": 387,
       "partner_id": "mu_bujinkan-budo-taijutsu",
       "name": "Bujinkan Budo Taijutsu",
       "handle": "meetup/bujinkan-budo-taijutsu",
@@ -18028,10 +18168,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.904038+00:00"
+      "scraped_at": "2026-12-08T13:31:57.466726+00:00"
     },
     {
-      "id": 385,
+      "id": 388,
       "partner_id": "mu_willowdale-community-badminton-meetup-group",
       "name": "Willowdale Community Badminton Meetup Group",
       "handle": "meetup/willowdale-community-badminton-meetup-group",
@@ -18074,10 +18214,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.907531+00:00"
+      "scraped_at": "2026-12-08T13:31:57.470672+00:00"
     },
     {
-      "id": 386,
+      "id": 389,
       "partner_id": "mu_foot-futsal-pour-francais",
       "name": "Foot/futsal pour fran\u00e7ais",
       "handle": "meetup/foot-futsal-pour-francais",
@@ -18120,10 +18260,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.909894+00:00"
+      "scraped_at": "2026-12-08T13:31:57.472888+00:00"
     },
     {
-      "id": 387,
+      "id": 390,
       "partner_id": "mu_vancouver-pickup-sports",
       "name": "Vancouver Pickup Sports",
       "handle": "meetup/vancouver-pickup-sports",
@@ -18169,10 +18309,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.913432+00:00"
+      "scraped_at": "2026-12-08T13:31:57.477236+00:00"
     },
     {
-      "id": 388,
+      "id": 391,
       "partner_id": "mu_artinmotion-running",
       "name": "Artinmotion running",
       "handle": "meetup/artinmotion-running",
@@ -18215,10 +18355,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.917197+00:00"
+      "scraped_at": "2026-12-08T13:31:57.481712+00:00"
     },
     {
-      "id": 389,
+      "id": 392,
       "partner_id": "mu_the-sidequests-club",
       "name": "the sidequests club",
       "handle": "meetup/the-sidequests-club",
@@ -18261,10 +18401,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.920741+00:00"
+      "scraped_at": "2026-12-08T13:31:57.485930+00:00"
     },
     {
-      "id": 390,
+      "id": 393,
       "partner_id": "org_urbanrec_ca",
       "name": "Urban Rec Vancouver",
       "handle": "urbanrec.ca",
@@ -18307,10 +18447,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.645643+00:00"
+      "scraped_at": "2026-12-08T13:31:56.263957+00:00"
     },
     {
-      "id": 391,
+      "id": 394,
       "partner_id": "org_slopitch_com",
       "name": "Slo-Pitch National",
       "handle": "slopitch.com",
@@ -18355,10 +18495,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.648869+00:00"
+      "scraped_at": "2026-12-08T13:31:56.268357+00:00"
     },
     {
-      "id": 392,
+      "id": 395,
       "partner_id": "eb_122009367673",
       "name": "Only the Braves",
       "handle": "eventbrite/122009367673",
@@ -18403,10 +18543,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.924159+00:00"
+      "scraped_at": "2026-12-08T13:31:57.489529+00:00"
     },
     {
-      "id": 393,
+      "id": 396,
       "partner_id": "org_ntsoccer_com",
       "name": "North Toronto Soccer Club",
       "handle": "ntsoccer.com",
@@ -18449,10 +18589,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:08.651269+00:00"
+      "scraped_at": "2026-12-08T13:31:56.270928+00:00"
     },
     {
-      "id": 394,
+      "id": 397,
       "partner_id": "eb_121092950344",
       "name": "World Cup Hunters",
       "handle": "eventbrite/121092950344",
@@ -18495,10 +18635,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.927637+00:00"
+      "scraped_at": "2026-12-08T13:31:57.493440+00:00"
     },
     {
-      "id": 395,
+      "id": 398,
       "partner_id": "eb_121986640690",
       "name": "UTSC Sports Med x Centennial Sports Group",
       "handle": "eventbrite/121986640690",
@@ -18541,10 +18681,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.930372+00:00"
+      "scraped_at": "2026-12-08T13:31:57.496261+00:00"
     },
     {
-      "id": 396,
+      "id": 399,
       "partner_id": "eb_121679287171",
       "name": "William Veng",
       "handle": "eventbrite/121679287171",
@@ -18589,10 +18729,10 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.932830+00:00"
+      "scraped_at": "2026-12-08T13:31:57.498767+00:00"
     },
     {
-      "id": 397,
+      "id": 400,
       "partner_id": "eb_122034045215",
       "name": "Two Niles Social",
       "handle": "eventbrite/122034045215",
@@ -18635,23 +18775,23 @@
       "outreach_status": "not_contacted",
       "outreach_notes": "",
       "is_dismissed": 0,
-      "scraped_at": "2026-12-08T04:34:09.935722+00:00"
+      "scraped_at": "2026-12-08T13:31:57.501531+00:00"
     }
   ],
   "recent_runs": [
     {
       "id": 1,
-      "started_at": "2026-12-08T04:33:39.708843+00:00",
-      "finished_at": "2026-12-08T04:34:09.938066+00:00",
+      "started_at": "2026-12-08T13:31:23.985242+00:00",
+      "finished_at": "2026-12-08T13:31:57.503392+00:00",
       "sources": "YouTube, Meetup, Eventbrite Toronto, IG/TikTok Toronto, Bluesky, Canadian Sports Orgs",
-      "total_fetched": 12,
-      "new_stored": 12,
-      "pro_candidates_found": 7,
+      "total_fetched": 9,
+      "new_stored": 9,
+      "pro_candidates_found": 4,
       "sports_orgs_found": 5,
-      "with_email_found": 2,
+      "with_email_found": 3,
       "status": "completed",
-      "log_summary": "Scraped 12 partners (12 new, 7 Pro Candidates, 5 Sports Orgs, 2 with email) | YouTube: 9 profiles | Meetup: 3 sports groups | Eventbrite Toronto: 0 organizers | IG/TikTok Toronto: 0 creators | Bluesky: 0 profiles | Canadian Orgs: 0 crawled | Audit pruned 5, merged 4 dups"
+      "log_summary": "Scraped 9 partners (9 new, 4 Pro Candidates, 5 Sports Orgs, 3 with email) | YouTube: 6 profiles | Meetup: 3 sports groups | Eventbrite Toronto: 0 organizers | IG/TikTok Toronto: 0 creators | Bluesky: 0 profiles | Canadian Orgs: 0 crawled | Audit pruned 4, merged 2 dups"
     }
   ],
-  "exported_at": "2026-12-08T04:34:09.948605+00:00"
+  "exported_at": "2026-12-08T13:31:57.515795+00:00"
 }
