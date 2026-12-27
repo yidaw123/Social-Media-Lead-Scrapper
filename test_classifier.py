@@ -32,22 +32,31 @@ from scrapers.sports_scraper import (
 
 
 class SportTaxonomyTests(unittest.TestCase):
-    def test_all_12_sports_classified_accurately(self):
+    def test_all_21_sports_classified_accurately(self):
         cases = [
+            ("Toronto Flag Football", "Weekly co-ed flag football and touch football league games", "American Football"),
+            ("Toronto Badminton Club", "Social badminton drop-in, shuttlecock drills, and doubles leagues", "Badminton"),
+            ("Toronto Slowpitch League", "Co-ed slowpitch softball and batting cage hitting drills", "Baseball/Softball"),
             ("Toronto Pickup Hoops", "Weekly 5v5 streetball and open gym basketball runs in downtown Toronto", "Basketball"),
-            ("Toronto Futsal & Footy", "Indoor turf soccer and 7v7 pickup soccer matches every Thursday", "Soccer"),
-            ("Ashbridges Beach Volleyball", "Co-ed beach volleyball leagues and sand court drop-in sessions", "Volleyball"),
-            ("Fairgrounds Pickleball", "Open play pickleball clinics, DUPR match play, and tennis rallies", "Tennis & Pickleball"),
-            ("Toronto Ultimate & Flag", "Co-ed flag football and ultimate frisbee pickup on downtown turf", "Flag Football & Turf Sports"),
-            ("GTA Shinny & Beer League", "Adult shinny hockey and power skating clinics at local arenas", "Hockey & Ice Sports"),
-            ("Parkdale Run Crew", "Social 5K run club and Sunday marathon training sessions on Strava", "Running & Run Clubs"),
-            ("Toronto Slowpitch League", "Co-ed slowpitch softball and batting cage hitting drills", "Baseball & Softball"),
+            ("Queen West Boxing & BJJ", "Muay Thai sparring, boxing footwork, and no-gi Brazilian Jiu-Jitsu", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)"),
+            ("Morning Glory Cycling Club", "Weekly road cycling group rides and gravel cycling in Toronto", "Cycling"),
+            ("Toronto Dance Salsa", "Salsa, bachata, and hip hop dance studio classes every week", "Dancing"),
             ("North York Golf Lab", "Golf swing coaching, short game putting tips, and TrackMan indoor simulators", "Golf"),
-            ("Toronto HYROX Hybrid", "HYROX conditioning, CrossFit functional fitness, and outdoor bootcamps", "Fitness & Cross-Training"),
-            ("Queen West Boxing & BJJ", "Muay Thai sparring, boxing footwork, and no-gi Brazilian Jiu-Jitsu", "Combat & Martial Arts"),
+            ("GTA Shinny & Field Hockey", "Adult shinny hockey, field hockey turf clinics, and power skating", "Hockey/Field Hockey"),
+            ("Toronto HYROX Hybrid", "HYROX conditioning, CrossFit functional fitness, and outdoor bootcamps", "Hyrox/Crossfit"),
+            ("Fairgrounds Pickleball", "Open play pickleball clinics and DUPR match play", "Pickleball"),
+            ("Basecamp Climbing Toronto", "Indoor rock climbing and bouldering gym sessions across the city", "Rock Climbing/ Bouldering"),
+            ("Parkdale Run Crew", "Social 5K run club, marathon training, and track and field sprinting", "Running/ Track and Field"),
+            ("Toronto Futsal & Footy", "Indoor turf soccer and 7v7 pickup soccer matches every Thursday", "Soccer"),
+            ("Downtown Swim Club", "Masters swimming, swim coach stroke clinics, and open water swim sessions", "Swimming"),
+            ("My Table Tennis Club", "Table tennis club open play, ping pong leagues, and ITTF coaching", "Table Tennis/ Pingpong"),
+            ("Ontario Tennis Association", "Tennis club match play, forehand coaching lessons, and UTR ladders", "Tennis"),
+            ("Ashbridges Beach Volleyball", "Co-ed beach volleyball leagues and sand court drop-in sessions", "Volleyball"),
+            ("Toronto Strength Lab", "Powerlifting, Olympic weightlifting, deadlift, and bodybuilding coaching", "Weightlifting"),
+            ("Modo Yoga & Pilates", "Hot yoga, vinyasa flow, and reformer pilates studio classes", "Yoga/ Pilates"),
             ("Toronto Sport & Social", "Multi-sport adult rec leagues: dodgeball, kickball, co-ed social sports & intramurals", "Multi-Sport & Rec Leagues"),
         ]
-        self.assertEqual(len(SPORT_CATEGORIES), 12)
+        self.assertEqual(len(SPORT_CATEGORIES), 21)
         for name, bio, expected_sport in cases:
             res = classify_partner({
                 "partner_id": f"test_{expected_sport}",
@@ -136,9 +145,9 @@ class PartnerTypeTests(unittest.TestCase):
         })
         self.assertEqual(org_reclass["partner_type"], "sports_org")
         self.assertEqual(org_reclass["partner_role"], "Gym / Training Facility")
-        self.assertEqual(org_reclass["primary_sport"], "Combat & Martial Arts")
+        self.assertEqual(org_reclass["primary_sport"], "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)")
 
-        # Ultimate club stays Flag Football & Turf Sports
+        # Ultimate club maps to Multi-Sport & Rec Leagues
         tuc = classify_partner({
             "partner_id": "org_tuc_org",
             "name": "Toronto Ultimate Club",
@@ -150,7 +159,7 @@ class PartnerTypeTests(unittest.TestCase):
             "audience_text": "Sports Club / Run Club",
             "bio": "Join Toronto Ultimate Club leagues and pickup games.",
         })
-        self.assertEqual(tuc["primary_sport"], "Flag Football & Turf Sports")
+        self.assertEqual(tuc["primary_sport"], "Multi-Sport & Rec Leagues")
         self.assertEqual(tuc["partner_type"], "sports_org")
 
     def test_sports_org_roles(self):
@@ -492,6 +501,13 @@ class EmailAndLinksTests(unittest.TestCase):
             ("Lauren Mantha", "@LaurenMantha", "Personal trainer and runner based in Toronto sharing half marathon workouts.", "youtube"),
             ("Downtown Toronto Fitness & Wellness", "meetup/downtown-toronto-fitness", "Join Toronto's group fitness & longevity community workouts.", "meetup"),
             ("Nick Bare", "@nickbarefitness", "Hybrid athlete marathon and strength workouts.", "youtube"),
+            ("Morning Glory Cycling Club", "morningglorycyclingclub.com", "Toronto road cycling club and weekly group rides.", "website"),
+            ("Toronto Dance Salsa", "@torontodancesalsa", "Toronto dance studio offering salsa and bachata classes.", "instagram"),
+            ("Basecamp Climbing", "@basecampclimbing", "Indoor rock climbing and bouldering gym in Toronto.", "instagram"),
+            ("Downtown Swim Club", "downtownswimclub.com", "Toronto masters swimming and swim club practices.", "website"),
+            ("My Table Tennis Club", "@mytabletennisclub", "Table tennis club open play and ping pong coaching.", "youtube"),
+            ("Strong Toronto", "@strongtoronto", "Powerlifting and Olympic weightlifting strength coach.", "instagram"),
+            ("Modo Yoga Toronto", "@modoyogatoronto", "Hot yoga and reformer pilates studio in Toronto.", "instagram"),
         ]:
             self.assertTrue(
                 _is_authentic_sports_partner(name, handle, bio, primary_platform=plat),

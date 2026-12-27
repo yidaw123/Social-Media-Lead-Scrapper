@@ -39,50 +39,78 @@ YOUTUBE_SPORTS_SEEDS: List[Tuple[str, str, str, str]] = [
     ("volleyball coaching drills jump serve", "Volleyball", "pro_candidate", "Coach / Trainer"),
     ("pickup indoor volleyball vlog canada", "Volleyball", "pro_candidate", "Pickup Organizer"),
     ("coed volleyball tournament vlog", "Volleyball", "pro_candidate", "Sports Creator / Athlete"),
-    # Tennis & Pickleball
-    ("toronto pickleball club open play", "Tennis & Pickleball", "sports_org", "Sports Club / Run Club"),
-    ("pickleball tips drills coach creator", "Tennis & Pickleball", "pro_candidate", "Coach / Trainer"),
-    ("tennis lessons forehand footwork canada", "Tennis & Pickleball", "pro_candidate", "Coach / Trainer"),
-    ("toronto tennis club padel social", "Tennis & Pickleball", "sports_org", "Sports Club / Run Club"),
-    ("college tennis vlog match play", "Tennis & Pickleball", "pro_candidate", "University Leader"),
-    # Flag Football & Turf Sports
-    ("toronto flag football league", "Flag Football & Turf Sports", "sports_org", "Rec League"),
-    ("toronto ultimate frisbee club", "Flag Football & Turf Sports", "sports_org", "Sports Club / Run Club"),
-    ("flag football quarterback route running drills", "Flag Football & Turf Sports", "pro_candidate", "Coach / Trainer"),
-    ("rugby training fitness canada", "Flag Football & Turf Sports", "pro_candidate", "Sports Creator / Athlete"),
-    # Hockey & Ice Sports
-    ("toronto shinny beer league hockey", "Hockey & Ice Sports", "pro_candidate", "Pickup Organizer"),
-    ("hockey skating skills coach canada", "Hockey & Ice Sports", "pro_candidate", "Coach / Trainer"),
-    ("adult hockey league ontario", "Hockey & Ice Sports", "sports_org", "Rec League"),
-    ("ball hockey dek hockey canada", "Hockey & Ice Sports", "pro_candidate", "Sports Creator / Athlete"),
-    ("college hockey training vlog", "Hockey & Ice Sports", "pro_candidate", "University Leader"),
-    # Running & Run Clubs
-    ("toronto run club social running", "Running & Run Clubs", "sports_org", "Sports Club / Run Club"),
-    ("canada marathon running vlog training", "Running & Run Clubs", "pro_candidate", "Sports Creator / Athlete"),
-    ("vancouver montreal run club marathon", "Running & Run Clubs", "pro_candidate", "Sports Creator / Athlete"),
-    ("trail running track workout coach", "Running & Run Clubs", "pro_candidate", "Coach / Trainer"),
-    ("run crew community organizer vlog", "Running & Run Clubs", "pro_candidate", "Pickup Organizer"),
-    # Baseball & Softball
-    ("toronto slowpitch softball league", "Baseball & Softball", "sports_org", "Rec League"),
-    ("baseball hitting pitching coach drills", "Baseball & Softball", "pro_candidate", "Coach / Trainer"),
-    ("baseball vlog training canada", "Baseball & Softball", "pro_candidate", "Sports Creator / Athlete"),
-    ("slowpitch softball swing tips", "Baseball & Softball", "pro_candidate", "Sports Creator / Athlete"),
+    # Pickleball
+    ("toronto pickleball club open play", "Pickleball", "sports_org", "Sports Club / Run Club"),
+    ("pickleball tips drills coach creator", "Pickleball", "pro_candidate", "Coach / Trainer"),
+    # Tennis
+    ("tennis lessons forehand footwork canada", "Tennis", "pro_candidate", "Coach / Trainer"),
+    ("toronto tennis club padel social", "Tennis", "sports_org", "Sports Club / Run Club"),
+    ("college tennis vlog match play", "Tennis", "pro_candidate", "University Leader"),
+    # Badminton
+    ("toronto badminton club drop in", "Badminton", "sports_org", "Sports Club / Run Club"),
+    ("badminton coaching footwork drills canada", "Badminton", "pro_candidate", "Coach / Trainer"),
+    # Table Tennis/ Pingpong
+    ("table tennis coaching drills canada", "Table Tennis/ Pingpong", "pro_candidate", "Coach / Trainer"),
+    ("toronto table tennis ping pong club", "Table Tennis/ Pingpong", "sports_org", "Sports Club / Run Club"),
+    # American Football
+    ("toronto flag football league", "American Football", "sports_org", "Rec League"),
+    ("flag football quarterback route running drills", "American Football", "pro_candidate", "Coach / Trainer"),
+    ("american football skills coach canada", "American Football", "pro_candidate", "Coach / Trainer"),
+    # Hockey/Field Hockey
+    ("toronto shinny beer league hockey", "Hockey/Field Hockey", "pro_candidate", "Pickup Organizer"),
+    ("hockey skating skills coach canada", "Hockey/Field Hockey", "pro_candidate", "Coach / Trainer"),
+    ("adult hockey league ontario", "Hockey/Field Hockey", "sports_org", "Rec League"),
+    ("ball hockey dek hockey canada", "Hockey/Field Hockey", "pro_candidate", "Sports Creator / Athlete"),
+    ("college hockey training vlog", "Hockey/Field Hockey", "pro_candidate", "University Leader"),
+    ("field hockey drills coach canada", "Hockey/Field Hockey", "pro_candidate", "Coach / Trainer"),
+    # Running/ Track and Field
+    ("toronto run club social running", "Running/ Track and Field", "sports_org", "Sports Club / Run Club"),
+    ("canada marathon running vlog training", "Running/ Track and Field", "pro_candidate", "Sports Creator / Athlete"),
+    ("vancouver montreal run club marathon", "Running/ Track and Field", "pro_candidate", "Sports Creator / Athlete"),
+    ("trail running track workout coach", "Running/ Track and Field", "pro_candidate", "Coach / Trainer"),
+    ("run crew community organizer vlog", "Running/ Track and Field", "pro_candidate", "Pickup Organizer"),
+    ("track and field sprinting coach canada", "Running/ Track and Field", "pro_candidate", "Coach / Trainer"),
+    # Cycling
+    ("toronto cycling club group ride", "Cycling", "sports_org", "Sports Club / Run Club"),
+    ("road gravel cycling vlog canada", "Cycling", "pro_candidate", "Sports Creator / Athlete"),
+    ("mountain biking mtb trails ontario", "Cycling", "pro_candidate", "Sports Creator / Athlete"),
+    # Swimming
+    ("swimming coaching freestyle drills canada", "Swimming", "pro_candidate", "Coach / Trainer"),
+    ("toronto masters swim club open water", "Swimming", "sports_org", "Sports Club / Run Club"),
+    # Rock Climbing/ Bouldering
+    ("toronto bouldering rock climbing gym", "Rock Climbing/ Bouldering", "sports_org", "Gym / Training Facility"),
+    ("indoor bouldering climbing vlog canada", "Rock Climbing/ Bouldering", "pro_candidate", "Sports Creator / Athlete"),
+    # Dancing
+    ("toronto salsa bachata dance studio", "Dancing", "sports_org", "Gym / Training Facility"),
+    ("hip hop dance choreography tutorial toronto", "Dancing", "pro_candidate", "Coach / Trainer"),
+    # Baseball/Softball
+    ("toronto slowpitch softball league", "Baseball/Softball", "sports_org", "Rec League"),
+    ("baseball hitting pitching coach drills", "Baseball/Softball", "pro_candidate", "Coach / Trainer"),
+    ("baseball vlog training canada", "Baseball/Softball", "pro_candidate", "Sports Creator / Athlete"),
+    ("slowpitch softball swing tips", "Baseball/Softball", "pro_candidate", "Sports Creator / Athlete"),
     # Golf
     ("toronto golf vlog indoor simulator", "Golf", "pro_candidate", "Sports Creator / Athlete"),
     ("golf swing coach lessons canada", "Golf", "pro_candidate", "Coach / Trainer"),
     ("canada golf course vlog scramble", "Golf", "pro_candidate", "Sports Creator / Athlete"),
     ("short game putting drills golf instruction", "Golf", "pro_candidate", "Coach / Trainer"),
-    # Fitness & Cross-Training
-    ("toronto hyrox hybrid athlete training", "Fitness & Cross-Training", "pro_candidate", "Sports Creator / Athlete"),
-    ("toronto crossfit bootcamp fitness club", "Fitness & Cross-Training", "sports_org", "Gym / Training Facility"),
-    ("calisthenics outdoor workout coach canada", "Fitness & Cross-Training", "pro_candidate", "Coach / Trainer"),
-    ("strength conditioning functional fitness creator", "Fitness & Cross-Training", "pro_candidate", "Sports Creator / Athlete"),
-    # Combat & Martial Arts
-    ("toronto boxing muay thai gym sparring", "Combat & Martial Arts", "sports_org", "Gym / Training Facility"),
-    ("bjj jiu jitsu coach breakdowns canada", "Combat & Martial Arts", "pro_candidate", "Coach / Trainer"),
-    ("boxing heavy bag footwork drills coach", "Combat & Martial Arts", "pro_candidate", "Coach / Trainer"),
-    ("mma wrestling training vlog", "Combat & Martial Arts", "pro_candidate", "Sports Creator / Athlete"),
+    # Hyrox/Crossfit
+    ("toronto hyrox hybrid athlete training", "Hyrox/Crossfit", "pro_candidate", "Sports Creator / Athlete"),
+    ("toronto crossfit bootcamp fitness club", "Hyrox/Crossfit", "sports_org", "Gym / Training Facility"),
+    # Weightlifting
+    ("powerlifting weightlifting coach canada", "Weightlifting", "pro_candidate", "Coach / Trainer"),
+    ("calisthenics outdoor workout coach canada", "Weightlifting", "pro_candidate", "Coach / Trainer"),
+    ("strength training bodybuilding gym toronto", "Weightlifting", "pro_candidate", "Sports Creator / Athlete"),
+    # Yoga/ Pilates
+    ("toronto yoga studio vinyasa flow", "Yoga/ Pilates", "sports_org", "Gym / Training Facility"),
+    ("reformer pilates instructor workout canada", "Yoga/ Pilates", "pro_candidate", "Coach / Trainer"),
+    # Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)
+    ("toronto boxing muay thai gym sparring", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "sports_org", "Gym / Training Facility"),
+    ("bjj jiu jitsu coach breakdowns canada", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "pro_candidate", "Coach / Trainer"),
+    ("boxing heavy bag footwork drills coach", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "pro_candidate", "Coach / Trainer"),
+    ("mma wrestling training vlog", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "pro_candidate", "Sports Creator / Athlete"),
     # Multi-Sport & Rec Leagues
+    ("toronto ultimate frisbee club", "Multi-Sport & Rec Leagues", "sports_org", "Sports Club / Run Club"),
+    ("rugby training fitness canada", "Multi-Sport & Rec Leagues", "pro_candidate", "Sports Creator / Athlete"),
     ("toronto sport and social rec league", "Multi-Sport & Rec Leagues", "sports_org", "Rec League"),
     ("university intramurals campus recreation canada", "Multi-Sport & Rec Leagues", "sports_org", "University Network"),
     ("canadian university student athlete vlog", "Multi-Sport & Rec Leagues", "pro_candidate", "University Leader"),
@@ -93,33 +121,45 @@ MEETUP_SEARCH_SEEDS: List[Tuple[str, str, str]] = [
     ("basketball", "ca--on--Toronto", "Basketball"),
     ("soccer", "ca--on--Toronto", "Soccer"),
     ("volleyball", "ca--on--Toronto", "Volleyball"),
-    ("pickleball", "ca--on--Toronto", "Tennis & Pickleball"),
-    ("tennis", "ca--on--Toronto", "Tennis & Pickleball"),
-    ("running", "ca--on--Toronto", "Running & Run Clubs"),
-    ("ultimate frisbee", "ca--on--Toronto", "Flag Football & Turf Sports"),
-    ("flag football", "ca--on--Toronto", "Flag Football & Turf Sports"),
-    ("hockey", "ca--on--Toronto", "Hockey & Ice Sports"),
-    ("softball", "ca--on--Toronto", "Baseball & Softball"),
+    ("pickleball", "ca--on--Toronto", "Pickleball"),
+    ("tennis", "ca--on--Toronto", "Tennis"),
+    ("badminton", "ca--on--Toronto", "Badminton"),
+    ("table tennis", "ca--on--Toronto", "Table Tennis/ Pingpong"),
+    ("running", "ca--on--Toronto", "Running/ Track and Field"),
+    ("cycling", "ca--on--Toronto", "Cycling"),
+    ("swimming", "ca--on--Toronto", "Swimming"),
+    ("bouldering climbing", "ca--on--Toronto", "Rock Climbing/ Bouldering"),
+    ("salsa dancing", "ca--on--Toronto", "Dancing"),
+    ("yoga pilates", "ca--on--Toronto", "Yoga/ Pilates"),
+    ("ultimate frisbee", "ca--on--Toronto", "Multi-Sport & Rec Leagues"),
+    ("flag football", "ca--on--Toronto", "American Football"),
+    ("hockey", "ca--on--Toronto", "Hockey/Field Hockey"),
+    ("softball", "ca--on--Toronto", "Baseball/Softball"),
     ("golf", "ca--on--Toronto", "Golf"),
-    ("fitness bootcamp", "ca--on--Toronto", "Fitness & Cross-Training"),
+    ("hyrox crossfit bootcamp", "ca--on--Toronto", "Hyrox/Crossfit"),
+    ("weightlifting strength", "ca--on--Toronto", "Weightlifting"),
     ("sports pickup", "ca--on--Toronto", "Multi-Sport & Rec Leagues"),
     ("sports", "ca--on--Mississauga", "Multi-Sport & Rec Leagues"),
     ("sports", "ca--on--Ottawa", "Multi-Sport & Rec Leagues"),
     ("sports", "ca--bc--Vancouver", "Multi-Sport & Rec Leagues"),
     ("sports", "ca--ab--Calgary", "Multi-Sport & Rec Leagues"),
-    ("running", "ca--qc--Montreal", "Running & Run Clubs"),
+    ("running", "ca--qc--Montreal", "Running/ Track and Field"),
 ]
 
 BLUESKY_SEARCH_SEEDS: List[Tuple[str, str, str]] = [
     ("toronto basketball coach trainer", "Basketball", "pro_candidate"),
-    ("toronto run club crew", "Running & Run Clubs", "sports_org"),
-    ("pickleball coach club canada", "Tennis & Pickleball", "pro_candidate"),
+    ("toronto run club crew", "Running/ Track and Field", "sports_org"),
+    ("pickleball coach club canada", "Pickleball", "pro_candidate"),
     ("toronto soccer futsal club", "Soccer", "pro_candidate"),
     ("volleyball club league canada", "Volleyball", "sports_org"),
-    ("boxing coach bjj gym toronto", "Combat & Martial Arts", "pro_candidate"),
-    ("hyrox crossfit personal trainer canada", "Fitness & Cross-Training", "pro_candidate"),
+    ("boxing coach bjj gym toronto", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "pro_candidate"),
+    ("hyrox crossfit personal trainer canada", "Hyrox/Crossfit", "pro_candidate"),
     ("golf swing coach instructor canada", "Golf", "pro_candidate"),
-    ("hockey skills skating coach canada", "Hockey & Ice Sports", "pro_candidate"),
+    ("hockey skills skating coach canada", "Hockey/Field Hockey", "pro_candidate"),
+    ("cycling club bike coach canada", "Cycling", "sports_org"),
+    ("bouldering climbing gym canada", "Rock Climbing/ Bouldering", "sports_org"),
+    ("swim club coach masters canada", "Swimming", "sports_org"),
+    ("yoga pilates instructor toronto", "Yoga/ Pilates", "pro_candidate"),
     ("toronto rec league sports club", "Multi-Sport & Rec Leagues", "sports_org"),
 ]
 
@@ -127,15 +167,22 @@ EVENTBRITE_TORONTO_SEEDS: List[Tuple[str, str]] = [
     ("basketball", "Basketball"),
     ("soccer", "Soccer"),
     ("volleyball", "Volleyball"),
-    ("pickleball", "Tennis & Pickleball"),
-    ("tennis", "Tennis & Pickleball"),
-    ("running", "Running & Run Clubs"),
-    ("flag-football", "Flag Football & Turf Sports"),
-    ("hockey", "Hockey & Ice Sports"),
-    ("softball", "Baseball & Softball"),
+    ("pickleball", "Pickleball"),
+    ("tennis", "Tennis"),
+    ("badminton", "Badminton"),
+    ("table-tennis", "Table Tennis/ Pingpong"),
+    ("running", "Running/ Track and Field"),
+    ("cycling", "Cycling"),
+    ("swimming", "Swimming"),
+    ("rock-climbing", "Rock Climbing/ Bouldering"),
+    ("dance", "Dancing"),
+    ("yoga", "Yoga/ Pilates"),
+    ("flag-football", "American Football"),
+    ("hockey", "Hockey/Field Hockey"),
+    ("softball", "Baseball/Softball"),
     ("golf", "Golf"),
-    ("fitness", "Fitness & Cross-Training"),
-    ("martial-arts", "Combat & Martial Arts"),
+    ("fitness", "Hyrox/Crossfit"),
+    ("martial-arts", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)"),
     ("sports-and-fitness--events", "Multi-Sport & Rec Leagues"),
 ]
 
@@ -143,20 +190,29 @@ TORONTO_SOCIAL_WEB_SEEDS: List[Tuple[str, str, str, str]] = [
     ('site:instagram.com "Toronto" basketball trainer OR coach OR pickup', "instagram", "Basketball", "pro_candidate"),
     ('site:instagram.com "Toronto" soccer trainer OR futsal OR pickup', "instagram", "Soccer", "pro_candidate"),
     ('site:instagram.com "Toronto" volleyball pickup OR coach OR club', "instagram", "Volleyball", "pro_candidate"),
-    ('site:instagram.com "Toronto" pickleball coach OR open play OR club', "instagram", "Tennis & Pickleball", "pro_candidate"),
-    ('site:instagram.com "Toronto" tennis coach OR instructor', "instagram", "Tennis & Pickleball", "pro_candidate"),
-    ('site:instagram.com "Toronto" "run club" OR "run crew" OR "running club"', "instagram", "Running & Run Clubs", "sports_org"),
-    ('site:instagram.com "Toronto" running coach OR marathon trainer', "instagram", "Running & Run Clubs", "pro_candidate"),
-    ('site:instagram.com "Toronto" hockey skills coach OR power skating OR shinny', "instagram", "Hockey & Ice Sports", "pro_candidate"),
-    ('site:instagram.com "Toronto" flag football OR ultimate frisbee', "instagram", "Flag Football & Turf Sports", "pro_candidate"),
-    ('site:instagram.com "Toronto" baseball trainer OR hitting coach OR slowpitch', "instagram", "Baseball & Softball", "pro_candidate"),
+    ('site:instagram.com "Toronto" pickleball coach OR open play OR club', "instagram", "Pickleball", "pro_candidate"),
+    ('site:instagram.com "Toronto" tennis coach OR instructor', "instagram", "Tennis", "pro_candidate"),
+    ('site:instagram.com "Toronto" badminton club OR coach', "instagram", "Badminton", "sports_org"),
+    ('site:instagram.com "Toronto" "table tennis" OR "ping pong" club', "instagram", "Table Tennis/ Pingpong", "sports_org"),
+    ('site:instagram.com "Toronto" "run club" OR "run crew" OR "running club"', "instagram", "Running/ Track and Field", "sports_org"),
+    ('site:instagram.com "Toronto" running coach OR marathon trainer', "instagram", "Running/ Track and Field", "pro_candidate"),
+    ('site:instagram.com "Toronto" "cycling club" OR "bike club" group ride', "instagram", "Cycling", "sports_org"),
+    ('site:instagram.com "Toronto" "swim club" OR "masters swimming" OR swim coach', "instagram", "Swimming", "sports_org"),
+    ('site:instagram.com "Toronto" bouldering OR "climbing gym"', "instagram", "Rock Climbing/ Bouldering", "sports_org"),
+    ('site:instagram.com "Toronto" "dance studio" salsa OR bachata OR hip hop', "instagram", "Dancing", "sports_org"),
+    ('site:instagram.com "Toronto" yoga studio OR reformer pilates', "instagram", "Yoga/ Pilates", "sports_org"),
+    ('site:instagram.com "Toronto" hockey skills coach OR power skating OR shinny', "instagram", "Hockey/Field Hockey", "pro_candidate"),
+    ('site:instagram.com "Toronto" flag football league OR coach', "instagram", "American Football", "sports_org"),
+    ('site:instagram.com "Toronto" ultimate frisbee club OR league', "instagram", "Multi-Sport & Rec Leagues", "sports_org"),
+    ('site:instagram.com "Toronto" baseball trainer OR hitting coach OR slowpitch', "instagram", "Baseball/Softball", "pro_candidate"),
     ('site:instagram.com "Toronto" golf coach OR golf instructor', "instagram", "Golf", "pro_candidate"),
-    ('site:instagram.com "Toronto" hyrox OR calisthenics OR strength coach', "instagram", "Fitness & Cross-Training", "pro_candidate"),
-    ('site:instagram.com "Toronto" boxing coach OR bjj OR muay thai', "instagram", "Combat & Martial Arts", "pro_candidate"),
+    ('site:instagram.com "Toronto" hyrox OR crossfit coach', "instagram", "Hyrox/Crossfit", "pro_candidate"),
+    ('site:instagram.com "Toronto" powerlifting OR weightlifting OR strength coach', "instagram", "Weightlifting", "pro_candidate"),
+    ('site:instagram.com "Toronto" boxing coach OR bjj OR muay thai', "instagram", "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "pro_candidate"),
     ('site:tiktok.com "Toronto" basketball trainer OR pickup hoops', "tiktok", "Basketball", "pro_candidate"),
-    ('site:tiktok.com "Toronto" run club OR marathon running', "tiktok", "Running & Run Clubs", "pro_candidate"),
-    ('site:tiktok.com "Toronto" pickleball OR tennis OR volleyball', "tiktok", "Tennis & Pickleball", "pro_candidate"),
-    ('site:tiktok.com "Toronto" personal trainer OR hyrox OR fitness coach', "tiktok", "Fitness & Cross-Training", "pro_candidate"),
+    ('site:tiktok.com "Toronto" run club OR marathon running', "tiktok", "Running/ Track and Field", "pro_candidate"),
+    ('site:tiktok.com "Toronto" pickleball OR tennis OR volleyball', "tiktok", "Pickleball", "pro_candidate"),
+    ('site:tiktok.com "Toronto" bouldering OR cycling OR pilates OR hyrox', "tiktok", "Hyrox/Crossfit", "pro_candidate"),
 ]
 
 # Curated real public Toronto/GTA & Canadian Sports Organizations, Clubs & University Networks
@@ -173,6 +229,8 @@ CURATED_CANADIAN_ORG_SEEDS: List[Dict[str, str]] = [
     {"name": "TMU Recreation (Toronto Metropolitan University)", "url": "https://www.torontomu.ca/recreation", "sport": "Multi-Sport & Rec Leagues", "role": "University Network", "city": "Toronto", "prov": "Ontario"},
     {"name": "York University Lions Athletics & Rec", "url": "https://yorkulions.ca", "sport": "Multi-Sport & Rec Leagues", "role": "University Network", "city": "Toronto", "prov": "Ontario"},
     {"name": "Waterloo Warriors Athletics & Rec", "url": "https://athletics.uwaterloo.ca", "sport": "Multi-Sport & Rec Leagues", "role": "University Network", "city": "Waterloo", "prov": "Ontario"},
+    {"name": "Toronto Ultimate Club", "url": "https://www.tuc.org", "sport": "Multi-Sport & Rec Leagues", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Toronto Nomads Rugby", "url": "https://www.torontonomads.com", "sport": "Multi-Sport & Rec Leagues", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
     # Basketball
     {"name": "Ontario Basketball", "url": "https://basketball.on.ca", "sport": "Basketball", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
     {"name": "HoopDome Toronto", "url": "https://hoopdome.com", "sport": "Basketball", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
@@ -184,42 +242,60 @@ CURATED_CANADIAN_ORG_SEEDS: List[Dict[str, str]] = [
     {"name": "Ontario Volleyball Association", "url": "https://www.ontariovolleyball.org", "sport": "Volleyball", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
     {"name": "North Beach Volleyball", "url": "https://northbeachvolleyball.com", "sport": "Volleyball", "role": "Rec League", "city": "Toronto", "prov": "Ontario"},
     {"name": "Beach Blast Toronto", "url": "https://www.beachblast.ca", "sport": "Volleyball", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    # Tennis & Pickleball
-    {"name": "Fairgrounds Public Racket Club", "url": "https://visitfairgrounds.com", "sport": "Tennis & Pickleball", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Ontario Tennis Association", "url": "https://www.tennisontario.com", "sport": "Tennis & Pickleball", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Pickleball Ontario", "url": "https://pickleballontario.org", "sport": "Tennis & Pickleball", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Mayfair Clubs Toronto", "url": "https://www.mayfairclubs.com", "sport": "Tennis & Pickleball", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    # Flag Football & Turf Sports
-    {"name": "Toronto Ultimate Club", "url": "https://www.tuc.org", "sport": "Flag Football & Turf Sports", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Toronto Nomads Rugby", "url": "https://www.torontonomads.com", "sport": "Flag Football & Turf Sports", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Ontario Touch Football League", "url": "https://otfl.ca", "sport": "Flag Football & Turf Sports", "role": "Rec League", "city": "Toronto", "prov": "Ontario"},
-    # Hockey & Ice Sports
-    {"name": "True North Hockey Canada", "url": "https://www.truenorthhockey.com", "sport": "Hockey & Ice Sports", "role": "Rec League", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Hockey Toronto", "url": "https://www.hockeytoronto.com", "sport": "Hockey & Ice Sports", "role": "Rec League", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Canlan Sports", "url": "https://www.canlansports.com", "sport": "Hockey & Ice Sports", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    # Running & Run Clubs
-    {"name": "BlackToe Running Toronto", "url": "https://www.blacktoerunning.com", "sport": "Running & Run Clubs", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Culture Athletics", "url": "https://cultureathletics.com", "sport": "Running & Run Clubs", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Parkdale Roadrunners", "url": "https://www.parkdaleroadrunners.com", "sport": "Running & Run Clubs", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Canada Running Series", "url": "https://canadarunningseries.com", "sport": "Running & Run Clubs", "role": "Tournament Operator", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Toronto Marathon", "url": "https://www.torontomarathon.com", "sport": "Running & Run Clubs", "role": "Tournament Operator", "city": "Toronto", "prov": "Ontario"},
-    # Baseball & Softball
-    {"name": "Baseball Ontario", "url": "https://www.baseballontario.com", "sport": "Baseball & Softball", "role": "Sports Organization", "city": "Cambridge", "prov": "Ontario"},
-    {"name": "Slo-Pitch National", "url": "https://www.slopitch.com", "sport": "Baseball & Softball", "role": "Tournament Operator", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Toronto Playgrounds Baseball", "url": "https://www.tpbaseball.ca", "sport": "Baseball & Softball", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    # Pickleball & Tennis
+    {"name": "Fairgrounds Public Racket Club", "url": "https://visitfairgrounds.com", "sport": "Pickleball", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Ontario Tennis Association", "url": "https://www.tennisontario.com", "sport": "Tennis", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Pickleball Ontario", "url": "https://pickleballontario.org", "sport": "Pickleball", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Mayfair Clubs Toronto", "url": "https://www.mayfairclubs.com", "sport": "Tennis", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    # Badminton
+    {"name": "Ontario Badminton Association", "url": "https://www.badmintonontario.ca", "sport": "Badminton", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
+    # Table Tennis/ Pingpong
+    {"name": "My Table Tennis Club", "url": "https://www.mytabletennisclub.ca", "sport": "Table Tennis/ Pingpong", "role": "Sports Club / Run Club", "city": "Mississauga", "prov": "Ontario"},
+    {"name": "Ontario Table Tennis Association", "url": "https://www.ontariotabletennis.com", "sport": "Table Tennis/ Pingpong", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
+    # American Football
+    {"name": "Ontario Touch Football League", "url": "https://otfl.ca", "sport": "American Football", "role": "Rec League", "city": "Toronto", "prov": "Ontario"},
+    # Hockey/Field Hockey
+    {"name": "True North Hockey Canada", "url": "https://www.truenorthhockey.com", "sport": "Hockey/Field Hockey", "role": "Rec League", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Hockey Toronto", "url": "https://www.hockeytoronto.com", "sport": "Hockey/Field Hockey", "role": "Rec League", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Canlan Sports", "url": "https://www.canlansports.com", "sport": "Hockey/Field Hockey", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    # Running/ Track and Field
+    {"name": "BlackToe Running Toronto", "url": "https://www.blacktoerunning.com", "sport": "Running/ Track and Field", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Culture Athletics", "url": "https://cultureathletics.com", "sport": "Running/ Track and Field", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Parkdale Roadrunners", "url": "https://www.parkdaleroadrunners.com", "sport": "Running/ Track and Field", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Canada Running Series", "url": "https://canadarunningseries.com", "sport": "Running/ Track and Field", "role": "Tournament Operator", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Toronto Marathon", "url": "https://www.torontomarathon.com", "sport": "Running/ Track and Field", "role": "Tournament Operator", "city": "Toronto", "prov": "Ontario"},
+    # Cycling
+    {"name": "Morning Glory Cycling Club", "url": "https://www.morningglorycyclingclub.com", "sport": "Cycling", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Dark Horse Flyers", "url": "https://www.darkhorseflyers.ca", "sport": "Cycling", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    # Swimming
+    {"name": "Downtown Swim Club Toronto", "url": "https://www.downtownswimclub.com", "sport": "Swimming", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Swim Ontario", "url": "https://www.swimontario.com", "sport": "Swimming", "role": "Sports Organization", "city": "Toronto", "prov": "Ontario"},
+    # Rock Climbing/ Bouldering
+    {"name": "Basecamp Climbing Toronto", "url": "https://basecampclimbing.ca", "sport": "Rock Climbing/ Bouldering", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Boulderz Climbing Centre", "url": "https://www.boulderzclimbing.com", "sport": "Rock Climbing/ Bouldering", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "True North Climbing", "url": "https://www.truenorthclimbing.com", "sport": "Rock Climbing/ Bouldering", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Joe Rockhead's", "url": "https://www.joerockheads.com", "sport": "Rock Climbing/ Bouldering", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    # Dancing
+    {"name": "Toronto Dance Salsa", "url": "https://www.torontodancesalsa.ca", "sport": "Dancing", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Underground Dance Centre", "url": "https://www.undergrounddance.com", "sport": "Dancing", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    # Baseball/Softball
+    {"name": "Baseball Ontario", "url": "https://www.baseballontario.com", "sport": "Baseball/Softball", "role": "Sports Organization", "city": "Cambridge", "prov": "Ontario"},
+    {"name": "Slo-Pitch National", "url": "https://www.slopitch.com", "sport": "Baseball/Softball", "role": "Tournament Operator", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Toronto Playgrounds Baseball", "url": "https://www.tpbaseball.ca", "sport": "Baseball/Softball", "role": "Sports Club / Run Club", "city": "Toronto", "prov": "Ontario"},
     # Golf
     {"name": "Golf Ontario", "url": "https://gao.ca", "sport": "Golf", "role": "Sports Organization", "city": "Uxbridge", "prov": "Ontario"},
     {"name": "Tracer Golf Toronto", "url": "https://tracergolf.ca", "sport": "Golf", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    # Fitness & Cross-Training
-    {"name": "CrossFit Toronto", "url": "https://www.crossfittoronto.com", "sport": "Fitness & Cross-Training", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Academy of Lions", "url": "https://www.academyoflions.com", "sport": "Fitness & Cross-Training", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Sweat and Tonic Toronto", "url": "https://www.sweatandtonic.com", "sport": "Fitness & Cross-Training", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Altea Active Toronto", "url": "https://alteaactive.com", "sport": "Fitness & Cross-Training", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    # Combat & Martial Arts
-    {"name": "Toronto BJJ", "url": "https://www.torontobjj.com", "sport": "Combat & Martial Arts", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    {"name": "OpenMat MMA Toronto", "url": "https://www.openmat.ca", "sport": "Combat & Martial Arts", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Siam No. 1 Muay Thai Toronto", "url": "https://www.siamno1.com", "sport": "Combat & Martial Arts", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
-    {"name": "Cabbagetown Boxing Club", "url": "https://www.cabbagetownboxing.com", "sport": "Combat & Martial Arts", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    # Hyrox/Crossfit, Weightlifting & Yoga/ Pilates
+    {"name": "CrossFit Toronto", "url": "https://www.crossfittoronto.com", "sport": "Hyrox/Crossfit", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Academy of Lions", "url": "https://www.academyoflions.com", "sport": "Hyrox/Crossfit", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Sweat and Tonic Toronto", "url": "https://www.sweatandtonic.com", "sport": "Yoga/ Pilates", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Modo Yoga Toronto", "url": "https://modoyoga.com/toronto", "sport": "Yoga/ Pilates", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Altea Active Toronto", "url": "https://alteaactive.com", "sport": "Weightlifting", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    # Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)
+    {"name": "Toronto BJJ", "url": "https://www.torontobjj.com", "sport": "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "OpenMat MMA Toronto", "url": "https://www.openmat.ca", "sport": "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Siam No. 1 Muay Thai Toronto", "url": "https://www.siamno1.com", "sport": "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
+    {"name": "Cabbagetown Boxing Club", "url": "https://www.cabbagetownboxing.com", "sport": "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)", "role": "Gym / Training Facility", "city": "Toronto", "prov": "Ontario"},
 ]
 
 # ---------------------------------------------------------------------------
@@ -272,6 +348,8 @@ _ACTIVE_PARTNER_ROLE_RE = re.compile(
     r"\b(coach|coaching|trainer|training|instructor|lessons|clinics?|pickup|drop-?in|"
     r"open\s+gym|open\s+play|run\s+club|run\s+crew|running\s+club|rec\s+league|sports?\s+league|"
     r"social\s+club|sport\s*(?:&|and)\s*social|racket\s+club|pickleball\s+club|tennis\s+club|"
+    r"badminton\s+club|table\s+tennis\s+club|cycling\s+club|bike\s+club|swim\s+club|masters\s+swim|"
+    r"climbing\s+gym|bouldering|dance\s+studio|dance\s+crew|yoga\s+studio|pilates\s+studio|"
     r"volleyball\s+club|soccer\s+club|basketball\s+club|academy|dojo|gym|crossfit|hyrox|"
     r"bootcamp|bjj|jiu-?jitsu|muay\s+thai|boxing\s+club|organizer|intramurals?)\b",
     re.IGNORECASE,
@@ -333,10 +411,15 @@ _NON_SPORTS_IDENTITY_RE = re.compile(
 
 _CONCRETE_NON_FITNESS_SPORT_RE = re.compile(
     r"\b(basketball|hoops|streetball|soccer|futsal|footy|volleyball|beach volleyball|"
-    r"tennis|pickleball|padel|squash|badminton|flag football|touch football|ultimate frisbee|"
-    r"rugby|lacrosse|hockey|shinny|power skating|running|run club|run crew|marathon|5k|10k|trail running|"
+    r"tennis|table tennis|ping pong|pingpong|ping-pong|pickleball|padel|squash|badminton|"
+    r"american football|flag football|touch football|ultimate frisbee|rugby|lacrosse|"
+    r"hockey|field hockey|shinny|power skating|running|run club|run crew|marathon|5k|10k|trail running|"
+    r"track and field|track & field|sprinting|cycling|cyclist|bike club|mountain biking|gravel|"
+    r"swimming|swimmer|swim club|masters swim|triathlon|rock climbing|bouldering|climbing gym|"
+    r"dancing|dance studio|dance crew|salsa|bachata|hip hop dance|hip-hop dance|choreography|"
     r"baseball|softball|slowpitch|slo-pitch|golf|boxing|kickboxing|muay thai|bjj|jiu-jitsu|jiu jitsu|"
-    r"mma|wrestling|martial arts|dodgeball|kickball|rec league|intramural|pickup|drop-in)\b",
+    r"mma|wrestling|martial arts|weightlifting|powerlifting|bodybuilding|yoga|pilates|reformer|"
+    r"dodgeball|kickball|rec league|intramural|pickup|drop-in)\b",
     re.IGNORECASE,
 )
 
@@ -464,9 +547,14 @@ def _is_authentic_sports_partner(
 
 _SPORTS_RELEVANCE_RE = re.compile(
     r"\b(basketball|hoops|streetball|soccer|futsal|footy|volleyball|beach volleyball|"
-    r"tennis|pickleball|padel|squash|badminton|flag football|touch football|ultimate frisbee|"
-    r"rugby|lacrosse|hockey|shinny|skating|running|run club|run crew|marathon|5k|10k|trail|"
+    r"tennis|table tennis|ping pong|pingpong|ping-pong|pickleball|padel|squash|badminton|"
+    r"american football|flag football|touch football|ultimate frisbee|rugby|lacrosse|"
+    r"hockey|field hockey|shinny|skating|running|run club|run crew|marathon|5k|10k|trail|"
+    r"track and field|track & field|sprinting|cycling|cyclist|bike club|mountain biking|gravel|"
+    r"swimming|swimmer|swim club|masters swim|triathlon|rock climbing|bouldering|climbing gym|"
+    r"dancing|dance studio|dance crew|salsa|bachata|hip hop dance|hip-hop dance|choreography|"
     r"baseball|softball|slowpitch|slo-pitch|golf|hyrox|crossfit|bootcamp|calisthenics|"
+    r"weightlifting|powerlifting|bodybuilding|yoga|pilates|reformer|"
     r"boxing|kickboxing|muay thai|muay|bjj|jiu-jitsu|jiu jitsu|mma|wrestling|martial arts|"
     r"dodgeball|kickball|rec league|pickup|drop-in|intramural|athletics|strava|sport|fitness|trainer)\b",
     re.IGNORECASE,
@@ -2635,7 +2723,7 @@ def scrape_sports_partners(
     partners: List[Dict[str, Any]] = []
     logs: List[str] = []
 
-    # 1. YouTube discovery across all 12 sports (round-robin across sports for even coverage)
+    # 1. YouTube discovery across all 21 sports (round-robin across sports for even coverage)
     seed_by_nav: Dict[str, Dict[str, str]] = {}
     with ThreadPoolExecutor(max_workers=8) as search_exec:
         futs = [

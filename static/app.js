@@ -491,7 +491,7 @@ function populateSportDropdownOptions() {
   if (!sportSel) return;
   const prev = sportSel.value || "all";
   const sports = (partnersSummaryData && partnersSummaryData.sports_list) || [];
-  sportSel.innerHTML = `<option value="all">All 12 Sports</option>` +
+  sportSel.innerHTML = `<option value="all">All 21 Sports</option>` +
     sports.map(sp => `<option value="${esc(sp)}">${esc(sp)}</option>`).join("");
   sportSel.value = sports.includes(prev) ? prev : "all";
   updatePartnerSubNicheOptions();

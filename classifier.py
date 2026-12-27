@@ -3,10 +3,36 @@ from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urlparse
 
 # ---------------------------------------------------------------------------
-# 1. Crews Multi-Sport Taxonomy (12 Sport Categories + Activity Sub-Niches)
+# 1. Crews Multi-Sport Taxonomy (21 Sport Categories + Activity Sub-Niches)
+#    Exact 20 sports/activities from Crews Early Access Google Form + Multi-Sport
 # ---------------------------------------------------------------------------
 
 SPORT_CATEGORIES: Dict[str, Dict[str, Any]] = {
+    "American Football": {
+        "keywords": [
+            ("american football", 8), ("flag football", 8), ("touch football", 8),
+            ("7v7 football", 7), ("nfl flag", 7), ("gridiron", 6),
+            ("quarterback", 6), ("wide receiver", 6), ("route running", 6),
+            ("linebacker", 6), ("touchdown", 5), ("cfl", 5), ("nfl", 3),
+            ("40-yard", 5), ("combine", 3),
+        ],
+    },
+    "Badminton": {
+        "keywords": [
+            ("badminton", 9), ("shuttlecock", 8), ("badminton club", 9),
+            ("birdie badminton", 7), ("smash", 3),
+        ],
+    },
+    "Baseball/Softball": {
+        "keywords": [
+            ("baseball", 6), ("softball", 7), ("slowpitch", 7), ("slo-pitch", 7),
+            ("fastpitch", 6), ("co-ed softball", 7), ("batting cage", 6),
+            ("batting", 4), ("pitching", 5), ("bullpen", 5), ("home run", 5),
+            ("infield", 5), ("outfield", 5), ("catcher", 4), ("mlb", 3),
+            ("blue jays", 4), ("hitting coach", 6), ("baseball training", 6),
+            ("diamond", 3), ("little league", 5),
+        ],
+    },
     "Basketball": {
         "keywords": [
             ("basketball", 6), ("hoops", 5), ("streetball", 6), ("pickup basketball", 7),
@@ -15,6 +41,88 @@ SPORT_CATEGORIES: Dict[str, Dict[str, Any]] = {
             ("jumper", 3), ("crossover", 4), ("three pointer", 5), ("3-point", 5),
             ("nba", 3), ("wnba", 4), ("cebl", 5), ("raptors", 4), ("bball", 5),
             ("backboard", 4), ("free throw", 4), ("layup", 4), ("varsity basketball", 6),
+        ],
+    },
+    "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)": {
+        "keywords": [
+            ("boxing", 6), ("kickboxing", 7), ("muay thai", 7), ("jiu jitsu", 7),
+            ("jiu-jitsu", 7), ("bjj", 7), ("mma", 6), ("martial arts", 7),
+            ("wrestling", 6), ("grappling", 6), ("sparring", 6), ("karate", 6),
+            ("taekwondo", 6), ("judo", 6), ("self-defense", 6), ("self defense", 6),
+            ("ufc", 4), ("heavy bag", 5), ("shadowboxing", 6), ("dojo", 6),
+            ("octagon", 4), ("submission", 4), ("nogi", 6), ("no-gi", 6),
+        ],
+    },
+    "Cycling": {
+        "keywords": [
+            ("cycling", 8), ("cyclist", 8), ("bike club", 8), ("cycling club", 9),
+            ("road cycling", 8), ("gravel cycling", 8), ("mountain biking", 8),
+            ("mtb", 6), ("peloton", 6), ("zwift", 6), ("velodrome", 7),
+            ("crit racing", 7), ("group ride", 7), ("bike ride", 6), ("bikepacking", 7),
+        ],
+    },
+    "Dancing": {
+        "keywords": [
+            ("dancing", 7), ("dance", 6), ("dance studio", 8), ("dance crew", 8),
+            ("salsa", 7), ("bachata", 7), ("hip hop dance", 8), ("hip-hop dance", 8),
+            ("breakdancing", 8), ("breaking", 4), ("b-boy", 7), ("choreography", 7),
+            ("choreographer", 7), ("shuffle dance", 8), ("ballroom", 7),
+            ("contemporary dance", 8), ("afrobeats dance", 8), ("k-pop dance", 8),
+        ],
+    },
+    "Golf": {
+        "keywords": [
+            ("golf", 6), ("golfer", 6), ("golfing", 6), ("golf swing", 7),
+            ("golf simulator", 7), ("indoor golf", 7), ("driving range", 6),
+            ("putting", 5), ("short game", 6), ("chipping", 5), ("fairway", 5),
+            ("birdie", 4), ("par 3", 5), ("tee time", 6), ("scramble", 4),
+            ("pga", 4), ("lpga", 4), ("handicap", 4), ("trackman", 5), ("topgolf", 5),
+        ],
+    },
+    "Hockey/Field Hockey": {
+        "keywords": [
+            ("hockey", 6), ("ice hockey", 7), ("field hockey", 9), ("shinny", 7),
+            ("beer league", 6), ("ball hockey", 7), ("dek hockey", 7),
+            ("roller hockey", 6), ("pond hockey", 7), ("skating", 4),
+            ("figure skating", 6), ("rink", 5), ("arena", 3), ("puck", 5),
+            ("slapshot", 6), ("hockey stick", 6), ("goalie", 4), ("nhl", 3),
+            ("pwhl", 5), ("ohl", 4), ("hockey training", 6), ("power skating", 6),
+            ("ice club", 5),
+        ],
+    },
+    "Hyrox/Crossfit": {
+        "keywords": [
+            ("hyrox", 9), ("crossfit", 9), ("hybrid athlete", 8),
+            ("functional fitness", 7), ("bootcamp", 7), ("boot camp", 7),
+            ("cross-training", 7), ("hiit", 6), ("wod", 6), ("sled push", 7),
+            ("kettlebell", 5), ("conditioning", 5), ("outdoor workout", 6),
+        ],
+    },
+    "Pickleball": {
+        "keywords": [
+            ("pickleball", 9), ("pickleball club", 9), ("open play pickleball", 9),
+            ("dupr", 7), ("dink", 5), ("kitchen line", 6), ("pickler", 7), ("paddle", 3),
+        ],
+    },
+    "Rock Climbing/ Bouldering": {
+        "keywords": [
+            ("rock climbing", 9), ("bouldering", 9), ("climbing gym", 9),
+            ("bouldering gym", 9), ("climber", 7), ("lead climbing", 8),
+            ("top rope", 8), ("indoor climbing", 9), ("sport climbing", 8),
+            ("v-grade", 6), ("crag", 6), ("belay", 7),
+        ],
+    },
+    "Running/ Track and Field": {
+        "keywords": [
+            ("run club", 7), ("run crew", 7), ("running club", 7), ("running", 5),
+            ("marathon", 6), ("half marathon", 6), ("half-marathon", 6), ("5k", 5),
+            ("10k", 5), ("trail running", 7), ("ultra", 4), ("ultramarathon", 6),
+            ("strava", 5), ("track workout", 6), ("tempo run", 6), ("long run", 5),
+            ("jogging", 5), ("runner", 5), ("runners", 5), ("roadrunners", 6),
+            ("crew run", 7), ("social run", 6), ("pacer", 4), ("jog", 4),
+            ("parkrun", 6), ("cross country", 5), ("track and field", 8),
+            ("track & field", 8), ("sprinting", 7), ("sprinter", 7),
+            ("hurdles", 7), ("long jump", 7), ("high jump", 7), ("400m", 6), ("800m", 6),
         ],
     },
     "Soccer": {
@@ -27,6 +135,28 @@ SPORT_CATEGORIES: Dict[str, Dict[str, Any]] = {
             ("juggling", 3), ("free kick", 5), ("penalty kick", 5), ("co-ed soccer", 6),
         ],
     },
+    "Swimming": {
+        "keywords": [
+            ("swimming", 8), ("swimmer", 8), ("swim club", 9), ("masters swim", 9),
+            ("masters swimming", 9), ("open water swim", 9), ("lap swimming", 8),
+            ("freestyle swim", 7), ("triathlon", 6), ("pool workout", 7),
+            ("swim coach", 9),
+        ],
+    },
+    "Table Tennis/ Pingpong": {
+        "keywords": [
+            ("table tennis", 11), ("ping pong", 11), ("pingpong", 11),
+            ("ping-pong", 11), ("table tennis club", 11), ("ittf", 7),
+        ],
+    },
+    "Tennis": {
+        "keywords": [
+            ("tennis", 7), ("tennis club", 8), ("tennis coach", 8), ("tennis lessons", 8),
+            ("forehand", 5), ("backhand", 5), ("serve and volley", 6), ("utr", 5),
+            ("atp", 3), ("wta", 3), ("usta", 4), ("ota", 3), ("padel", 6),
+            ("squash", 6), ("racquet", 5), ("racket", 5),
+        ],
+    },
     "Volleyball": {
         "keywords": [
             ("volleyball", 7), ("beach volleyball", 8), ("indoor volleyball", 7),
@@ -36,85 +166,20 @@ SPORT_CATEGORIES: Dict[str, Dict[str, Any]] = {
             ("volleyball drills", 6), ("volleyball league", 7), ("drop-in volleyball", 7),
         ],
     },
-    "Tennis & Pickleball": {
+    "Weightlifting": {
         "keywords": [
-            ("pickleball", 7), ("tennis", 7), ("padel", 6), ("squash", 5),
-            ("badminton", 5), ("racquet", 5), ("racket", 5), ("dink", 4),
-            ("kitchen line", 5), ("pickleball club", 7), ("tennis club", 7),
-            ("open play pickleball", 7), ("paddle", 3), ("forehand", 5),
-            ("backhand", 5), ("serve and volley", 6), ("utr", 4), ("dupr", 5),
-            ("atp", 3), ("wta", 3), ("usta", 4), ("ota", 3), ("rally", 3),
+            ("weightlifting", 8), ("powerlifting", 8), ("olympic lifting", 8),
+            ("strength training", 7), ("bodybuilding", 7), ("hypertrophy", 7),
+            ("calisthenics", 7), ("deadlift", 6), ("squat", 5), ("bench press", 6),
+            ("barbell", 6), ("gym", 4), ("workout", 4), ("fitness", 4),
+            ("strength coach", 7), ("personal trainer", 6),
         ],
     },
-    "Flag Football & Turf Sports": {
+    "Yoga/ Pilates": {
         "keywords": [
-            ("flag football", 7), ("touch football", 7), ("ultimate frisbee", 7),
-            ("ultimate club", 7), ("ultimate league", 7), ("disc sports", 6),
-            ("frisbee", 5), ("rugby", 6), ("touch rugby", 7), ("lacrosse", 6),
-            ("field hockey", 6), ("gridiron", 5), ("quarterback", 5), ("wide receiver", 5),
-            ("nfl flag", 6), ("7v7 football", 6), ("turf sports", 6),
-            ("combine", 3), ("40-yard", 5), ("route running", 5), ("scrum", 5),
-        ],
-    },
-    "Hockey & Ice Sports": {
-        "keywords": [
-            ("hockey", 6), ("ice hockey", 7), ("shinny", 7), ("beer league", 6),
-            ("ball hockey", 7), ("dek hockey", 7), ("roller hockey", 6), ("pond hockey", 7),
-            ("skating", 4), ("figure skating", 6), ("rink", 5), ("arena", 3),
-            ("puck", 5), ("slapshot", 6), ("hockey stick", 6), ("goalie", 4),
-            ("nhl", 3), ("pwhl", 5), ("ohl", 4), ("hockey training", 6),
-            ("power skating", 6), ("ice club", 5),
-        ],
-    },
-    "Running & Run Clubs": {
-        "keywords": [
-            ("run club", 7), ("run crew", 7), ("running club", 7), ("running", 5),
-            ("marathon", 6), ("half marathon", 6), ("half-marathon", 6), ("5k", 5),
-            ("10k", 5), ("trail running", 7), ("ultra", 4), ("ultramarathon", 6),
-            ("strava", 5), ("track workout", 6), ("tempo run", 6), ("long run", 5),
-            ("jogging", 5), ("runner", 5), ("runners", 5), ("roadrunners", 6),
-            ("crew run", 7), ("social run", 6), ("pacer", 4), ("jog", 4),
-            ("parkrun", 6), ("cross country", 5),
-        ],
-    },
-    "Baseball & Softball": {
-        "keywords": [
-            ("baseball", 6), ("softball", 7), ("slowpitch", 7), ("slo-pitch", 7),
-            ("fastpitch", 6), ("co-ed softball", 7), ("batting cage", 6),
-            ("batting", 4), ("pitching", 5), ("bullpen", 5), ("home run", 5),
-            ("infield", 5), ("outfield", 5), ("catcher", 4), ("mlb", 3),
-            ("blue jays", 4), ("hitting coach", 6), ("baseball training", 6),
-            ("diamond", 3), ("little league", 5),
-        ],
-    },
-    "Golf": {
-        "keywords": [
-            ("golf", 6), ("golfer", 6), ("golfing", 6), ("golf swing", 7),
-            ("golf simulator", 7), ("indoor golf", 7), ("driving range", 6),
-            ("putting", 5), ("short game", 6), ("chipping", 5), ("fairway", 5),
-            ("birdie", 4), ("par 3", 5), ("tee time", 6), ("scramble", 4),
-            ("pga", 4), ("lpga", 4), ("handicap", 4), ("trackman", 5), ("topgolf", 5),
-        ],
-    },
-    "Fitness & Cross-Training": {
-        "keywords": [
-            ("hyrox", 7), ("crossfit", 7), ("cross-training", 6), ("hybrid athlete", 6),
-            ("bootcamp", 6), ("calisthenics", 6), ("functional fitness", 6),
-            ("strength training", 6), ("conditioning", 5), ("kettlebell", 5),
-            ("weightlifting", 5), ("powerlifting", 5), ("olympic lifting", 6),
-            ("hiit", 5), ("outdoor workout", 6), ("fitness club", 5),
-            ("mobility", 4), ("pilates", 4), ("yoga", 4), ("athletic club", 5),
-            ("gym", 4), ("workout", 4), ("fitness", 5),
-        ],
-    },
-    "Combat & Martial Arts": {
-        "keywords": [
-            ("boxing", 6), ("kickboxing", 7), ("muay thai", 7), ("jiu jitsu", 7),
-            ("jiu-jitsu", 7), ("bjj", 7), ("mma", 6), ("martial arts", 7),
-            ("wrestling", 6), ("grappling", 6), ("sparring", 6), ("karate", 6),
-            ("taekwondo", 6), ("judo", 6), ("self-defense", 6), ("self defense", 6),
-            ("ufc", 4), ("heavy bag", 5), ("shadowboxing", 6), ("dojo", 6),
-            ("octagon", 4), ("submission", 4), ("nogi", 6), ("no-gi", 6),
+            ("yoga", 9), ("pilates", 9), ("reformer pilates", 9), ("reformer", 7),
+            ("hot yoga", 9), ("vinyasa", 8), ("ashtanga", 8), ("yoga studio", 9),
+            ("pilates studio", 9), ("mobility", 5), ("barre", 7), ("stretching", 5),
         ],
     },
     "Multi-Sport & Rec Leagues": {
@@ -126,11 +191,32 @@ SPORT_CATEGORIES: Dict[str, Dict[str, Any]] = {
             ("dodgeball", 6), ("kickball", 6), ("cornhole", 5), ("co-ed league", 6),
             ("pickup sports", 7), ("drop-in sports", 7), ("recreation", 4),
             ("athletics", 4), ("sports community", 6), ("all sports", 6),
+            ("ultimate frisbee", 7), ("ultimate club", 7), ("ultimate league", 7),
+            ("rugby", 6), ("lacrosse", 6),
         ],
     },
 }
 
 SPORT_SUB_NICHES: Dict[str, List[Tuple[str, List[str]]]] = {
+    "American Football": [
+        ("Flag & Touch Football Leagues", ["flag football", "touch football", "nfl flag", "league"]),
+        ("QB, WR & Route Running Drills", ["quarterback", "qb", "wide receiver", "route running", "drills", "coach"]),
+        ("7v7 & Combine Training", ["7v7", "combine", "40-yard", "speed", "agility", "camp"]),
+        ("Adult Rec & Pickup Football", ["pickup", "drop-in", "adult", "co-ed", "cfl", "gridiron"]),
+    ],
+    "Badminton": [
+        ("Badminton Clubs & Drop-In", ["club", "drop-in", "open play", "meetup", "community"]),
+        ("Badminton Coaching & Footwork", ["coach", "coaching", "drills", "footwork", "lesson", "clinic"]),
+        ("Social Doubles & Leagues", ["doubles", "singles", "league", "social", "co-ed", "group"]),
+        ("Tournaments & Competitive Play", ["tournament", "ladder", "competitive", "championship"]),
+    ],
+    "Baseball/Softball": [
+        ("Slowpitch & Co-Ed Softball", ["slowpitch", "slo-pitch", "softball", "co-ed", "beer league"]),
+        ("Baseball Training & Hitting", ["hitting", "swing", "batting", "training", "drills"]),
+        ("Pitching & Catching Drills", ["pitching", "pitcher", "bullpen", "catcher", "velocity"]),
+        ("Adult Rec & Amateur Leagues", ["adult league", "rec", "men's league", "amateur"]),
+        ("Batting Cages & Tournaments", ["cage", "tournament", "classic", "showcase"]),
+    ],
     "Basketball": [
         ("Pickup Runs & Streetball", ["pickup", "streetball", "open gym", "runs", "park", "outdoor court"]),
         ("Basketball Training & Skills", ["training", "skills", "drills", "shooting", "handles", "ball handling", "workout", "coach"]),
@@ -138,6 +224,64 @@ SPORT_SUB_NICHES: Dict[str, List[Tuple[str, List[str]]]] = {
         ("Youth & AAU / Rep Basketball", ["aau", "youth", "rep", "academy", "junior", "camp"]),
         ("University & Varsity Hoops", ["university", "college", "varsity", "ncaa", "oua", "usports", "campus"]),
         ("3x3 & Tournaments", ["3x3", "3 on 3", "tournament", "classic", "showcase"]),
+    ],
+    "Combat Sports (MMA, BJJ, Kickboxing/ Muay Thai)": [
+        ("Brazilian Jiu-Jitsu (BJJ) & Grappling", ["bjj", "jiu-jitsu", "jiu jitsu", "grappling", "nogi", "no-gi", "submission"]),
+        ("Boxing & Kickboxing", ["boxing", "kickboxing", "heavy bag", "shadowboxing", "sweet science"]),
+        ("Muay Thai & Striking", ["muay thai", "nak muay", "striking", "clinch"]),
+        ("MMA & Wrestling", ["mma", "ufc", "wrestling", "cage", "mixed martial"]),
+        ("Self-Defense & Sparring Clubs", ["self-defense", "self defense", "sparring", "karate", "judo", "taekwondo"]),
+    ],
+    "Cycling": [
+        ("Group Rides & Cycling Clubs", ["group ride", "cycling club", "bike club", "club", "social ride"]),
+        ("Road & Crit Racing", ["road cycling", "crit", "velodrome", "peloton", "zwift", "race"]),
+        ("Gravel & Bikepacking", ["gravel", "bikepacking", "endurance", "adventure"]),
+        ("Mountain Biking (MTB) & Trails", ["mountain biking", "mtb", "trail", "singletrack", "downhill"]),
+    ],
+    "Dancing": [
+        ("Salsa, Bachata & Partner Dance", ["salsa", "bachata", "ballroom", "social dance", "latin"]),
+        ("Hip-Hop, Breaking & Street Styles", ["hip hop", "hip-hop", "breakdancing", "breaking", "b-boy", "shuffle"]),
+        ("Dance Studios & Drop-In Classes", ["dance studio", "classes", "drop-in", "workshop", "beginner"]),
+        ("Choreography & Dance Crews", ["choreography", "choreographer", "dance crew", "contemporary", "afrobeats", "k-pop"]),
+    ],
+    "Golf": [
+        ("Golf Swing & Instruction", ["swing", "lesson", "instruction", "coach", "fix your slice", "drills"]),
+        ("Course Vlogs & Social Golf", ["vlog", "scramble", "course", "match", "9 holes", "18 holes"]),
+        ("Golf Simulators & Indoor Leagues", ["simulator", "indoor", "trackman", "sim", "winter league"]),
+        ("Scramble Tournaments & Outings", ["tournament", "outing", "charity", "scramble", "tour"]),
+        ("Short Game & Putting", ["putting", "chipping", "short game", "wedge", "bunker"]),
+    ],
+    "Hockey/Field Hockey": [
+        ("Shinny & Beer League Hockey", ["shinny", "beer league", "pickup", "adult hockey", "rec hockey"]),
+        ("Hockey Training & Skating", ["training", "power skating", "skills", "drills", "shooting", "coach"]),
+        ("Field Hockey", ["field hockey", "turf"]),
+        ("Ball & Dek Hockey", ["ball hockey", "dek", "street hockey", "floor hockey"]),
+        ("Figure Skating & Minor / Junior Hockey", ["figure skating", "skating club", "ice club", "minor hockey", "junior", "ohl", "aaa"]),
+    ],
+    "Hyrox/Crossfit": [
+        ("HYROX & Hybrid Athletics", ["hyrox", "hybrid", "sled push", "sled", "erg"]),
+        ("CrossFit & Functional Fitness", ["crossfit", "wod", "functional", "rx", "box"]),
+        ("Outdoor Bootcamps & Conditioning", ["bootcamp", "boot camp", "outdoor", "hiit", "conditioning"]),
+        ("Kettlebell & Metabolic Workouts", ["kettlebell", "cross-training", "circuit", "metcon"]),
+    ],
+    "Pickleball": [
+        ("Pickleball Clubs & Open Play", ["club", "open play", "drop-in", "courts", "indoor"]),
+        ("Coaching, Drills & Beginner Clinics", ["coach", "drills", "clinic", "lesson", "beginner", "dink"]),
+        ("DUPR Ladders & Social Mixers", ["dupr", "ladder", "social", "mixer", "round robin"]),
+        ("Tournaments & Leagues", ["tournament", "league", "championship", "competitive"]),
+    ],
+    "Rock Climbing/ Bouldering": [
+        ("Bouldering Gyms & Sessions", ["bouldering", "boulder", "v-grade", "indoor climbing"]),
+        ("Top-Rope & Lead Climbing", ["top rope", "lead climbing", "belay", "sport climbing"]),
+        ("Outdoor Crag & Climbing Meetups", ["crag", "outdoor", "meetup", "club", "community"]),
+        ("Climbing Coaching & Technique", ["coach", "technique", "training", "drills", "beginner"]),
+    ],
+    "Running/ Track and Field": [
+        ("Social Run Clubs & Crew Runs", ["run club", "run crew", "crew run", "social", "coffee", "meetup", "community"]),
+        ("Marathon & Half-Marathon Training", ["marathon", "half marathon", "half-marathon", "boston", "26.2", "13.1"]),
+        ("Track and Field & Sprinting", ["track and field", "track & field", "sprint", "hurdles", "long jump", "high jump", "400m", "800m", "intervals", "track"]),
+        ("Trail Running & Ultras", ["trail", "ultra", "ultramarathon", "mountain"]),
+        ("5K / 10K & Beginner Running", ["5k", "10k", "beginner", "couch to", "jog"]),
     ],
     "Soccer": [
         ("Pickup Soccer & Drop-In", ["pickup", "drop-in", "drop in", "casual", "open play"]),
@@ -147,6 +291,24 @@ SPORT_SUB_NICHES: Dict[str, List[Tuple[str, List[str]]]] = {
         ("Youth & Academy Soccer", ["youth", "academy", "u12", "u14", "u16", "junior"]),
         ("Tournaments & 7v7 / 5v5", ["7v7", "5v5", "6v6", "tournament", "cup"]),
     ],
+    "Swimming": [
+        ("Swim Clubs & Masters Swimming", ["swim club", "masters", "club", "team"]),
+        ("Open Water & Triathlon Swim", ["open water", "triathlon", "lake", "endurance"]),
+        ("Swim Coaching & Stroke Technique", ["swim coach", "freestyle", "technique", "drills", "lesson", "clinic"]),
+        ("Lap Swimming & Pool Workouts", ["lap", "pool workout", "indoor pool", "fitness swim"]),
+    ],
+    "Table Tennis/ Pingpong": [
+        ("Table Tennis Clubs & Open Play", ["club", "open play", "drop-in", "tables", "centre", "center"]),
+        ("Coaching, Drills & Spin Technique", ["coach", "drills", "serve", "spin", "forehand", "lesson"]),
+        ("Social Ping Pong & Leagues", ["ping pong", "pingpong", "ping-pong", "league", "social"]),
+        ("Tournaments & Ratings", ["tournament", "ittf", "rating", "championship"]),
+    ],
+    "Tennis": [
+        ("Tennis Coaching & Match Play", ["coach", "forehand", "backhand", "serve", "lesson", "clinic"]),
+        ("Tennis Clubs & Social Rallies", ["tennis club", "social", "rally", "mixer", "ladder", "utr"]),
+        ("Padel & Squash", ["padel", "squash", "racquet", "racket"]),
+        ("Junior & Adult Clinics", ["junior", "camp", "beginner", "clinic", "adult"]),
+    ],
     "Volleyball": [
         ("Beach Volleyball", ["beach", "sand", "outdoor"]),
         ("Indoor Court & Drop-In", ["indoor", "drop-in", "drop in", "pickup", "open gym"]),
@@ -154,65 +316,22 @@ SPORT_SUB_NICHES: Dict[str, List[Tuple[str, List[str]]]] = {
         ("Volleyball Coaching & Drills", ["coaching", "coach", "drills", "training", "skills", "clinic"]),
         ("Grass & Reverse Co-Ed Tournaments", ["grass", "reverse", "tournament", "classic"]),
     ],
-    "Tennis & Pickleball": [
-        ("Pickleball Clubs & Open Play", ["pickleball", "dink", "dupr", "open play", "paddle"]),
-        ("Tennis Coaching & Match Play", ["tennis", "utr", "forehand", "backhand", "serve", "coach"]),
-        ("Social Rallies & Ladders", ["ladder", "social", "mixers", "round robin", "rally"]),
-        ("Padel & Racquet Sports", ["padel", "squash", "badminton", "racquet", "racket"]),
-        ("Junior & Adult Clinics", ["clinic", "lesson", "camp", "junior", "beginner"]),
+    "Weightlifting": [
+        ("Powerlifting & Olympic Lifting", ["powerlifting", "olympic lifting", "deadlift", "squat", "bench press", "barbell"]),
+        ("Bodybuilding & Hypertrophy", ["bodybuilding", "hypertrophy", "physique", "muscle", "split"]),
+        ("Calisthenics & Bodyweight", ["calisthenics", "bodyweight", "street workout", "park"]),
+        ("Personal Training & Strength Coaching", ["personal trainer", "strength coach", "strength training", "program", "gym"]),
     ],
-    "Flag Football & Turf Sports": [
-        ("Flag Football Leagues & Pickup", ["flag football", "touch football", "7v7", "quarterback", "receiver"]),
-        ("Ultimate Frisbee", ["ultimate", "frisbee", "disc"]),
-        ("Rugby & Touch Rugby", ["rugby", "touch rugby", "scrum", "sevens"]),
-        ("Lacrosse & Field Hockey", ["lacrosse", "field hockey"]),
-        ("Turf Conditioning & Speed", ["speed", "agility", "combine", "conditioning", "turf"]),
-    ],
-    "Hockey & Ice Sports": [
-        ("Shinny & Beer League Hockey", ["shinny", "beer league", "pickup", "adult hockey", "rec hockey"]),
-        ("Hockey Training & Skating", ["training", "power skating", "skills", "drills", "shooting", "coach"]),
-        ("Ball & Dek Hockey", ["ball hockey", "dek", "street hockey", "floor hockey"]),
-        ("Figure Skating & Ice Clubs", ["figure skating", "skating club", "ice club"]),
-        ("Minor & Junior Hockey", ["minor hockey", "junior", "ohl", "aaa", "academy"]),
-    ],
-    "Running & Run Clubs": [
-        ("Social Run Clubs & Crew Runs", ["run club", "run crew", "crew run", "social", "coffee", "meetup", "community"]),
-        ("Marathon & Half-Marathon Training", ["marathon", "half marathon", "half-marathon", "boston", "26.2", "13.1"]),
-        ("Trail Running & Ultras", ["trail", "ultra", "ultramarathon", "mountain"]),
-        ("Track Workouts & Speed", ["track", "speed", "tempo", "intervals", "400m"]),
-        ("5K / 10K & Beginner Running", ["5k", "10k", "beginner", "couch to", "jog"]),
-    ],
-    "Baseball & Softball": [
-        ("Slowpitch & Co-Ed Softball", ["slowpitch", "slo-pitch", "softball", "co-ed", "beer league"]),
-        ("Baseball Training & Hitting", ["hitting", "swing", "batting", "training", "drills"]),
-        ("Pitching & Catching Drills", ["pitching", "pitcher", "bullpen", "catcher", "velocity"]),
-        ("Adult Rec & Amateur Leagues", ["adult league", "rec", "men's league", "amateur"]),
-        ("Batting Cages & Tournaments", ["cage", "tournament", "classic", "showcase"]),
-    ],
-    "Golf": [
-        ("Golf Swing & Instruction", ["swing", "lesson", "instruction", "coach", "fix your slice", "drills"]),
-        ("Course Vlogs & Social Golf", ["vlog", "scramble", "course", "match", "9 holes", "18 holes"]),
-        ("Golf Simulators & Indoor Leagues", ["simulator", "indoor", "trackman", "sim", "winter league"]),
-        ("Scramble Tournaments & Outings", ["tournament", "outing", "charity", "scramble", "tour"]),
-        ("Short Game & Putting", ["putting", "chipping", "short game", "wedge", "bunker"]),
-    ],
-    "Fitness & Cross-Training": [
-        ("HYROX & Hybrid Athletics", ["hyrox", "hybrid", "sled", "erg"]),
-        ("CrossFit & Functional Fitness", ["crossfit", "wod", "functional", "rx", "box"]),
-        ("Outdoor Bootcamps & Calisthenics", ["bootcamp", "outdoor", "calisthenics", "park", "bodyweight"]),
-        ("Strength & Athletic Conditioning", ["strength", "conditioning", "weightlifting", "powerlifting", "kettlebell"]),
-        ("Mobility, Yoga & Recovery", ["mobility", "yoga", "pilates", "recovery", "sauna", "cold plunge"]),
-    ],
-    "Combat & Martial Arts": [
-        ("Brazilian Jiu-Jitsu (BJJ) & Grappling", ["bjj", "jiu-jitsu", "jiu jitsu", "grappling", "nogi", "no-gi", "submission"]),
-        ("Boxing & Kickboxing", ["boxing", "kickboxing", "heavy bag", "shadowboxing", "sweet science"]),
-        ("Muay Thai & Striking", ["muay thai", "nak muay", "striking", "clinch"]),
-        ("MMA & Wrestling", ["mma", "ufc", "wrestling", "cage", "mixed martial"]),
-        ("Self-Defense & Sparring Clubs", ["self-defense", "self defense", "sparring", "karate", "judo", "taekwondo"]),
+    "Yoga/ Pilates": [
+        ("Reformer & Mat Pilates", ["pilates", "reformer", "barre", "core"]),
+        ("Hot Yoga, Vinyasa & Ashtanga", ["hot yoga", "vinyasa", "ashtanga", "flow", "hatha"]),
+        ("Yoga & Pilates Studios", ["studio", "classes", "community", "membership"]),
+        ("Mobility, Recovery & Stretching", ["mobility", "stretching", "recovery", "flexibility"]),
     ],
     "Multi-Sport & Rec Leagues": [
         ("Adult Social & Co-Ed Rec Leagues", ["social", "co-ed", "coed", "rec league", "adult sports"]),
         ("Pickup & Drop-In Sports Communities", ["pickup", "drop-in", "drop in", "meetup", "community"]),
+        ("Ultimate Frisbee, Rugby & Lacrosse", ["ultimate", "frisbee", "rugby", "lacrosse"]),
         ("University Intramurals & Campus Rec", ["university", "intramural", "intramurals", "campus", "college", "student"]),
         ("Community Sports Hubs & Facilities", ["facility", "complex", "sports centre", "sports center", "club", "athletics"]),
         ("Dodgeball, Kickball & Social Games", ["dodgeball", "kickball", "cornhole", "spikeball", "trivia"]),
@@ -236,7 +355,7 @@ def score_sport_categories(
     combined_lower: str,
     default_sport: Optional[str] = None,
 ) -> Tuple[str, List[str], List[Tuple[str, int]]]:
-    """Score title & bio text across the 12 Sport Categories."""
+    """Score title & bio text across the 21 Sport Categories."""
     scores: List[Tuple[str, int]] = []
     for sport_name, meta in SPORT_CATEGORIES.items():
         sc = 0
@@ -314,7 +433,9 @@ def detect_sport_sub_niche(primary_sport: str, title_text: str, combined_lower: 
 _ORG_STRONG_RE = re.compile(
     r"\b(rec leagues?|sports? leagues?|softball leagues?|soccer leagues?|basketball leagues?|"
     r"volleyball leagues?|beer leagues?|sport\s*(?:&|and)\s*social|athletic club|public racket club|"
-    r"tennis club|pickleball club|run club|running club|run crew|roadrunners|association|federation|"
+    r"tennis club|pickleball club|badminton club|table tennis club|swim club|cycling club|bike club|"
+    r"climbing gym|bouldering gym|dance studio|yoga studio|pilates studio|"
+    r"run club|running club|run crew|roadrunners|association|federation|"
     r"sportsplex|complex|training center|training centre|academy|dojo|boxing club|fitness club|"
     r"crossfit|athletics|intramurals?|campus rec(?:reation)?|recreation department|"
     r"jcc|ymca|ywca|community cent(?:re|er)|recreation cent(?:re|er)|"
@@ -390,11 +511,11 @@ def classify_partner_type(partner: Dict[str, Any]) -> Tuple[str, str]:
                 role = "University Network"
             elif re.search(r"\b(tournament|tournaments|classic|showcase|series|marathon|open championship)\b", low_t):
                 role = "Tournament Operator"
-            elif re.search(r"\b(gym|dojo|academy|studio|fitness|crossfit|training cent|simulator|facilities|facility|athletic club|bjj|boxing|muay thai|mma)\b", low_t):
+            elif re.search(r"\b(gym|dojo|academy|studio|fitness|crossfit|training cent|simulator|facilities|facility|athletic club|bjj|boxing|muay thai|mma|climbing|bouldering|yoga|pilates|dance)\b", low_t):
                 role = "Gym / Training Facility"
             elif re.search(r"\b(league|leagues|sport\s*(?:&|and)\s*social|beer league|slo-?pitch)\b", low_t):
                 role = "Rec League"
-            elif re.search(r"\b(club|crew|roadrunners|runners|racket club)\b", low_t):
+            elif re.search(r"\b(club|crew|roadrunners|runners|racket club|cycling|bike|swim)\b", low_t):
                 role = "Sports Club / Run Club"
             else:
                 role = "Sports Organization"
@@ -488,7 +609,7 @@ def classify_partner_type(partner: Dict[str, Any]) -> Tuple[str, str]:
             role = "University Network"
         elif re.search(r"\b(tournament|tournaments|classic|showcase|series|cup|open championship)\b", low):
             role = "Tournament Operator"
-        elif re.search(r"\b(gym|dojo|academy|studio|fitness|crossfit|training cent|simulator|facilities|facility|athletic club|bjj|boxing|muay thai|jcc|ymca|ywca|community cent|recreation cent)\b", low):
+        elif re.search(r"\b(gym|dojo|academy|studio|fitness|crossfit|training cent|simulator|facilities|facility|athletic club|bjj|boxing|muay thai|climbing|bouldering|yoga|pilates|dance|jcc|ymca|ywca|community cent|recreation cent)\b", low):
             role = "Gym / Training Facility"
         elif re.search(r"\b(league|leagues|sport\s*(?:&|and)\s*social|beer league|slo-?pitch)\b", low):
             role = "Rec League"
@@ -910,7 +1031,7 @@ def compute_audience_tier(count: int) -> str:
 def classify_partner(partner: Dict[str, Any]) -> Dict[str, Any]:
     """
     Classify a discovered sports creator, pickup organizer, or local sports organization:
-      - primary_sport (1 of 12 Sport Categories) + sub_niche + secondary_sports
+      - primary_sport (1 of 21 Sport Categories) + sub_niche + secondary_sports
       - partner_type ('pro_candidate' or 'sports_org') + partner_role
       - audience_tier ('nano' .. 'mega')
       - US/Canada-only (city, province_state, country)
