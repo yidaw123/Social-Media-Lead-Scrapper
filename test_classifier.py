@@ -230,6 +230,108 @@ class PartnerTypeTests(unittest.TestCase):
         })
         self.assertEqual(w_hoops, ("sports_org", "Sports Club / Run Club"))
 
+    def test_facilities_governing_bodies_vs_solo_creators(self):
+        org_cases = [
+            (
+                {
+                    "name": "Speed Training - where sports meet science",
+                    "handle": "@speedtraininglab",
+                    "bio": "Speed Training Lab + High Performance Centre (TM) helps athletes, coaches and parents of all sports to improve.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Gym / Training Facility"),
+            ),
+            (
+                {
+                    "name": "Hockey Canada",
+                    "handle": "@HockeyCanada",
+                    "bio": "Subscribe to the Hockey Canada YouTube channel for highlights, feature stories, skills and drills videos and more.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Sports Organization"),
+            ),
+            (
+                {
+                    "name": "hockeymanitoba",
+                    "handle": "@hockeymanitoba",
+                    "bio": "Provincial governing body of hockey in Manitoba. Member of Sport Manitoba and Hockey Canada.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Sports Organization"),
+            ),
+            (
+                {
+                    "name": "The Badminton & Racquet Club of Toronto",
+                    "handle": "@thebandrc",
+                    "bio": "The Youtube channel of the Badminton and Racquet Club of Toronto.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Sports Club / Run Club"),
+            ),
+            (
+                {
+                    "name": "Roundball BC",
+                    "handle": "@roundballbc",
+                    "bio": "The Roundball BC channel showcases video content from our leagues and city-wide programs.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Rec League"),
+            ),
+            (
+                {
+                    "name": "Canada Salsa & Bachata Congress",
+                    "handle": "@canadasalsacongress",
+                    "bio": "The Canadian Salsa Event of the Year! The longest running event in Canada & one of the largest.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Tournament Operator"),
+            ),
+            (
+                {
+                    "name": "Baseball Factory",
+                    "handle": "@baseballfactory",
+                    "bio": "Welcome to Baseball Factory's YouTube Page! Baseball Factory's vision is to guide both players and parents.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Gym / Training Facility"),
+            ),
+            (
+                {
+                    "name": "THINCPRO Basketball",
+                    "handle": "@thincprobasketball",
+                    "bio": "Basketball insider secrets from REAL Players and Trainers. Our mission? Provide the world's best basketball training.",
+                    "primary_platform": "youtube",
+                },
+                ("sports_org", "Sports Organization"),
+            ),
+        ]
+        for partner, expected in org_cases:
+            self.assertEqual(classify_partner_type(partner), expected, msg=f"Failed org case: {partner['name']}")
+
+        # True individual creators remain pro_candidate
+        for partner in [
+            {
+                "name": "Blue Bird Basketball",
+                "handle": "@bluebirdbasketball",
+                "bio": "What's up! I'm Chase Gould (Gaulin), aka BLUE BIRD, and welcome to Blue Bird Basketball!",
+                "primary_platform": "youtube",
+            },
+            {
+                "name": "Tony Jeffries",
+                "handle": "@tonyjeffries",
+                "bio": "Olympic Bronze medalist boxer from the 2008 Olympic games. I created this channel to help educate, inform, and inspire.",
+                "primary_platform": "youtube",
+            },
+            {
+                "name": "Prolific Soccer",
+                "handle": "@ProlificSoccer",
+                "bio": "If we haven't met, my name is Symon. I help serious footballers learn how to train.",
+                "primary_platform": "youtube",
+            },
+        ]:
+            res = classify_partner_type(partner)
+            self.assertEqual(res[0], "pro_candidate", msg=f"Should remain pro_candidate: {partner['name']} (got {res})")
+
 
 class GeoAndTierTests(unittest.TestCase):
     def test_audience_tiers(self):

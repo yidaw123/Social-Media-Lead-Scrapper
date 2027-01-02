@@ -434,13 +434,40 @@ _ORG_STRONG_RE = re.compile(
     r"\b(rec leagues?|sports? leagues?|softball leagues?|soccer leagues?|basketball leagues?|"
     r"volleyball leagues?|beer leagues?|sport\s*(?:&|and)\s*social|athletic club|public racket club|"
     r"tennis club|pickleball club|badminton club|table tennis club|swim club|cycling club|bike club|"
-    r"climbing gym|bouldering gym|dance studio|yoga studio|pilates studio|"
+    r"racquet club|racket club|climbing gym|bouldering gym|dance studio|yoga studio|pilates studio|"
     r"run club|running club|run crew|roadrunners|association|federation|"
-    r"sportsplex|complex|training center|training centre|academy|dojo|boxing club|fitness club|"
-    r"crossfit|athletics|intramurals?|campus rec(?:reation)?|recreation department|"
-    r"jcc|ymca|ywca|community cent(?:re|er)|recreation cent(?:re|er)|"
-    r"tournament\s*(?:operator|series|organizer)|tournaments|race series|running series|"
+    r"sportsplex|complex|high\s+performance\s+cent(?:re|er)|performance\s+cent(?:re|er)|"
+    r"sports?\s+cent(?:re|er)|athletic\s+cent(?:re|er)|training\s+cent(?:re|er)|"
+    r"speed\s+training\s+lab|training\s+lab|facility|facilities|institute|clinic|studio|lounge|factory|"
+    r"academy|dojo|boxing club|fitness club|crossfit|athletics|intramurals?|campus rec(?:reation)?|"
+    r"recreation department|jcc|ymca|ywca|community cent(?:re|er)|recreation cent(?:re|er)|"
+    r"governing\s+body|provincial|national\s+body|hockey\s+canada|baseball\s+canada|"
+    r"soccer\s+canada|basketball\s+canada|sport\s+manitoba|congress|invitational|foundation|company|"
+    r"adult\s+programs?|city-wide\s+programs?|our\s+leagues?|our\s+programs?|our\s+facility|"
+    r"our\s+cent(?:re|er)|our\s+studio|our\s+gym|our\s+club|our\s+coaches|our\s+team|our\s+mission|"
+    r"founded\s+in\s+\d{4}|tournament\s*(?:operator|series|organizer)|tournaments|race series|running series|"
     r"operations|organization|council|non-?profit|inc\.|ltd\.|llc)\b",
+    re.IGNORECASE,
+)
+
+_ORG_HIGH_CONF_RE = re.compile(
+    r"(?:™|\(tm\)|®|\b(?:governing\s+body|high\s+performance\s+cent(?:re|er)|"
+    r"performance\s+cent(?:re|er)|racquet\s+club|racket\s+club|provincial)\b)",
+    re.IGNORECASE,
+)
+
+_ORG_BRAND_VOICE_RE = re.compile(
+    r"(?:™|\(tm\)|®|\bwe\s+(?:are|offer|provide|help|create|build)\b|\bhelps\s+athletes\b|"
+    r"\bour\s+(?:mission|vision|team|coaches|facility|studio|leagues?|programs?)\b|"
+    r"\bfounded\s+in\s+\d{4}\b|\bgoverning\s+body\b)",
+    re.IGNORECASE,
+)
+
+_FIRST_PERSON_SINGULAR_RE = re.compile(
+    r"(?:\bi\s+am\b|\bi['’]m\b|\bmy\s+name\s+is\b|\bi\s+created\b|\bi\s+started\b|"
+    r"\bmy\s+channel\b|\bfollow\s+my\b|\bjoin\s+me\b|\bmy\s+journey\b|"
+    r"\bdocument(?:ing)?\s+(?:my|that)\s+journey\b|\bwelcome\s+to\s+my\b|\bi\s+help\b|"
+    r"\bpersonal\s+trainer\b|\b28-year-old\s+creator\b)",
     re.IGNORECASE,
 )
 
@@ -458,7 +485,7 @@ _INDIVIDUAL_PICKUP_HOST_CUE_RE = re.compile(
 )
 
 _PRO_STRONG_RE = re.compile(
-    r"\b(creator|youtuber|youtube channel|tiktoker|vlog|vlogs|influencer|athlete|"
+    r"\b(creator|youtuber|tiktoker|vlog|vlogs|influencer|athlete|"
     r"coach|trainer|instructor|skills trainer|pickup organizer|drop-in host|open gym host|"
     r"game host|captain|varsity athlete|student[- ]athlete|d1|d2|ncaa|oua|u sports|"
     r"my channel|i coach|i train|i play|i host|daily drills|tutorials|tips & drills)\b",
@@ -531,8 +558,14 @@ def classify_partner_type(partner: Dict[str, Any]) -> Tuple[str, str]:
 
     org_hits = len(_ORG_STRONG_RE.findall(text))
     pro_hits = len(_PRO_STRONG_RE.findall(text))
-    org_score += org_hits * 3
+    has_first_person = bool(_FIRST_PERSON_SINGULAR_RE.search(bio))
+    org_score += org_hits * 4
     pro_score += pro_hits * 3
+
+    if _ORG_HIGH_CONF_RE.search(text):
+        org_score += 5
+    if _ORG_BRAND_VOICE_RE.search(text) and not has_first_person:
+        org_score += 4
 
     if "/company/" in linkedin or "/school/" in linkedin:
         org_score += 4
@@ -548,9 +581,9 @@ def classify_partner_type(partner: Dict[str, Any]) -> Tuple[str, str]:
         re.IGNORECASE,
     )
     if is_solo_persona:
-        pro_score += 7
+        pro_score += 10
 
-    if primary_platform in ("youtube", "instagram", "tiktok"):
+    if primary_platform in ("youtube", "instagram", "tiktok") and org_hits == 0:
         pro_score += 2
     elif primary_platform == "meetup":
         # Meetup groups only classify as individual Pickup Organizers when an explicit solo host cue is present
@@ -577,7 +610,7 @@ def classify_partner_type(partner: Dict[str, Any]) -> Tuple[str, str]:
         org_score += 4
 
     if not is_solo_persona and re.search(
-        r"\b(club|league|academy|gym|studio|association|federation|athletics|network|tournaments?|series|marathon|combine)\b",
+        r"\b(club|league|academy|gym|studio|association|federation|athletics|network|tournaments?|series|marathon|combine|congress|invitational|factory|lab|cent(?:re|er)|institute)\b",
         name,
         re.IGNORECASE,
     ):
@@ -587,12 +620,7 @@ def classify_partner_type(partner: Dict[str, Any]) -> Tuple[str, str]:
         pro_score += 2
 
     # First-person singular strongly indicates an individual creator / coach / pickup organizer
-    if re.search(
-        r"(?:\bi\s+am\b|\bi['’]m\b|\bmy\s+name\s+is\b|\bmy\s+channel\b|\bfollow\s+my\b|"
-        r"\bjoin\s+me\b|\bdocument\s+that\s+journey\b|\b28-year-old\s+creator\b|\bpersonal\s+trainer\b)",
-        bio,
-        re.IGNORECASE,
-    ):
+    if has_first_person:
         pro_score += 6
 
     if org_score > pro_score:
@@ -605,11 +633,13 @@ def classify_partner_type(partner: Dict[str, Any]) -> Tuple[str, str]:
     if partner_type == "sports_org":
         if seed_role and seed_type == "sports_org":
             role = seed_role
+        elif re.search(r"\b(governing\s+body|provincial|national\s+body|hockey\s+canada|baseball\s+canada|soccer\s+canada|basketball\s+canada|association|federation)\b", low):
+            role = "Sports Organization"
         elif re.search(r"\b(university|college|campus rec|intramural|varsity|uoft|tmu|yorku|uwaterloo)\b", low):
             role = "University Network"
-        elif re.search(r"\b(tournament|tournaments|classic|showcase|series|cup|open championship)\b", low):
+        elif re.search(r"\b(tournament|tournaments|classic|showcase|series|cup|open championship|congress|invitational)\b", low):
             role = "Tournament Operator"
-        elif re.search(r"\b(gym|dojo|academy|studio|fitness|crossfit|training cent|simulator|facilities|facility|athletic club|bjj|boxing|muay thai|climbing|bouldering|yoga|pilates|dance|jcc|ymca|ywca|community cent|recreation cent)\b", low):
+        elif re.search(r"\b(gym|dojo|academy|studio|fitness|crossfit|training cent|performance cent(?:re|er)|training lab|lab|clinic|institute|factory|simulator|facilities|facility|athletic club|bjj|boxing|muay thai|climbing|bouldering|yoga|pilates|dance|jcc|ymca|ywca|community cent|recreation cent)\b", low):
             role = "Gym / Training Facility"
         elif re.search(r"\b(league|leagues|sport\s*(?:&|and)\s*social|beer league|slo-?pitch)\b", low):
             role = "Rec League"
