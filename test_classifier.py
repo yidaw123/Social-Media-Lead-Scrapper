@@ -583,6 +583,102 @@ class EmailAndLinksTests(unittest.TestCase):
         self.assertEqual(ig_prof["name"], "TORONTO HOOPSTARS")
         self.assertIn("Elite Basketball Skills Training", ig_prof["bio"])
 
+    def test_non_na_leads_legal_urls_and_brompton_sanitization(self):
+        # Reject legal/privacy URLs, non-NA TLDs, and blocked corporate handles
+        links = _classify_partner_links([
+            "https://www.brompton.com/legal/privacy-policy",
+            "https://proswimwear.co.uk",
+            "https://cvf.cz",
+            "https://www.instagram.com/bromptonbicycle",
+            "https://www.linkedin.com/company/brompton-bicycle",
+            "https://pureswe.at/database",
+        ])
+        self.assertEqual(links["website"], "https://pureswe.at/database")
+        self.assertEqual(links["instagram_url"], "")
+        self.assertEqual(links["linkedin_url"], "")
+
+        # Reject non-NA TLD outreach emails
+        bad_emails = (
+            "support@brompton.co.uk info@proswimwear.co.uk "
+            "maggie@theflockagency.co.uk shkola_boksa_raab@mail.ru "
+            "hello@torontohoops.ca"
+        )
+        self.assertEqual(_extract_clean_emails(bad_emails), ["hello@torontohoops.ca"])
+
+        # Brompton Toronto Meetup strips UK corporate links/email & resets inflated IG followers to 292
+        brompton = {
+            "partner_id": "mu_brompton-toronto",
+            "name": "Brompton Toronto",
+            "handle": "meetup/brompton-toronto",
+            "primary_platform": "meetup",
+            "country": "Canada",
+            "province_state": "Ontario",
+            "city": "Toronto",
+            "primary_sport": "Cycling",
+            "bio": "We promote good times and community through cycling activities in Toronto.",
+            "business_email": "support@brompton.co.uk",
+            "website": "https://www.brompton.com/legal/privacy-policy",
+            "instagram_url": "https://www.instagram.com/bromptonbicycle",
+            "facebook_url": "https://www.facebook.com/BromptonBicycle",
+            "x_url": "https://twitter.com/BromptonBicycle",
+            "linkedin_url": "https://www.linkedin.com/company/brompton-bicycle",
+            "meetup_url": "https://www.meetup.com/brompton-toronto",
+            "instagram_followers": 191000,
+            "meetup_members": 292,
+            "audience_count": 191292,
+        }
+        cleaned = sanitize_stored_partner_row(brompton)
+        self.assertIsNotNone(cleaned)
+        self.assertEqual(cleaned["business_email"], "")
+        self.assertEqual(cleaned["website"], "")
+        self.assertEqual(cleaned["instagram_url"], "")
+        self.assertEqual(cleaned["facebook_url"], "")
+        self.assertEqual(cleaned["x_url"], "")
+        self.assertEqual(cleaned["linkedin_url"], "")
+        self.assertEqual(cleaned["instagram_followers"], 0)
+        self.assertEqual(cleaned["audience_count"], 292)
+
+        # Prune international / non-NA TLD and bio rows
+        for row in [
+            {"partner_id": "yt__proswimwear", "name": "ProSwimwear", "handle": "@proswimwear", "primary_platform": "youtube", "country": "", "business_email": "info@proswimwear.co.uk", "website": "https://proswimwear.co.uk", "bio": "Swimwear store"},
+            {"partner_id": "yt__maggi_eklein", "name": "Maggie Klein", "handle": "@maggi_eklein", "primary_platform": "youtube", "country": "", "business_email": "maggie@theflockagency.co.uk", "bio": "Running channel"},
+            {"partner_id": "yt__shkolaboksaraab", "name": "Raab Boxing Academy", "handle": "@shkolaboksaraab", "primary_platform": "youtube", "country": "United States", "business_email": "shkola_boksa_raab@mail.ru", "bio": "Boxing"},
+            {"partner_id": "yt__InternationalVolleyballAcademy", "name": "International Volleyball Academy", "handle": "@iva", "primary_platform": "youtube", "country": "United States", "website": "https://cvf.cz", "bio": "Volleyball"},
+            {"partner_id": "yt__movewithissy", "name": "MOVE WITH ISSY PILATES", "handle": "@movewithissy", "primary_platform": "youtube", "country": "", "bio": "Certified APPI Pilates Instructor based in Melbourne"},
+            {"partner_id": "yt__jawsgolf", "name": "JAWS GOLF", "handle": "@jawsgolf", "primary_platform": "youtube", "country": "", "bio": "Australian golf channel/golf core lord"},
+            {"partner_id": "yt__canterburysoftballtv646", "name": "Canterbury Softball TV", "handle": "@canterbury", "primary_platform": "youtube", "country": "", "bio": "Christchurch, New Zealand softball"},
+            {"partner_id": "yt__the_cali_trainer", "name": "Matt Noël | Bondi Calisthenics Coach", "handle": "@the_cali_trainer", "primary_platform": "youtube", "country": "", "bio": "Calisthenics workouts"},
+            {"partner_id": "yt__PPAxMLPasia", "name": "PPA x MLP Asia", "handle": "@PPAxMLPasia", "primary_platform": "youtube", "country": "", "bio": "The premier series of pro pickleball events in Asia."},
+            {"partner_id": "yt__AsiaFlagInvitational", "name": "Asia Flag Invitational", "handle": "@AsiaFlagInvitational", "primary_platform": "youtube", "country": "", "bio": "Official YouTube channel of the Asia Flag Football Invitational 2026!"},
+        ]:
+            self.assertIsNone(sanitize_stored_partner_row(row), msg=f"Should prune {row['name']}")
+
+        # City false-prefix guards & US/CA cues
+        self.assertEqual(
+            extract_partner_location("Beast Mode Soccer", "Locations Los Angeles, CA", "United States"),
+            ("Los Angeles", "California", "United States"),
+        )
+        self.assertEqual(
+            extract_partner_location("Atlantis Fitness and Pilates", "Broadway San Diego, CA", "United States"),
+            ("San Diego", "California", "United States"),
+        )
+        self.assertEqual(
+            extract_partner_location("Salsa In The 6ix", "", ""),
+            ("Toronto", "Ontario", "Canada"),
+        )
+        self.assertEqual(
+            extract_partner_location("NYC Hoop Progress", "Former D1 rugby player to NYC streetball staple", ""),
+            ("New York", "New York", "United States"),
+        )
+        self.assertEqual(
+            extract_partner_location("Mac Boucher Golf", "🇨🇦 #teamtaylormade 🍁", ""),
+            ("", "", "Canada"),
+        )
+        self.assertEqual(
+            extract_partner_location("Who's Next Flag Football", "NJ Flag Football Tournaments & Leagues", ""),
+            ("", "New Jersey", "United States"),
+        )
+
 
 class DatabaseAndCsvTests(unittest.TestCase):
     def setUp(self):

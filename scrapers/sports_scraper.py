@@ -473,6 +473,62 @@ def _is_franchise_or_media_entity(*parts: Any) -> bool:
     return any(dom in low for dom in _FRANCHISE_OR_MEDIA_DOMAINS)
 
 
+_LEGAL_OR_POLICY_URL_RE = re.compile(
+    r"/(?:legal|privacy|privacy-policy|terms|terms-of-service|terms-of-use|cookie|cookies|disclaimer|gdpr|refund|shipping|unsubscribe)(?:/|$)",
+    re.IGNORECASE,
+)
+
+# Intentionally excludes '.at' so US domain hacks like pureswe.at are not falsely rejected
+_NON_NA_TLDS = (
+    ".co.uk", ".org.uk", ".ac.uk", ".uk", ".com.au", ".org.au", ".au",
+    ".co.nz", ".nz", ".ie", ".ru", ".su", ".de", ".fr", ".es", ".it",
+    ".nl", ".be", ".ch", ".se", ".no", ".dk", ".fi", ".pl", ".pt", ".cz",
+    ".in", ".co.in", ".jp", ".co.jp", ".kr", ".co.kr", ".cn", ".hk",
+    ".sg", ".com.sg", ".my", ".ph", ".za", ".co.za", ".br", ".com.br",
+    ".mx", ".ar", ".cl", ".ae", ".eu", ".tr", ".il", ".th",
+)
+
+_NON_NA_BIO_LOCATION_RE = re.compile(
+    r"(?:\b(?:united kingdom|england|scotland|wales|london,?\s*uk|australia|australian|"
+    r"melbourne|sydney|brisbane|bondi|new zealand|auckland|christchurch|wellington|"
+    r"ireland|dublin|germany|berlin|singapore|hong kong|dubai|india|mumbai|delhi|bangalore|"
+    r"south africa|cape town|johannesburg|events in asia|asia flag|mlp asia|"
+    r"world dodgeball federation|gbp)\b|£\d|\+44\b|\+61\b|\+64\b)",
+    re.IGNORECASE,
+)
+
+_NA_RESIDENCE_CUE_RE = re.compile(
+    r"\b(canada|canadian|toronto|ontario|vancouver|montreal|calgary|ottawa|"
+    r"united states|usa|nyc|los angeles|living in l\.?a\.?|chicago|austin|miami|"
+    r"seattle|new jersey|california|texas|florida)\b",
+    re.IGNORECASE,
+)
+
+
+def _has_non_na_tld(text_or_url: str) -> bool:
+    """Return True if an email address, comma-separated email list, or URL uses a non-US/CA ccTLD."""
+    s = (text_or_url or "").strip().lower()
+    if not s:
+        return False
+    for part in s.split(","):
+        tok = part.strip()
+        if not tok:
+            continue
+        if "://" in tok:
+            host = (urlparse(tok).netloc or "").split(":")[0].rstrip(".")
+            if any(host.endswith(tld) for tld in _NON_NA_TLDS):
+                return True
+        elif "@" in tok:
+            dom = tok.split("@", 1)[1].strip().rstrip(".")
+            if any(dom.endswith(tld) for tld in _NON_NA_TLDS):
+                return True
+        else:
+            host = tok.split("/")[0].split(":")[0].rstrip(".")
+            if "." in host and any(host.endswith(tld) for tld in _NON_NA_TLDS):
+                return True
+    return False
+
+
 def _is_allowed_north_american_country(country: str) -> bool:
     return (country or "").strip().lower() in _ALLOWED_COUNTRIES
 
@@ -501,6 +557,12 @@ def _is_authentic_sports_partner(
     if _is_adult_or_nsfw_profile(name, handle, bio, raw_urls or []):
         return False
     if _is_franchise_or_media_entity(name, handle, bio, raw_urls or []):
+        return False
+    if primary_platform not in ("meetup", "eventbrite", "website") and any(
+        _has_non_na_tld(u) for u in (raw_urls or []) if u
+    ):
+        return False
+    if not (country or "").strip() and _NON_NA_BIO_LOCATION_RE.search(combined) and not _NA_RESIDENCE_CUE_RE.search(combined):
         return False
     if _GAMING_OR_BETTING_RE.search(combined) or _OFF_TOPIC_CHANNEL_RE.search(combined):
         return False
@@ -598,6 +660,7 @@ _BAD_EMAIL_DOMAINS = (
     "glofox.com", "zenplanner.com", "pushpress.com", "wodify.com",
     "opensports.net", "playyon.com", "teamlinkt.com", "sportsillustrated.com",
     "playyourcourt.com", "superprof.ca", "superprof.com", "classpass.com", "bendingspoons.com",
+    "brompton.com", "brompton.co.uk", "warrior.com", "ppatour-asia.com", "proswimwear.co.uk", "lava.top",
     *_FRANCHISE_OR_MEDIA_DOMAINS,
     # Adult / NSFW platforms
     *_ADULT_DOMAINS,
@@ -667,6 +730,7 @@ _AFFILIATE_OR_RETAIL_HOSTS = (
     "googleapis.com", "gstatic.com", "cloudfront.net", "fastly.net", "akamaized.net",
     "playyourcourt.com", "spotify.com", "podcasts.apple.com", "soundcloud.com",
     "whatsapp.com", "t.me", "telegram.me", "strava.app.link",
+    "brompton.com", "brompton.co.uk", "warrior.com", "ppatour-asia.com", "proswimwear.co.uk", "lava.top",
 )
 
 _BLOCKED_SOCIAL_HANDLES = {
@@ -676,6 +740,7 @@ _BLOCKED_SOCIAL_HANDLES = {
     "carrd", "eventbrite", "eventbritehelp", "strava", "youtube", "instagram", "tiktok", "facebook",
     "twitter", "x", "threads", "linkedin", "pinterest", "reddit", "bsky", "bluesky",
     "whatsapp", "telegram", "messenger", "signal",
+    "bromptonbicycle", "brompton-bicycle", "proswimwear",
     "google", "apple", "meta", "amazon", "nike", "adidas", "spotify", "discord",
     "patreon", "substack", "mailchimp", "hubspot", "stripe", "cloudflare",
     "teamsnap", "leagueapps", "sportsengine", "mindbody", "raceroster", "active",
@@ -732,6 +797,8 @@ def _is_valid_outreach_email(email_addr: str) -> bool:
     if re.match(r"^\d+x$", local) or re.match(r"^[0-9a-f]{16,}$", local):
         return False
     if any(dom == bad or dom.endswith("." + bad) for bad in _BAD_EMAIL_DOMAINS):
+        return False
+    if any(dom.endswith(tld) for tld in _NON_NA_TLDS):
         return False
     return True
 
@@ -925,7 +992,11 @@ def _classify_partner_links(raw_urls: List[str]) -> Dict[str, Any]:
             if norm not in res["link_hubs"]:
                 res["link_hubs"].append(norm)
         elif not res["website"]:
-            if not any(skip in host for skip in _AFFILIATE_OR_RETAIL_HOSTS):
+            if (
+                not any(skip in host for skip in _AFFILIATE_OR_RETAIL_HOSTS)
+                and not _LEGAL_OR_POLICY_URL_RE.search(norm)
+                and not _has_non_na_tld(norm)
+            ):
                 res["website"] = f"https://{host}" + (f"/{path}" if path and len(path) < 35 else "")
 
     return res
@@ -1601,6 +1672,8 @@ def _fetch_youtube_partner_profile(seed: Dict[str, str]) -> Optional[Dict[str, A
     if _is_adult_or_nsfw_profile(seed["name"], nav_url, desc, raw_links, socials, extra_geo_chunks):
         return None
     if _is_franchise_or_media_entity(seed["name"], nav_url, desc, raw_links, socials):
+        return None
+    if _has_non_na_tld(socials.get("website") or "") or any(_has_non_na_tld(em) for em in emails):
         return None
 
     handle = nav_url.lstrip("/")
@@ -2350,6 +2423,8 @@ def _enrich_social_creator_seed(seed: Dict[str, str]) -> Optional[Dict[str, Any]
         return None
     if _is_franchise_or_media_entity(name, disp_handle, bio, raw_urls, socials, emails):
         return None
+    if _has_non_na_tld(socials.get("website") or "") or any(_has_non_na_tld(em) for em in emails):
+        return None
 
     geo_blob = f"{name} {disp_handle} {bio} {socials.get('website', '')} {' '.join(emails)} {' '.join(extra_geo_chunks[:2])}"
     has_ca_or_gta = (
@@ -2466,10 +2541,18 @@ def sanitize_stored_partner_row(row: Dict[str, Any]) -> Optional[Dict[str, Any]]
     Re-validate and sanitize a stored partner row against current HTML, URL, email,
     NSFW, franchise/media, and North America rules. Returns None if row should be pruned.
     """
-    raw_urls_before = [row.get("website") or ""] + [row.get(k) or "" for k in _ALL_SOCIAL_FIELDS]
+    prim_plat = (row.get("primary_platform") or "").lower()
+    raw_pid = str(row.get("partner_id") or "")
+    raw_site_before = (row.get("website") or "").strip()
+    raw_email_before = (row.get("business_email") or "").strip()
+    if prim_plat not in ("meetup", "eventbrite", "website") and not raw_pid.startswith("org_"):
+        if _has_non_na_tld(raw_site_before) or _has_non_na_tld(raw_email_before):
+            return None
+
+    raw_urls_before = [raw_site_before] + [row.get(k) or "" for k in _ALL_SOCIAL_FIELDS]
     if _is_adult_or_nsfw_profile(row.get("name"), row.get("handle"), row.get("bio"), raw_urls_before):
         return None
-    if _is_franchise_or_media_entity(row.get("name"), row.get("handle"), row.get("bio"), raw_urls_before, row.get("business_email")):
+    if _is_franchise_or_media_entity(row.get("name"), row.get("handle"), row.get("bio"), raw_urls_before, raw_email_before):
         return None
 
     cleaned = dict(row)
@@ -2481,7 +2564,9 @@ def sanitize_stored_partner_row(row: Dict[str, Any]) -> Optional[Dict[str, Any]]
     # Re-validate website and all 13 social links through current link sanitizer
     site = (cleaned.get("website") or "").strip()
     if site:
-        if any(h in site.lower() for h in _LINK_HUB_HOSTS):
+        if _LEGAL_OR_POLICY_URL_RE.search(site) or _has_non_na_tld(site):
+            cleaned["website"] = ""
+        elif any(h in site.lower() for h in _LINK_HUB_HOSTS):
             cleaned["website"] = _normalize_social_url(site)
         else:
             site_classified = _classify_partner_links([site])
@@ -2494,7 +2579,6 @@ def sanitize_stored_partner_row(row: Dict[str, Any]) -> Optional[Dict[str, Any]]
         c_links = _classify_partner_links([val])
         cleaned[col] = c_links.get(col) or ""
 
-    prim_plat = (cleaned.get("primary_platform") or "").lower()
     if not cleaned.get("instagram_url") and prim_plat != "instagram":
         cleaned["instagram_followers"] = 0
     if not cleaned.get("tiktok_url") and prim_plat != "tiktok":

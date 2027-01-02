@@ -734,6 +734,7 @@ US_CA_MAJOR_CITIES: Dict[str, Tuple[str, str]] = {
     "Regina": ("Saskatchewan", "Canada"),
     # United States (unambiguous metro names)
     "New York": ("New York", "United States"),
+    "NYC": ("New York", "United States"),
     "Brooklyn": ("New York", "United States"),
     "Los Angeles": ("California", "United States"),
     "San Diego": ("California", "United States"),
@@ -796,7 +797,7 @@ _FALSE_CITY_WORDS = {
     "facebook", "twitch", "twitter", "bluesky", "channel", "subscribe", "video",
     "videos", "tips", "tricks", "shop", "store", "link", "links", "email",
     "contact", "about", "more", "copyright", "privacy", "terms", "policy",
-    "login", "sign", "menu", "search", "skip", "content",
+    "login", "sign", "menu", "search", "skip", "content", "locations", "location", "broadway",
     # Sports false-positives
     "basketball", "soccer", "volleyball", "tennis", "pickleball", "hockey",
     "running", "baseball", "softball", "golf", "fitness", "boxing", "rugby",
@@ -856,6 +857,8 @@ def _normalize_city_name(city: str) -> str:
         return "Montreal"
     if clean in ("Québec City",):
         return "Quebec City"
+    if clean.upper() == "NYC":
+        return "New York"
     return clean
 
 
@@ -944,14 +947,20 @@ def _scan_text_for_us_ca_geo(text: str, allowed_country: str) -> Tuple[str, str,
 
     # Greater Toronto Area / GTA explicit mention
     if (not allowed_country or allowed_country == "Canada") and re.search(
-        r"\b(Greater Toronto Area|GTA)\b", text
+        r"\b(Greater Toronto Area|GTA|6ix)\b", text, re.IGNORECASE
     ):
         return "Toronto", "Ontario", "Canada"
+
+    if (not allowed_country or allowed_country == "United States") and re.search(r"\bNJ\b", text):
+        return "", "New Jersey", "United States"
 
     for m in _STANDALONE_PROV_RE.finditer(text):
         prov, ctry = _resolve_region(m.group(1), allowed_country)
         if prov:
             return "", prov, ctry
+
+    if not allowed_country and re.search(r"(?:🇨🇦|🍁|\bCanadian\b)", text, re.IGNORECASE):
+        return "", "", "Canada"
 
     return "", "", ""
 
